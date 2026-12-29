@@ -1,0 +1,15 @@
+{
+  "seed": 29,
+  "tree_trials": 1000000,
+  "importance_samples": 100000,
+  "calibration_runs": 10000,
+  "component_fault": 0.03,
+  "copy_probabilities": [0.0, 0.001, 0.01],
+  "outage_per_generation": 0.005,
+  "stress_cases": {
+    "independent_split": 500,
+    "shared_burst_split": 250,
+    "split_depot_offline": 150,
+    "burst_depot_offline": 100
+  }
+}

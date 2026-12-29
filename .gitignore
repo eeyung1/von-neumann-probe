@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+scenario.json
+scenario-results.json
+my-run.json
+.DS_Store

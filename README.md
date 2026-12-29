@@ -1,0 +1,54 @@
+# Von Neumann Probe · Blueprint V4
+
+**How much does one failed build cost a self-replicating probe fleet?** Lose one child in generation two and the best possible outcome falls from 64 terminal probes to 48. Our reference mission needs 50. Even perfect later builds cannot make up that loss.
+
+This is a computational reliability study by [eeyung1](https://github.com/eeyung1). It follows six generations of a hypothetical binary fleet, compares independent and correlated errors, and asks how many repairs fit a fixed resource budget.
+
+[Read the blueprint](BLUEPRINT_V4.md) · [Reproduce the benchmarks](benchmarks/README.md) · [Inspect assumptions](ASSUMPTIONS.md) · [Follow the public discussion](DISCUSSION.md)
+
+![Simulation architecture showing a missing branch and three models for population, voting faults and repair](ARCHITECTURE.svg)
+
+## Run it locally
+
+Use CPython 3.12 or later from the repository root. The simulator uses only the standard library and runs offline. The frozen reference was produced with **CPython 3.14.4** on Linux.
+
+```bash
+python3 -m simulator --quick
+python3 -m unittest discover -v
+python3 -m benchmarks
+```
+
+The last command reruns the full reference study, checks every result against the committed [JSON](benchmarks/reference.json) and exits nonzero on a mismatch. For exact replay use the reference Python version. Random number implementations can vary between versions.
+
+## What the model says
+
+| Question | Reference result |
+|---|---:|
+| How often do at least 50 reach G6 under the hybrid yields, before outages? | 98.7190% |
+| How often with an additional 0.5% shared outage risk per generation? | 95.7942% |
+| Lower bound for reaching 50 with no defective releases, given a conditional defect ceiling | 95.0079% |
+| Same lower-bound question with only a marginal defect ceiling | 94.9839% |
+| Both five-copy majorities wrong, independent 3% component errors | 6.6562 × 10⁻⁸ |
+| Both wrong with set-fault correlation 0.001 | 3.2449 × 10⁻⁷ |
+
+**The mission decision depends on evidence we do not yet have.** The 95% threshold sits between two bounds. The tree assumes manufacturing yields, the voter experiment uses synthetic faults, and the budget model counts affordable repairs. None measures a physical probe's reliability.
+
+## Try a different scenario
+
+Copy [the configuration](configs/reference.json), edit one parameter and keep the baseline intact.
+
+```bash
+cp configs/reference.json scenario.json
+python3 -m simulator --config scenario.json --json > scenario-results.json
+```
+
+Try raising `outage_per_generation` to 0.006 or adding 0.1 to `copy_probabilities`. Compare the mission bounds and the rate of simultaneous errors. These are separate sensitivity experiments. The simulator never converts a voting failure into a defective release without a model for that transition.
+
+## Review the work
+
+- [Tree](simulator/tree.py) computes the exact terminal distribution and independently samples live populations.
+- [Voting faults](simulator/faults.py) enumerates all 1,024 pairs and calibrates a weighted estimator.
+- [Recovery](simulator/recovery.py) tests decision logic and compares three mass and energy budgets.
+- [Tests](tests/) cover limiting cases, probability identities, adverse decisions and reproducibility.
+
+The project has no equipment interface or operational release authority. Contributions that challenge the assumed failure distributions or supply reproducible measurements are especially useful. See the [MIT license](LICENSE).

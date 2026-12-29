@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="660" viewBox="0 0 1240 660" role="img" aria-labelledby="title desc">
+<title id="title">Von Neumann Probe V4 simulation architecture</title>
+<desc id="desc">A lost G2 child removes sixteen terminals. Three models study ancestry, simultaneous voting faults and a recovery budget. The reference keeps simulated decisions separate from hardware operation.</desc>
+<style>text{font-family:'DejaVu Sans',sans-serif;fill:#f4f7f6}.muted{fill:#b1c5d1;font-size:17px}.tag{font-family:'DejaVu Sans Mono',monospace;fill:#70dfc5;font-size:15px;letter-spacing:1.3px}.head{font-size:23px;font-weight:700}.big{font-size:31px;font-weight:700}.amber{fill:#ff996e}</style>
+<rect width="1240" height="660" rx="18" fill="#0b1b2b"/>
+<text x="44" y="48" class="tag">VON NEUMANN PROBE    /    V4</text><text x="1196" y="48" class="tag" text-anchor="end">SIMULATION ONLY</text>
+<path stroke="#294053" d="M44 70H1196 M607 94V528 M44 553H1196"/>
+<path d="M80 261L153 183.5" stroke="#3f827f" stroke-width="2" />
+<path d="M80 261L153 338.5" stroke="#3f827f" stroke-width="2" />
+<path d="M153 183.5L226 144.75" stroke="#f08c68" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M153 183.5L226 222.25" stroke="#3f827f" stroke-width="2" />
+<path d="M153 338.5L226 299.75" stroke="#3f827f" stroke-width="2" />
+<path d="M153 338.5L226 377.25" stroke="#3f827f" stroke-width="2" />
+<path d="M226 144.75L299 125.375" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M226 144.75L299 164.125" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M226 222.25L299 202.875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M226 222.25L299 241.625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M226 299.75L299 280.375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M226 299.75L299 319.125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M226 377.25L299 357.875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M226 377.25L299 396.625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 125.375L372 115.6875" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M299 125.375L372 135.0625" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M299 164.125L372 154.4375" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M299 164.125L372 173.8125" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M299 202.875L372 193.1875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 202.875L372 212.5625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 241.625L372 231.9375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 241.625L372 251.3125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 280.375L372 270.6875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 280.375L372 290.0625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 319.125L372 309.4375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 319.125L372 328.8125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 357.875L372 348.1875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 357.875L372 367.5625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 396.625L372 386.9375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M299 396.625L372 406.3125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 115.6875L445 110.84375" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M372 115.6875L445 120.53125" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M372 135.0625L445 130.21875" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M372 135.0625L445 139.90625" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M372 154.4375L445 149.59375" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M372 154.4375L445 159.28125" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M372 173.8125L445 168.96875" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M372 173.8125L445 178.65625" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M372 193.1875L445 188.34375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 193.1875L445 198.03125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 212.5625L445 207.71875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 212.5625L445 217.40625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 231.9375L445 227.09375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 231.9375L445 236.78125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 251.3125L445 246.46875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 251.3125L445 256.15625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 270.6875L445 265.84375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 270.6875L445 275.53125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 290.0625L445 285.21875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 290.0625L445 294.90625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 309.4375L445 304.59375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 309.4375L445 314.28125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 328.8125L445 323.96875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 328.8125L445 333.65625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 348.1875L445 343.34375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 348.1875L445 353.03125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 367.5625L445 362.71875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 367.5625L445 372.40625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 386.9375L445 382.09375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 386.9375L445 391.78125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 406.3125L445 401.46875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M372 406.3125L445 411.15625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 110.84375L518 108.421875" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 110.84375L518 113.265625" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 120.53125L518 118.109375" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 120.53125L518 122.953125" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 130.21875L518 127.796875" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 130.21875L518 132.640625" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 139.90625L518 137.484375" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 139.90625L518 142.328125" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 149.59375L518 147.171875" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 149.59375L518 152.015625" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 159.28125L518 156.859375" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 159.28125L518 161.703125" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 168.96875L518 166.546875" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 168.96875L518 171.390625" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 178.65625L518 176.234375" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 178.65625L518 181.078125" stroke="#f08c68" stroke-width="1.15" stroke-dasharray="4 3"/>
+<path d="M445 188.34375L518 185.921875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 188.34375L518 190.765625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 198.03125L518 195.609375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 198.03125L518 200.453125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 207.71875L518 205.296875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 207.71875L518 210.140625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 217.40625L518 214.984375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 217.40625L518 219.828125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 227.09375L518 224.671875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 227.09375L518 229.515625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 236.78125L518 234.359375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 236.78125L518 239.203125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 246.46875L518 244.046875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 246.46875L518 248.890625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 256.15625L518 253.734375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 256.15625L518 258.578125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 265.84375L518 263.421875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 265.84375L518 268.265625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 275.53125L518 273.109375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 275.53125L518 277.953125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 285.21875L518 282.796875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 285.21875L518 287.640625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 294.90625L518 292.484375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 294.90625L518 297.328125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 304.59375L518 302.171875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 304.59375L518 307.015625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 314.28125L518 311.859375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 314.28125L518 316.703125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 323.96875L518 321.546875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 323.96875L518 326.390625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 333.65625L518 331.234375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 333.65625L518 336.078125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 343.34375L518 340.921875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 343.34375L518 345.765625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 353.03125L518 350.609375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 353.03125L518 355.453125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 362.71875L518 360.296875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 362.71875L518 365.140625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 372.40625L518 369.984375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 372.40625L518 374.828125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 382.09375L518 379.671875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 382.09375L518 384.515625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 391.78125L518 389.359375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 391.78125L518 394.203125" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 401.46875L518 399.046875" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 401.46875L518 403.890625" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 411.15625L518 408.734375" stroke="#3f827f" stroke-width="1.15" />
+<path d="M445 411.15625L518 413.578125" stroke="#3f827f" stroke-width="1.15" />
+<circle cx="80" cy="261" r="8" fill="#70dfc5"/>
+<circle cx="153" cy="183.5" r="7" fill="#f6da88"/>
+<circle cx="153" cy="338.5" r="7" fill="#f6da88"/>
+<circle cx="226" cy="144.75" r="6" fill="#ff996e"/>
+<circle cx="226" cy="222.25" r="6" fill="#f6da88"/>
+<circle cx="226" cy="299.75" r="6" fill="#70dfc5"/>
+<circle cx="226" cy="377.25" r="6" fill="#70dfc5"/>
+<circle cx="299" cy="125.375" r="5" fill="#ff996e"/>
+<circle cx="299" cy="164.125" r="5" fill="#ff996e"/>
+<circle cx="299" cy="202.875" r="5" fill="#70dfc5"/>
+<circle cx="299" cy="241.625" r="5" fill="#70dfc5"/>
+<circle cx="299" cy="280.375" r="5" fill="#70dfc5"/>
+<circle cx="299" cy="319.125" r="5" fill="#70dfc5"/>
+<circle cx="299" cy="357.875" r="5" fill="#70dfc5"/>
+<circle cx="299" cy="396.625" r="5" fill="#70dfc5"/>
+<circle cx="372" cy="115.6875" r="4" fill="#ff996e"/>
+<circle cx="372" cy="135.0625" r="4" fill="#ff996e"/>
+<circle cx="372" cy="154.4375" r="4" fill="#ff996e"/>
+<circle cx="372" cy="173.8125" r="4" fill="#ff996e"/>
+<circle cx="372" cy="193.1875" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="212.5625" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="231.9375" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="251.3125" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="270.6875" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="290.0625" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="309.4375" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="328.8125" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="348.1875" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="367.5625" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="386.9375" r="4" fill="#70dfc5"/>
+<circle cx="372" cy="406.3125" r="4" fill="#70dfc5"/>
+<circle cx="445" cy="110.84375" r="3" fill="#ff996e"/>
+<circle cx="445" cy="120.53125" r="3" fill="#ff996e"/>
+<circle cx="445" cy="130.21875" r="3" fill="#ff996e"/>
+<circle cx="445" cy="139.90625" r="3" fill="#ff996e"/>
+<circle cx="445" cy="149.59375" r="3" fill="#ff996e"/>
+<circle cx="445" cy="159.28125" r="3" fill="#ff996e"/>
+<circle cx="445" cy="168.96875" r="3" fill="#ff996e"/>
+<circle cx="445" cy="178.65625" r="3" fill="#ff996e"/>
+<circle cx="445" cy="188.34375" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="198.03125" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="207.71875" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="217.40625" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="227.09375" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="236.78125" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="246.46875" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="256.15625" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="265.84375" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="275.53125" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="285.21875" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="294.90625" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="304.59375" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="314.28125" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="323.96875" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="333.65625" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="343.34375" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="353.03125" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="362.71875" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="372.40625" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="382.09375" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="391.78125" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="401.46875" r="3" fill="#70dfc5"/>
+<circle cx="445" cy="411.15625" r="3" fill="#70dfc5"/>
+<circle cx="518" cy="108.421875" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="113.265625" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="118.109375" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="122.953125" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="127.796875" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="132.640625" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="137.484375" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="142.328125" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="147.171875" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="152.015625" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="156.859375" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="161.703125" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="166.546875" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="171.390625" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="176.234375" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="181.078125" r="1.9" fill="#ff996e"/>
+<circle cx="518" cy="185.921875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="190.765625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="195.609375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="200.453125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="205.296875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="210.140625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="214.984375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="219.828125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="224.671875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="229.515625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="234.359375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="239.203125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="244.046875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="248.890625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="253.734375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="258.578125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="263.421875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="268.265625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="273.109375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="277.953125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="282.796875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="287.640625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="292.484375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="297.328125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="302.171875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="307.015625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="311.859375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="316.703125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="321.546875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="326.390625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="331.234375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="336.078125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="340.921875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="345.765625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="350.609375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="355.453125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="360.296875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="365.140625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="369.984375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="374.828125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="379.671875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="384.515625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="389.359375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="394.203125" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="399.046875" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="403.890625" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="408.734375" r="1.9" fill="#70dfc5"/>
+<circle cx="518" cy="413.578125" r="1.9" fill="#70dfc5"/>
+<text x="80" y="443" class="tag" text-anchor="middle">G0</text><text x="153" y="443" class="tag" text-anchor="middle">G1</text><text x="226" y="443" class="tag" text-anchor="middle">G2</text><text x="299" y="443" class="tag" text-anchor="middle">G3</text><text x="372" y="443" class="tag" text-anchor="middle">G4</text><text x="445" y="443" class="tag" text-anchor="middle">G5</text><text x="518" y="443" class="tag" text-anchor="middle">G6</text>
+<text x="44" y="487" class="head">One lost G2 branch costs <tspan class="amber">16 leaves</tspan></text>
+<text x="44" y="519" class="muted">48 remain. The mission needs at least 50 of 64.</text>
+<g transform="translate(645 94)"><rect width="551" height="133" rx="10" fill="#122b3e" stroke="#284658"/><text x="22" y="38" class="tag">01</text><text x="72" y="39" class="head">Population model</text><text x="23" y="76" class="muted">126 fixed slots  ·  six generations  ·  no retries</text><text x="23" y="106" class="muted">Exact tree distribution  +  count simulation</text></g><g transform="translate(645 247)"><rect width="551" height="133" rx="10" fill="#122b3e" stroke="#284658"/><text x="22" y="38" class="tag">02</text><text x="72" y="39" class="head">Fault model</text><text x="23" y="76" class="muted">Two sets of five  ·  1,024 fault vectors</text><text x="23" y="106" class="muted">Enumeration  +  weighted sampling</text></g><g transform="translate(645 400)"><rect width="551" height="133" rx="10" fill="#122b3e" stroke="#284658"/><text x="22" y="38" class="tag">03</text><text x="72" y="39" class="head">Recovery model</text><text x="23" y="76" class="muted">Independent reference  →  repair  →  verify</text><text x="23" y="106" class="muted">Missing evidence or exhausted budget  →  hold</text></g>
+<g transform="translate(44 604)"><text class="big">98.719%</text><text y="31" class="muted">Reach 50 without outages</text></g><g transform="translate(342 604)"><text class="big">6.656 × 10⁻⁸</text><text y="31" class="muted">Both wrong at ρ = 0</text></g><g transform="translate(640 604)"><text class="big">97.5 kg</text><text y="31" class="muted">Design C nominal mass</text></g><g transform="translate(938 604)"><text class="big">5 cycles</text><text y="31" class="muted">C at 25 kW, by budget</text></g>
+</svg>
