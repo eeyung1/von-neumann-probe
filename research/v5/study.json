@@ -1,0 +1,246 @@
+{
+  "version": "5.0",
+  "stage": "specification",
+  "date": "2026-12-29",
+  "baseline": {
+    "commit": "961d159dfb964ab05765ed2ddaa7266e09f7d876",
+    "seed": 29,
+    "python": "3.14.4",
+    "sha256": {
+      "BLUEPRINT_V4.md": "373d6d8aacdc8ee30b545c6778d5c1a1f06a5e0064a36c34e503ac983a571158",
+      "configs/reference.json": "1a0d7a60544c87e997e87f81cccbe4abf3e6d974dbcccee431339cb3fcb295a0",
+      "benchmarks/reference.json": "e3f8e37f4b3a5c38a5a04e6345b32f4342853c04b9d14257d4c166d566403eea"
+    }
+  },
+  "objective": {
+    "generations": 6,
+    "branching": 2,
+    "min_conforming_g6": 50,
+    "max_defective_releases": 0,
+    "max_hard_violations": 0,
+    "deadline_hours": 14400,
+    "target_probability": 0.95
+  },
+  "comparison": {
+    "hardware": [
+      "A",
+      "B",
+      "C"
+    ],
+    "policies": {
+      "P0": {
+        "protected_slots": 4,
+        "response": "close"
+      },
+      "P1": {
+        "protected_slots": 6,
+        "response": "close"
+      },
+      "P2": {
+        "protected_slots": 7,
+        "response": "close"
+      },
+      "P3": {
+        "protected_slots": 4,
+        "response": "local_partial"
+      },
+      "P4": {
+        "protected_slots": 4,
+        "response": "replacement"
+      },
+      "P5": {
+        "protected_slots": 4,
+        "response": "local_then_sibling_partial"
+      },
+      "P6": {
+        "protected_slots": 7,
+        "response": "local_then_sibling_partial_then_replacement"
+      }
+    },
+    "cells": 21,
+    "primary": [
+      "P6",
+      "P2"
+    ],
+    "secondary": [
+      [
+        "P1",
+        "P0"
+      ],
+      [
+        "P2",
+        "P1"
+      ],
+      [
+        "P3",
+        "P0"
+      ],
+      [
+        "P4",
+        "P0"
+      ],
+      [
+        "P5",
+        "P3"
+      ],
+      [
+        "P6",
+        "P5"
+      ]
+    ]
+  },
+  "analytical_model": {
+    "baseline_yield": 0.98,
+    "beta": 1,
+    "protected_yield": 0.9995,
+    "ordinary_yield": 0.995,
+    "g6_yield_by_protected_slots": {
+      "4": 0.995,
+      "6": 0.9946269608583934,
+      "7": 0.994430130700026
+    },
+    "absolute_probability_tolerance": 1e-10,
+    "anchors": {
+      "v4": 0.9871901487364358,
+      "protect_six": 0.9961338523651523,
+      "protect_seven": 0.9963031858198806,
+      "eligible": 0.010918655624920618,
+      "recovery": [
+        {
+          "cap": 2,
+          "q": 0.6211445383053222,
+          "break_even": 1.3436968472357833,
+          "max_nominal": 0.993972212043492,
+          "nominal_at_eta_095": 0.9936331088781392
+        },
+        {
+          "cap": 4,
+          "q": 0.8729972967446261,
+          "break_even": 0.9560510220488555,
+          "max_nominal": 0.9967221055810771,
+          "nominal_at_eta_095": 0.996245507738845
+        },
+        {
+          "cap": 8,
+          "q": 0.961096612000234,
+          "break_even": 0.8684142128662343,
+          "max_nominal": 0.9976840316651444,
+          "nominal_at_eta_095": 0.9971593375187089
+        },
+        {
+          "cap": 16,
+          "q": 0.9991333546924746,
+          "break_even": 0.8353539133477136,
+          "max_nominal": 0.9980993417596946,
+          "nominal_at_eta_095": 0.9975538821085317
+        }
+      ]
+    }
+  },
+  "slot": {
+    "mass_kg": 100,
+    "energy_kwh": 20000,
+    "window_hours": 1200,
+    "nominal_build_hours": 1080,
+    "shared_supply_kw": 25,
+    "repair_kwh": 215,
+    "repair_hours": 16.4,
+    "latest_zero_delay_repair_start_hours": 1183.6,
+    "latest_zero_delay_full_restart_hours": 120,
+    "transfer_fraction_cap": 0.3,
+    "transfer_mass_cap_kg": 30,
+    "transfer_energy_cap_kwh": 6000
+  },
+  "depot": {
+    "assigned_kits": 126,
+    "grams_per_kit": 10,
+    "free_spares_kg": 0,
+    "hypothetical_additional_pool_kg": 1.3
+  },
+  "intervention": {
+    "generation": 2,
+    "global_opportunities": 1,
+    "partial_caps_in_order": [
+      8,
+      4,
+      2
+    ],
+    "replacement_cap": 16,
+    "donor": "closed_sibling_only",
+    "allow_post_attempt_escalation": false
+  },
+  "challenges": {
+    "failure_window_fractions": [
+      0.1,
+      0.5,
+      0.9,
+      0.99
+    ],
+    "g2_detection_delay_hours": [
+      0,
+      6,
+      24
+    ],
+    "outage_marginals": [
+      0,
+      0.005,
+      0.006
+    ],
+    "outage_models": [
+      "independent_generations",
+      "one_mission_draw"
+    ],
+    "isolated_eta": [
+      0,
+      0.5,
+      0.8,
+      0.8353539133477136,
+      0.85,
+      0.8684142128662343,
+      0.9,
+      0.95,
+      0.9560510220488555,
+      0.96,
+      0.995,
+      1
+    ],
+    "shared_causes": [
+      "batch",
+      "depot",
+      "power",
+      "reference",
+      "verifier",
+      "depot_and_power"
+    ],
+    "sibling_only_eta_ceiling_p0": 0.5,
+    "assessment_group_sizes": [
+      5,
+      5
+    ]
+  },
+  "analysis": {
+    "namespaces": [
+      "v5.0-development",
+      "v5.0-evaluation"
+    ],
+    "paired_missions_per_design_per_population_scenario": 1000000,
+    "primary_family_alpha": 0.05,
+    "limits_per_scenario": 9,
+    "upper_tail_fraction": 0.05,
+    "selection": "require_all_registered_scenarios",
+    "population_scenarios": null
+  },
+  "unresolved_inputs": [
+    "physical effort to cost mapping",
+    "first-attempt yields",
+    "failure cause and timing",
+    "parts compatibility and salvage",
+    "actual inventory and transit",
+    "event duration, mass, energy and peak power laws",
+    "restricted conformance specifications",
+    "joint recovery and verification outcomes",
+    "common cause distributions",
+    "independent ground truth",
+    "population scenario weights and uncertainty set"
+  ]
+}
