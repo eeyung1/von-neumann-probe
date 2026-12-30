@@ -1,4 +1,10 @@
-# Von Neumann Probe · Blueprint V4
+# Von Neumann Probe · V5 research
+
+**The maintainer has paused V5 implementation. Contributions are welcome.** V4 is the runnable baseline. V5.0 defines the experiment. Start with a small question from the roadmap and open a pull request against `research/v5.0-protocol`.
+
+[Research roadmap](research/README.md) · [Contributing](CONTRIBUTING.md) · [V5 blueprint](BLUEPRINT_V5.md) · [Protocol](research/v5/PROTOCOL.md) · [Study data](research/v5/study.json)
+
+## Blueprint V4
 
 **How much does one failed build cost a self-replicating probe fleet?** Lose one child in generation two and the best possible outcome falls from 64 terminal probes to 48. Our reference mission needs 50. Even perfect later builds cannot make up that loss.
 
