@@ -1,0 +1,3 @@
+# Reproducibility gate
+
+Grok reports 9173/10000 joint passes but explicitly withholds the five paired 16-cell vectors. Treat this as an external unverified claim, not a reproducible result. No protocol freeze is established by Grok's assertion. Seed 61001 is retired; 61002 is planning-only; 61003 is proposed and must remain unused pending repository regression tests, resource audit and actual protocol freeze. Obtain pilot counts by replaying the repository simulator with recorded provenance, or obtain the external vectors and executable procedure. Validate count marginals against the corresponding pilot (not unrelated Phase 9 counts). Report conservative joint power bounds unless cross-scenario coupling is established. Do not merge or claim confirmation.
