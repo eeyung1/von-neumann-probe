@@ -784,6 +784,8 @@ class PolicyEngine:
                         reasons.append(
                             f"slot {sibling.slot} is not the closed sibling "
                             f"{expected_sibling} of failed slot {failed_slot}")
+                    if expected_sibling > failed_slot:
+                        reasons.append("future second child cannot donate")
                     if not sibling.closed:
                         reasons.append(
                             f"sibling slot {sibling.slot} is not closed")
@@ -792,7 +794,8 @@ class PolicyEngine:
                             f"sibling slot {sibling.slot} stock not released")
                     if sibling.compatible_materials is not None:
                         incompatible = sorted(
-                            set(mass_gap) - set(sibling.compatible_materials))
+                            {k for k, gap in mass_gap.items() if gap > ZERO}
+                            - set(sibling.compatible_materials))
                         if incompatible:
                             reasons.append(
                                 f"incompatible donor material(s): "
@@ -827,14 +830,13 @@ class PolicyEngine:
                         if sent_mass_total + inbound_mass > SYNTHETIC_TRANSFER_MASS_CAP_KG:
                             reasons.append(
                                 "transfer exceeds recipient lifetime inbound mass cap")
-                        for name, sent in transfer_mass.items():
-                            free = (donor_mass.get(name, ZERO)
-                                    - committed_mass.get(name, ZERO))
-                            needed_donor = sent + dispatch_mass.get(name, ZERO)
-                            if free < needed_donor:
-                                reasons.append(
-                                    f"insufficient free donor stock for "
-                                    f"material {name!r}")
+                    # Dispatch consumes stock even for a different material
+                    # class or a shipment with no energy in its payload.
+                    for name in sorted(transfer_mass.keys() | dispatch_mass.keys()):
+                        free = donor_mass.get(name, ZERO) - committed_mass.get(name, ZERO)
+                        cost = transfer_mass.get(name, ZERO) + dispatch_mass.get(name, ZERO)
+                        if free < cost:
+                            reasons.append(f"insufficient free donor stock for material {name!r}")
                     if transfer_energy > ZERO:
                         if transfer_energy + outbound_energy > SYNTHETIC_TRANSFER_ENERGY_CAP_KWH:
                             reasons.append(
@@ -842,9 +844,8 @@ class PolicyEngine:
                         if transfer_energy + inbound_energy > SYNTHETIC_TRANSFER_ENERGY_CAP_KWH:
                             reasons.append(
                                 "transfer exceeds recipient lifetime inbound energy cap")
-                        free_energy = donor_energy - committed_energy
-                        if free_energy < transfer_energy + dispatch_energy:
-                            reasons.append("insufficient free donor stock energy")
+                    if donor_energy - committed_energy < transfer_energy + dispatch_energy:
+                        reasons.append("insufficient free donor stock energy")
                     donor_slot = sibling.slot
             else:
                 # Optional transfer: local stock already covers the repair.

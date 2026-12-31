@@ -167,8 +167,8 @@ class P6OrderingAndSelectionTests(unittest.TestCase):
         engine = policies.PolicyEngine("P6", "C")
         context = make_context(local_mass_kg={"standard": D("0")},
                                local_energy_kwh=D("0"),
-                               sibling=closed_sibling(4))
-        decision = engine.evaluate_failure(3, 10, context)
+                               sibling=closed_sibling(3))
+        decision = engine.evaluate_failure(4, 10, context)
         self.assertEqual(
             [(item.kind, item.cap) for item in decision.evaluations],
             [("local_partial", 8), ("local_partial", 4),
@@ -178,7 +178,7 @@ class P6OrderingAndSelectionTests(unittest.TestCase):
         self.assertIsNotNone(action)
         self.assertEqual(action.kind, "sibling_transfer_partial")
         self.assertEqual(action.cap, 8)
-        self.assertEqual(action.donor_slot, 4)
+        self.assertEqual(action.donor_slot, 3)
         self.assertEqual(
             action.transfer_mass,
             {"standard": policies.SYNTHETIC_REPAIR_KIT_MASS_KG},
@@ -235,9 +235,9 @@ class P6OrderingAndSelectionTests(unittest.TestCase):
         self.assertEqual(d4.selected.kind, "replacement")
 
         p5 = policies.PolicyEngine("P5", "C")
-        d5 = p5.evaluate_failure(3, 10, make_context(
+        d5 = p5.evaluate_failure(4, 10, make_context(
             local_mass_kg={"standard": D("0")}, local_energy_kwh=D("0"),
-            sibling=closed_sibling(4)))
+            sibling=closed_sibling(3)))
         self.assertEqual(
             [(e.kind, e.cap) for e in d5.evaluations],
             [("local_partial", 8), ("local_partial", 4),
@@ -464,12 +464,12 @@ class StockAndTimeTests(unittest.TestCase):
         context = make_context(
             local_mass_kg={"standard": D("0")},
             local_energy_kwh=D("0"),
-            sibling=closed_sibling(4, mass_kg={"standard": D("10")},
+            sibling=closed_sibling(3, mass_kg={"standard": D("10")},
                                    energy_kwh=D("5000")),
             transfer_transit_hours=D("5"),
         )
         decision = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, "1180", context)
+            4, "1180", context)
         self.assertIsNone(decision.selected)
         self.assertEqual(len(decision.evaluations), 6)
         sibling_rows = [item for item in decision.evaluations
@@ -522,11 +522,37 @@ class SiblingDonorTests(unittest.TestCase):
         self.assertEqual(second.selected.donor_slot, 3)
         self.assertEqual(second.selected.kind, "sibling_transfer_partial")
 
+    def test_closed_flag_cannot_make_a_future_donor_available(self):
+        for first in (3, 5):
+            ctx = self._sibling_context(closed_sibling(first + 1))
+            for policy in ("P5", "P6"):
+                d = policies.PolicyEngine(policy, "C").evaluate_failure(first, 10, ctx)
+                self.assertIsNone(d.selected)
+                self.assertTrue(any("future second child cannot donate" in row.reasons
+                                    for row in d.evaluations))
+
+    def test_dispatch_without_matching_payload(self):
+        for policy in ("P5", "P6"):
+            for mass, energy, donor in [
+                ({}, 215, closed_sibling(3, energy_kwh=0, dispatch_energy_kwh=5)),
+                ({"standard": 1}, 0, closed_sibling(3, dispatch_mass_kg={"fuel": 1})),
+                ({}, 215, closed_sibling(3, dispatch_mass_kg={"fuel": 1})),
+            ]:
+                ctx = self._sibling_context(donor, local_mass_kg=mass, local_energy_kwh=energy)
+                d = policies.PolicyEngine(policy, "C").evaluate_failure(4, 10, ctx)
+                self.assertIsNone(d.selected)
+                self.assertTrue(any("insufficient free donor" in reason
+                                    for row in d.evaluations for reason in row.reasons))
+            donor = closed_sibling(3, energy_kwh=5, dispatch_energy_kwh=5)
+            ctx = self._sibling_context(donor, local_energy_kwh=215)
+            d = policies.PolicyEngine(policy, "C").evaluate_failure(4, 10, ctx)
+            self.assertEqual(d.selected.dispatch_energy_kwh, 5)
+
     def test_donor_commitments_reserve_outstanding_obligations(self):
         # 0.02 kg total, 0.015 kg committed leaves 0.005 kg free < 0.01 kg gap.
         blocked = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(closed_sibling(
-                4, mass_kg={"standard": D("0.02")},
+            4, 10, self._sibling_context(closed_sibling(
+                3, mass_kg={"standard": D("0.02")},
                 committed_mass_kg={"standard": D("0.015")})))
         self.assertIsNone(blocked.selected)
         sibling_rows = [item for item in blocked.evaluations
@@ -536,16 +562,16 @@ class SiblingDonorTests(unittest.TestCase):
                             for item in sibling_rows))
 
         allowed = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(closed_sibling(
-                4, mass_kg={"standard": D("0.03")},
+            4, 10, self._sibling_context(closed_sibling(
+                3, mass_kg={"standard": D("0.03")},
                 committed_mass_kg={"standard": D("0.015")})))
         self.assertIsNotNone(allowed.selected)
         self.assertEqual(allowed.selected.kind, "sibling_transfer_partial")
 
     def test_dispatch_cost_must_be_affordable(self):
         blocked = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(closed_sibling(
-                4, mass_kg={"standard": D("0.02")},
+            4, 10, self._sibling_context(closed_sibling(
+                3, mass_kg={"standard": D("0.02")},
                 dispatch_mass_kg={"standard": D("0.015")})))
         self.assertIsNone(blocked.selected)
         sibling_rows = [item for item in blocked.evaluations
@@ -554,16 +580,16 @@ class SiblingDonorTests(unittest.TestCase):
                             for reason in sibling_rows[0].reasons))
 
         allowed = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(closed_sibling(
-                4, mass_kg={"standard": D("0.02")},
+            4, 10, self._sibling_context(closed_sibling(
+                3, mass_kg={"standard": D("0.02")},
                 dispatch_mass_kg={"standard": D("0.005")})))
         self.assertIsNotNone(allowed.selected)
         self.assertEqual(allowed.selected.dispatch_mass,
                          {"standard": D("0.005")})
 
         energy_blocked = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(closed_sibling(
-                4, mass_kg={"standard": D("0.02")},
+            4, 10, self._sibling_context(closed_sibling(
+                3, mass_kg={"standard": D("0.02")},
                 energy_kwh=D("230"),
                 dispatch_energy_kwh=D("20"))))
         self.assertIsNone(energy_blocked.selected)
@@ -575,14 +601,14 @@ class SiblingDonorTests(unittest.TestCase):
     def test_transfer_lifetime_caps_and_compatibility(self):
         # Outbound / inbound mass and energy caps each block the transfer.
         blocked_cases = [
-            (closed_sibling(4, outbound_mass_kg=D("29.995")),
+            (closed_sibling(3, outbound_mass_kg=D("29.995")),
              "outbound mass cap"),
-            (closed_sibling(4, outbound_energy_kwh=D("5985")),
+            (closed_sibling(3, outbound_energy_kwh=D("5985")),
              "outbound energy cap"),
         ]
         for sibling, expected in blocked_cases:
             decision = policies.PolicyEngine("P5", "C").evaluate_failure(
-                3, 10, self._sibling_context(sibling))
+                4, 10, self._sibling_context(sibling))
             self.assertIsNone(decision.selected)
             rows = [item for item in decision.evaluations
                     if item.kind == "sibling_transfer_partial"]
@@ -590,13 +616,13 @@ class SiblingDonorTests(unittest.TestCase):
                                 for reason in rows[0].reasons), expected)
 
         inbound_mass = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(
-                closed_sibling(4),
+            4, 10, self._sibling_context(
+                closed_sibling(3),
                 recipient_inbound_mass_kg=D("29.995")))
         self.assertIsNone(inbound_mass.selected)
         inbound_energy = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(
-                closed_sibling(4),
+            4, 10, self._sibling_context(
+                closed_sibling(3),
                 recipient_inbound_energy_kwh=D("5985")))
         self.assertIsNone(inbound_energy.selected)
         for decision, expected in ((inbound_mass, "inbound mass cap"),
@@ -607,8 +633,8 @@ class SiblingDonorTests(unittest.TestCase):
                                 for reason in rows[0].reasons), expected)
 
         incompatible = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(closed_sibling(
-                4, compatible_materials=("exotic",))))
+            4, 10, self._sibling_context(closed_sibling(
+                3, compatible_materials=("exotic",))))
         self.assertIsNone(incompatible.selected)
         rows = [item for item in incompatible.evaluations
                 if item.kind == "sibling_transfer_partial"]
@@ -616,14 +642,14 @@ class SiblingDonorTests(unittest.TestCase):
                             for reason in rows[0].reasons))
 
         wrong_material = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(closed_sibling(
-                4, mass_kg={"exotic": D("1")})))
+            4, 10, self._sibling_context(closed_sibling(
+                3, mass_kg={"exotic": D("1")})))
         self.assertIsNone(wrong_material.selected)
 
     def test_transfer_loss_grosses_up_and_total_loss_is_refused(self):
         lossy = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(
-                closed_sibling(4, mass_kg={"standard": D("0.02")},
+            4, 10, self._sibling_context(
+                closed_sibling(3, mass_kg={"standard": D("0.02")},
                                energy_kwh=D("430")),
                 transfer_loss_fraction=D("0.5")))
         self.assertIsNotNone(lossy.selected)
@@ -633,8 +659,8 @@ class SiblingDonorTests(unittest.TestCase):
         self.assertEqual(lossy.selected.transfer_energy_kwh, D("430"))
 
         total_loss = policies.PolicyEngine("P5", "C").evaluate_failure(
-            3, 10, self._sibling_context(
-                closed_sibling(4, mass_kg={"standard": D("10")},
+            4, 10, self._sibling_context(
+                closed_sibling(3, mass_kg={"standard": D("10")},
                                energy_kwh=D("5000")),
                 transfer_loss_fraction=D("1")))
         self.assertIsNone(total_loss.selected)
