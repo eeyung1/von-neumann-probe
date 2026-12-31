@@ -136,6 +136,22 @@ def child_lag(parent_lag, slack):
     return first, second
 
 
+def inspect_builds(d, data, g, loss, active, source, inheritance):
+    """Inspect the combined intrinsic and inherited state of completed builds."""
+    gen = data.gens[g]
+    w = len(loss)
+    built = active & (gen.build[:, :w] >= gen.multiplier[:, None]*loss)
+    inherited = source & (data.inherit[g][:, :w] < inheritance)
+    defect = gen.defect.copy()
+    defect[:, :w] |= inherited
+    passed = gates(gen, 5, d.diverse, defect=defect)
+    if d.third:
+        passed &= (defect == data.third_error[g]) | data.third_open[:, g, None]
+    live = built & passed[:, :w]
+    bad = live & defect[:, :w]
+    return live, bad, built, inherited
+
+
 def run_policy(policy, data, scale, inheritance, *, allowed=None, trace=None):
     if not isfinite(scale) or scale < 0 or not 0 <= inheritance <= 1:
         raise ValueError("bad scale or inheritance probability")
@@ -172,15 +188,8 @@ def run_policy(policy, data, scale, inheritance, *, allowed=None, trace=None):
                 lag[:, siblings] = second[:, parents[siblings]]
                 if g == 5 and np.any(lag > 1e-8):
                     raise RuntimeError("mission deadline exceeded")
-        built = active & (gen.build[:, :w] >= gen.multiplier[:, None]*loss)
-        inherited = source & (data.inherit[g][:, :w] < inheritance)
-        defect = gen.defect.copy()
-        defect[:, :w] |= inherited
-        passed = gates(gen, 5, d.diverse, defect=defect)
-        if d.third:
-            passed &= (defect == data.third_error[g]) | data.third_open[:, g, None]
-        live = built & passed[:, :w]
-        bad = live & defect[:, :w]
+        live, bad, built, inherited = inspect_builds(
+            d, data, g, loss, active, source, inheritance)
         bad_gens += bad.any(axis=1)
         stats["inherited_builds"] += int(np.count_nonzero(built & inherited))
         stats["inherited_releases"] += int(np.count_nonzero(bad & inherited))

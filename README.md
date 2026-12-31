@@ -1,5 +1,9 @@
 # Von Neumann Probe · V6 research draft
 
+[Phase 4 results](research/v6/PHASE4.md) · [Stress protocol](research/v6/PHASE4_PROTOCOL.md) · [Replay](research/v6/PHASE4.md#replay)
+
+The third verifier's benefit depended on its reference. In 150,000 synthetic missions with full carrier returns, an independent third reference reduced repeat missions from 151 to 5. Always sharing an existing reference left 151. A separate congestion test found a 49-terminal upper bound for the fixed three-child, three-bank design. Adaptive branching avoided that limit.
+
 [Phase 3 results](research/v6/PHASE3.md) · [Inheritance and transport protocol](research/v6/PHASE3_PROTOCOL.md) · [Reproduce Phase 3](research/v6/PHASE3.md#replay)
 
 With one carrier and strict shifts, binary overtook flexible routing near 1.40× reference transfer cost. Allowing later workshops to absorb delays kept routing ahead through the modeled mass limit. In a separate synthetic test under strong persistence, an independent third verifier bank reduced missions with repeated defective releases from 237 to 6 per 200,000.
