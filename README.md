@@ -1,4 +1,20 @@
-# Von Neumann Probe · V5 research
+# Von Neumann Probe
+
+Can a self-replicating fleet deliver **50 conforming probes in six generations** without releasing a defective probe? In a binary tree, losing one of four second-generation builds caps output at 48. This project tests which changes to repair, branching and inspection can close that gap within fixed mass, energy and time limits.
+
+**V5 is on `main`.** It studies when to spend scarce resources on prevention or repair. **V6 is active research** on [`research/v6.0`](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0) in [draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2). All results are simulations under assumed failure rates. Physical validation remains open.
+
+## V6 progress through Phase 8
+
+[Phase 8 report and replay instructions](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0/research/v6/phase8) · [Simulation code](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0/simulator/v6/phase8) · [Working paper](https://github.com/eeyung1/von-neumann-probe/blob/research/v6.0/research/v6/PAPER.md)
+
+Earlier experiments found that a spare branch can absorb early losses, but transfer delays can erase the advantage. A third verifier helped most when it used a different reference. In Phase 7, the one-backup design met the 95% reliability criterion in five original scenarios and only one under wider stress.
+
+Phase 8 added two independently powered clearance stations and tested 27 combinations of hardware and forecast settings. The selected design met the 95% lower confidence bound in **five of five original scenarios and four of five under stress**. With expensive transfers, the worst-case estimate was 95.1214% and the lower bound was **94.9819%**. The full reliability requirement remains open.
+
+All nine forecast settings for the two-station design tied on the worst-case score. The selected rule always triggered, so this experiment leaves the value of using forecast history unresolved.
+
+## V5 research
 
 **Can one bounded repair improve on protecting seven early builds?** In one synthetic development scenario P6 gained 1,688 joint successes per million paired missions over P2. All three hardware designs followed the same recovery paths. The cost of prevention and real defect exposure remain unknown.
 
