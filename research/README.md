@@ -1,6 +1,6 @@
 # Research roadmap
 
-**30 December 2026 · Maintainer work paused after V5.0 · Open to contributions**
+**31 December 2026 · Synthetic development benchmark available for review**
 
 Can a fleet recover from an early failure more reliably than it can prevent that failure using the same resources? A mission needs at least 50 conforming generation-six probes by day 600, zero defective releases at any generation and compliance with every hard limit. The target probability is 95%. No physical reliability claim has been established.
 
@@ -8,9 +8,10 @@ Can a fleet recover from an early failure more reliably than it can prevent that
 |---|---|
 | V4 executable baseline, `961d159` | [Blueprint](../BLUEPRINT_V4.md), [tests](../tests/) and [reference benchmarks](../benchmarks/README.md) |
 | V5.0 design freeze, `9ee832f` | [Mathematics](../BLUEPRINT_V5.md), [experiment protocol](v5/PROTOCOL.md) and [numerical anchors](v5/study.json) |
-| Proposed V5.0.1 through V5.5 | The work below. The 21 policy and hardware combinations are planned experiments. No V5 trials have run. |
+| V5.1 to V5.4 development | [Integrated event runs, 584 timing cases and 21 paired results](v5/DEVELOPMENT.md). The frozen V5.0 study remains unchanged. |
+| V5.5 review | Independent reproduction, cost calibration and held-out evaluation are open. |
 
-[Start a contribution](../CONTRIBUTING.md). Branch from `research/v5.0-protocol`. Pick one ID below. The first six questions can be explored independently while the maintainer is away. Keep the frozen study intact and put proposed amendments in new files.
+[Start a contribution](../CONTRIBUTING.md). Branch from `research/v5.0-protocol`. Pick one ID below. The first six questions can be explored independently. Keep the frozen study intact and put proposed amendments in new files.
 
 ## V5.0.1 · Proposed engineering amendments
 
@@ -80,4 +81,4 @@ At hour 120 a C failure would need about 76.9% material salvage to afford a fres
 | V5.4 | Paired benchmarks and sensitivity | Report all 21 cells including infeasible cases. Preserve seeds, scenario IDs and paired uncertainty limits. Confirmatory comparisons require frozen, justified population inputs. |
 | V5.5 | Independent review and publication | A second reviewer reproduces the results from a clean checkout. Publish limitations, negative results and revision IDs alongside any conclusions. |
 
-Retain C as the accounting reference and P2 as the prevention comparator. Revisit both when evidence warrants it. The next maintainer step is to review V5.0.1 proposals before committing to simulator behavior.
+Retain C as the accounting reference and P2 as the prevention comparator. Revisit both when evidence warrants it. Review the synthetic assumptions first. The [development report](v5/DEVELOPMENT.md) distinguishes completed checks from unresolved engineering questions.

@@ -1,6 +1,6 @@
 # Contributing to Von Neumann Probe
 
-The maintainer has paused V5 implementation. You can still submit a calculation, a counterexample, a test or a proposed change for later review. The project studies computational reliability. Keep examples offline and reproducible.
+V5 development experiments are available for independent replay. You can still submit a calculation, a counterexample, a test or a proposed change for later review. The project studies computational reliability. Keep examples offline and reproducible.
 
 ## Pick a question
 
@@ -34,7 +34,7 @@ python3 -B -m benchmarks
 git diff --check
 ```
 
-These commands test the V4 baseline. Include a separate command or a worked derivation for your contribution. Add regression tests for code changes. Investigate mismatches without regenerating the reference to make them pass. Label skipped or unavailable checks.
+These commands run the V4 and V5 tests and reproduce the V4 baseline. Run `python3 -B -m simulator.v5.replay --workers 4` for the full V5 development comparison. Include a separate command or a worked derivation for your contribution. Add regression tests for code changes. Investigate mismatches without regenerating the reference to make them pass. Label skipped or unavailable checks.
 
 For experiments, include units, assumptions, inputs, seeds, denominators and uncertainty. Distinguish analytical results, synthetic examples and measurements. Give a source and permission to share any external dataset. Keep personal information, credentials and machine-specific paths out of the diff.
 

@@ -56,7 +56,7 @@ def resource(hist):
         if remaining <= 0:
             break
     return dict(mean=fsum(x * w for x, w in hist.items()) / n,
-                maximum=max(hist), worst_5_mean=tail * 20 / n)
+                maximum=max(hist), worst_5_mean=min(float(max(hist)), tail * 20 / n))
 
 
 def frontier(rows):

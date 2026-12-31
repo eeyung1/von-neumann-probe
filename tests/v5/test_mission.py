@@ -42,6 +42,12 @@ class MissionTests(unittest.TestCase):
         self.assertEqual(action["time_h"] - decision["time_h"], 2)
         self.assertEqual(decision["transit_kg"], {"kit": D(".01")})
         self.assertFalse(action["transit_kg"])
+        self.assertEqual(decision["transfer_id"], action["transfer_id"])
+        self.assertEqual(decision["donor_before"]["energy_kwh"]
+                         - decision["donor_after"]["energy_kwh"], 1)
+        self.assertEqual(decision["kw"], D(".5"))
+        with self.assertRaises(ValueError):
+            Case(transit=0, dispatch_kwh=1)
         self.assertFalse(any("defective" in x for x in r["events"]))
         self.assertEqual(run("P5", failures=case.failures, loss=1)["K"], 48)
 

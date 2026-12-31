@@ -1,0 +1,610 @@
+{
+  "synthetic": true,
+  "policy": "P6",
+  "hardware": "C",
+  "run": 0,
+  "scenario": "transfer",
+  "depth": 6,
+  "K": 56,
+  "B": false,
+  "H": true,
+  "J": true,
+  "released": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126
+  ],
+  "reachable_g6": 56,
+  "defects": [],
+  "missed": [],
+  "expired": [],
+  "eligible": true,
+  "detected": true,
+  "attempted": true,
+  "completed": true,
+  "capacity": 8,
+  "action": "sibling_transfer_partial",
+  "refusals": [
+    [
+      4,
+      "local_partial",
+      8,
+      [
+        "insufficient local stock for material 'kit'"
+      ]
+    ],
+    [
+      4,
+      "local_partial",
+      4,
+      [
+        "insufficient local stock for material 'kit'"
+      ]
+    ],
+    [
+      4,
+      "local_partial",
+      2,
+      [
+        "insufficient local stock for material 'kit'"
+      ]
+    ]
+  ],
+  "mass_kg": "10822.51",
+  "energy_kwh": "2091285.06",
+  "peak_kw": "25",
+  "elapsed_h": "14400",
+  "reserved_kit_kg": "0.02",
+  "assigned_kits": 126,
+  "events": [
+    {
+      "run": 0,
+      "scenario": "transfer",
+      "policy": "P6",
+      "hardware": "C",
+      "time_h": "3600",
+      "slot": 4,
+      "parent": 1,
+      "event": "start",
+      "workshop": 1,
+      "cause_scope": "slot",
+      "before": {
+        "slot": 4,
+        "mass": {
+          "standard": "100"
+        },
+        "energy_kwh": "20000",
+        "consumed_mass": {},
+        "consumed_energy_kwh": "0",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "0",
+        "repair_cycles": 0
+      },
+      "after": {
+        "slot": 4,
+        "mass": {
+          "standard": "100"
+        },
+        "energy_kwh": "20000",
+        "consumed_mass": {},
+        "consumed_energy_kwh": "0",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "0",
+        "repair_cycles": 0
+      },
+      "disposition": "started",
+      "transit_kg": {},
+      "transit_kwh": "0"
+    },
+    {
+      "run": 0,
+      "scenario": "transfer",
+      "policy": "P6",
+      "hardware": "C",
+      "time_h": "4680",
+      "slot": 4,
+      "parent": 1,
+      "event": "failure",
+      "workshop": 1,
+      "cause_scope": "slot",
+      "before": {
+        "slot": 4,
+        "mass": {
+          "standard": "100"
+        },
+        "energy_kwh": "20000",
+        "consumed_mass": {},
+        "consumed_energy_kwh": "0",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "0",
+        "repair_cycles": 0
+      },
+      "duration_h": "1080",
+      "kw": "17.44301851851851851851851852",
+      "after": {
+        "slot": 4,
+        "mass": {
+          "standard": "2.50"
+        },
+        "energy_kwh": "1161.54",
+        "consumed_mass": {
+          "standard": "97.50"
+        },
+        "consumed_energy_kwh": "18838.46",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "1080",
+        "repair_cycles": 0
+      },
+      "disposition": "failed",
+      "transit_kg": {},
+      "transit_kwh": "0"
+    },
+    {
+      "run": 0,
+      "scenario": "transfer",
+      "policy": "P6",
+      "hardware": "C",
+      "time_h": "4680",
+      "slot": 4,
+      "parent": 1,
+      "event": "detect",
+      "workshop": 1,
+      "cause_scope": "slot",
+      "before": {
+        "slot": 4,
+        "mass": {
+          "standard": "2.50"
+        },
+        "energy_kwh": "1161.54",
+        "consumed_mass": {
+          "standard": "97.50"
+        },
+        "consumed_energy_kwh": "18838.46",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "1080",
+        "repair_cycles": 0
+      },
+      "transfer_id": "g2",
+      "donor": 3,
+      "donor_before": {
+        "slot": 3,
+        "mass": {
+          "standard": "2.49",
+          "kit": "0.01"
+        },
+        "energy_kwh": "1161.54",
+        "consumed_mass": {
+          "standard": "97.50"
+        },
+        "consumed_energy_kwh": "18838.46",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "1080",
+        "repair_cycles": 0
+      },
+      "donor_after": {
+        "slot": 3,
+        "mass": {
+          "standard": "2.49"
+        },
+        "energy_kwh": "1160.54",
+        "consumed_mass": {
+          "standard": "97.50"
+        },
+        "consumed_energy_kwh": "18838.46",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0.01",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "1080",
+        "repair_cycles": 0
+      },
+      "duration_h": 2,
+      "kw": "0.5",
+      "observed_failure": true,
+      "decision": "sibling_transfer_partial",
+      "candidates": [
+        {
+          "kind": "local_partial",
+          "cap": 8,
+          "feasible": false,
+          "reasons": [
+            "insufficient local stock for material 'kit'"
+          ]
+        },
+        {
+          "kind": "local_partial",
+          "cap": 4,
+          "feasible": false,
+          "reasons": [
+            "insufficient local stock for material 'kit'"
+          ]
+        },
+        {
+          "kind": "local_partial",
+          "cap": 2,
+          "feasible": false,
+          "reasons": [
+            "insufficient local stock for material 'kit'"
+          ]
+        },
+        {
+          "kind": "sibling_transfer_partial",
+          "cap": 8,
+          "feasible": true,
+          "reasons": []
+        }
+      ],
+      "after": {
+        "slot": 4,
+        "mass": {
+          "standard": "2.50"
+        },
+        "energy_kwh": "1161.54",
+        "consumed_mass": {
+          "standard": "97.50"
+        },
+        "consumed_energy_kwh": "18838.46",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0.01",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "1080",
+        "repair_cycles": 0
+      },
+      "disposition": "sibling_transfer_partial",
+      "transit_kg": {
+        "kit": "0.01"
+      },
+      "transit_kwh": "0"
+    },
+    {
+      "run": 0,
+      "scenario": "transfer",
+      "policy": "P6",
+      "hardware": "C",
+      "time_h": "4682",
+      "slot": 4,
+      "parent": 1,
+      "event": "intervene",
+      "workshop": 1,
+      "cause_scope": "slot",
+      "before": {
+        "slot": 4,
+        "mass": {
+          "standard": "2.50"
+        },
+        "energy_kwh": "1161.54",
+        "consumed_mass": {
+          "standard": "97.50"
+        },
+        "consumed_energy_kwh": "18838.46",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0.01",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "1080",
+        "repair_cycles": 0
+      },
+      "transfer_id": "g2",
+      "donor": 3,
+      "waste_kg": {},
+      "waste_kwh": "0",
+      "duration_h": "16.4",
+      "plan": {
+        "policy": "P6",
+        "hardware": "C",
+        "failed_slot": 4,
+        "kind": "sibling_transfer_partial",
+        "cap": 8,
+        "restored_capacity": 8,
+        "detected_hour": "1080",
+        "start_hour": "1082",
+        "end_hour": "1098.4",
+        "required_mass": {
+          "kit": "0.01"
+        },
+        "required_energy_kwh": "215",
+        "donor_slot": 3,
+        "transfer_mass": {
+          "kit": "0.01"
+        },
+        "transfer_energy_kwh": "0",
+        "transfer_loss_fraction": "0",
+        "dispatch_mass": {},
+        "dispatch_energy_kwh": "1",
+        "power_loads": [
+          {
+            "load_id": "policy:P6:slot4:stage0",
+            "workshop": "4",
+            "start_hour": "1082",
+            "end_hour": "1083",
+            "kw": "2"
+          },
+          {
+            "load_id": "policy:P6:slot4:stage1",
+            "workshop": "4",
+            "start_hour": "1083",
+            "end_hour": "1085",
+            "kw": "4"
+          },
+          {
+            "load_id": "policy:P6:slot4:stage2",
+            "workshop": "4",
+            "start_hour": "1085",
+            "end_hour": "1089",
+            "kw": "3.75"
+          },
+          {
+            "load_id": "policy:P6:slot4:stage3",
+            "workshop": "4",
+            "start_hour": "1089",
+            "end_hour": "1095.4",
+            "kw": "25"
+          },
+          {
+            "load_id": "policy:P6:slot4:stage4",
+            "workshop": "4",
+            "start_hour": "1095.4",
+            "end_hour": "1098.4",
+            "kw": "10"
+          }
+        ],
+        "workshop": "4",
+        "synthetic": true
+      },
+      "after": {
+        "slot": 4,
+        "mass": {
+          "standard": "2.50"
+        },
+        "energy_kwh": "946.54",
+        "consumed_mass": {
+          "standard": "97.50",
+          "kit": "0.01"
+        },
+        "consumed_energy_kwh": "19053.46",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0.01",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "1096.4",
+        "repair_cycles": 1
+      },
+      "disposition": "sibling_transfer_partial",
+      "transit_kg": {},
+      "transit_kwh": "0"
+    },
+    {
+      "run": 0,
+      "scenario": "transfer",
+      "policy": "P6",
+      "hardware": "C",
+      "time_h": "4698.4",
+      "slot": 4,
+      "parent": 1,
+      "event": "recheck",
+      "workshop": 1,
+      "cause_scope": "slot",
+      "before": {
+        "slot": 4,
+        "mass": {
+          "standard": "2.50"
+        },
+        "energy_kwh": "946.54",
+        "consumed_mass": {
+          "standard": "97.50",
+          "kit": "0.01"
+        },
+        "consumed_energy_kwh": "19053.46",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0.01",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "1096.4",
+        "repair_cycles": 1
+      },
+      "votes": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "check_kwh": [
+        15,
+        15
+      ],
+      "check_hours": [
+        1.5,
+        1.5
+      ],
+      "after": {
+        "slot": 4,
+        "mass": {
+          "standard": "2.50"
+        },
+        "energy_kwh": "946.54",
+        "consumed_mass": {
+          "standard": "97.50",
+          "kit": "0.01"
+        },
+        "consumed_energy_kwh": "19053.46",
+        "committed_mass": {},
+        "committed_energy_kwh": "0",
+        "outbound_mass_kg": "0",
+        "outbound_energy_kwh": "0",
+        "inbound_mass_kg": "0.01",
+        "inbound_energy_kwh": "0",
+        "time_used_hours": "1096.4",
+        "repair_cycles": 1
+      },
+      "disposition": "release",
+      "transit_kg": {},
+      "transit_kwh": "0"
+    }
+  ],
+  "truth": [
+    {
+      "slot": 4,
+      "defective": false,
+      "bad_reference": false
+    }
+  ]
+}

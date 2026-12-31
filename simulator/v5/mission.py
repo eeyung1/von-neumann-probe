@@ -35,6 +35,7 @@ class Case:
     name: str = "development"
     run: int = 0
     failures: dict[int, Failure] = field(default_factory=dict)
+    scope: str = "slot"
     outage: int = 7  # first generation lost, 7 means survives
     defects: tuple[int, ...] = ()
     false_accepts: tuple[int, ...] = ()
@@ -58,6 +59,8 @@ class Case:
                 core.node_for_slot(slot)
         if not 1 <= self.outage <= 7 or not set(self.kit_slots) <= set(G2):
             raise ValueError("invalid outage or kit position")
+        if self.transit < 0 or self.dispatch_kwh < 0 or self.dispatch_kwh > self.transit * 25:
+            raise ValueError("dispatch must fit the transport power and time envelope")
         if len(set(self.kit_slots)) != len(self.kit_slots):
             raise ValueError("duplicate kit reservation")
 
@@ -153,6 +156,11 @@ class Mission:
             return decision.decline_reason
         self.claim = action
         if action.donor_slot is not None:
+            # The parent workshop is idle between detection and delivery.
+            # The closed donor pays the dispatch debit in this later shift.
+            if action.dispatch_energy_kwh:
+                ledger.power.add_load("dispatch", str(slot), hour, action.start_hour,
+                                      action.dispatch_energy_kwh / self.case.transit, slot)
             ledger.create_transfer("g2", action.donor_slot, slot,
                                    mass=action.transfer_mass, energy=action.transfer_energy_kwh,
                                    dispatch_energy=action.dispatch_energy_kwh,
@@ -200,7 +208,14 @@ class Mission:
             return "failed"
         if kind == "detect":
             self.detected.add(slot)
+            previous = ledger.balance(policies.sibling_slot(slot)) if self.trace else None
             decision = self.decide(slot, hour, ledger)
+            if self.trace and decision == "sibling_transfer_partial":
+                donor = self.claim.donor_slot
+                record.update(transfer_id="g2", donor=donor, donor_before=previous,
+                              donor_after=ledger.balance(donor), duration_h=case.transit,
+                              kw=self.claim.dispatch_energy_kwh / case.transit if case.transit else 0)
+
             record.update(observed_failure=True, decision=decision,
                           candidates=[asdict(c) for c in self.engine.log.decisions[-1].evaluations])
             if not self.engine.log.decisions[-1].selected and any(
@@ -211,7 +226,9 @@ class Mission:
         if kind == "intervene":
             a = self.claim
             if a.donor_slot is not None:
-                ledger.deliver("g2")
+                delivery = ledger.deliver("g2")
+                record.update(transfer_id="g2", donor=a.donor_slot, waste_kg=delivery.loss_mass,
+                              waste_kwh=delivery.loss_energy_kwh)
                 ledger.reconcile()
             if a.kind == "replacement":
                 ledger.record_build(slot, self.engine.hardware, start_hour=hour,
@@ -265,6 +282,12 @@ class Mission:
                 self.missed.update(active)
                 if active:
                     self.elapsed = (generation - 1) * 2 * WINDOW
+                    if self.trace:
+                        self.events.append(dict(run=self.case.run, scenario=self.case.name,
+                                                policy=self.engine.policy, hardware=self.engine.hardware,
+                                                event="outage", cause_scope="generation",
+                                                time_h=self.elapsed, missed=list(active),
+                                                disposition="abort"))
                 break
             for slot in active:
                 self.queue(slot, 0, "start")
@@ -278,7 +301,8 @@ class Mission:
                     row.update(run=self.case.run, scenario=self.case.name, policy=self.engine.policy,
                                hardware=self.engine.hardware, time_h=event.time, slot=slot,
                                parent=core.parent_slot(slot), event=event.kind,
-                               cause_scope="slot", before=ledger.balance(slot))
+                               workshop=core.parent_slot(slot) or 0,
+                               cause_scope=self.case.scope, before=ledger.balance(slot))
                 outcome = self.handle(slot, hour, event.kind, ledger, row)
                 totals = ledger.reconcile()
                 if self.trace:

@@ -1,6 +1,16 @@
 # Von Neumann Probe · V5 research
 
-**The maintainer has paused V5 implementation. Contributions are welcome.** V4 is the runnable baseline. V5.0 defines the experiment. Start with a small question from the roadmap and open a pull request against `research/v5.0-protocol`.
+**Can one bounded repair improve on protecting seven early builds?** In one synthetic development scenario P6 gained 1,688 joint successes per million paired missions over P2. All three hardware designs followed the same recovery paths. The cost of prevention and real defect exposure remain unknown.
+
+[Results and limitations](research/v5/DEVELOPMENT.md) · [21 cells](research/v5/results/paired.json) · [Failure challenges](research/v5/results/challenges.json) · [Example trace](research/v5/results/transfer.json)
+
+Run the checks from the repository root with CPython 3.12 or later. The last command repeats the development study offline, including one million paired missions per design. It leaves the frozen references unchanged.
+
+```sh
+python3 -B -m unittest discover
+python3 -B -m benchmarks
+python3 -B -m simulator.v5.replay --workers 4
+```
 
 [Research roadmap](research/README.md) · [Contributing](CONTRIBUTING.md) · [V5 blueprint](BLUEPRINT_V5.md) · [Protocol](research/v5/PROTOCOL.md) · [Study data](research/v5/study.json)
 
