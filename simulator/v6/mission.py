@@ -33,12 +33,30 @@ class Generation:
     repair: tuple
 
 
-def draw(seed, block, n, regime):
+def latent_states(innovations, transform, rho=0, scope="all"):
+    """Stationary Gaussian drivers, optionally retaining only reference memory."""
+    if not 0 <= rho <= 1 or scope not in ("all", "references"):
+        raise ValueError("invalid persistence model")
+    if rho == 0:
+        return innovations @ transform.T
+    if scope == "references":
+        basis, _ = np.linalg.qr(transform[3:].T)
+        memory = (innovations @ basis) @ basis.T
+    else:
+        memory = innovations.copy()
+    residual = innovations - memory
+    scale = np.sqrt(1-rho*rho)
+    for g in range(1, memory.shape[1]):
+        memory[:, g] = rho*memory[:, g-1] + scale*memory[:, g]
+    return (residual + memory) @ transform.T
+
+
+def draw(seed, block, n, regime, *, rho=0, scope="all"):
     if regime not in PLAN["regimes"]:
         raise ValueError("unknown dependence regime")
     rng = np.random.default_rng([seed, block])
     transform = factor(PLAN["shared_correlation"] if regime == "shared" else np.eye(5))
-    latent = ndtr(rng.standard_normal((n, 6, 5)) @ transform.T)
+    latent = ndtr(latent_states(rng.standard_normal((n, 6, 5)), transform, rho, scope))
     lo, hi = PLAN["yield_loss_multiplier"]
     result = []
     for g, widths in enumerate(zip(*SLOTS.values())):
@@ -130,15 +148,22 @@ def thresholds(d):
     return np.split(np.array(d.losses()), np.cumsum(d.slots)[:-1])
 
 
-def evaluate(d, generations, acceptance=None):
+def evaluate(d, generations, acceptance=None, *, route=None, diagnostics=False):
     n = len(generations[0].power)
     live = np.ones((n, 1), dtype=bool)
     bad = np.zeros(n, dtype=bool)
+    if diagnostics:
+        bad_generations = np.zeros(n, dtype=np.int8)
+    if route is not None and d.topology != "three":
+        raise ValueError("G3 reassignment requires the three-child schedule")
     stock = np.full(n, d.units)
     counts = dict.fromkeys(("attempts", "restored", "stock", "time", "depot",
                             "queued", "spent", "power", "false_reject", "claims"), 0)
     for g, (gen, losses) in enumerate(zip(generations, thresholds(d), strict=True)):
-        active = eligible(live, d.topology, g)
+        if g == 2 and route is not None:
+            active = route(d, live, gen.power, counts)
+        else:
+            active = eligible(live, d.topology, g)
         width = active.shape[1]
         counts["power"] += int(np.count_nonzero(gen.power & active.any(axis=1)))
         active &= ~gen.power[:, None]
@@ -156,7 +181,12 @@ def evaluate(d, generations, acceptance=None):
         live = built & passed[:, :width]
         defect = gen.defect[:, :width]
         counts["false_reject"] += int(np.count_nonzero(built & ~live & ~defect))
-        bad |= (live & defect).any(axis=1)
+        released = (live & defect).any(axis=1)
+        bad |= released
+        if diagnostics:
+            bad_generations += released
+    if diagnostics:
+        counts["repeated_bad"] = int(np.count_nonzero(bad_generations >= 2))
     terminals = (live & ~defect).sum(axis=1)
     short = terminals < 50
     success = ~(bad | short)

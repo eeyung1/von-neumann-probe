@@ -56,6 +56,6 @@ python3 -B -m simulator.v6 --check
 
 The pilot used CPython 3.12.16 with the pinned NumPy and SciPy versions. Omit `--check` to print a fresh JSON report. The check compares all fields without overwriting the reference. V4 and V5 retain their standard-library workflow. Without the extra dependencies, the V6 mission and optimizer tests are skipped.
 
-## What to test next
+## Follow-up
 
-Measure the cost of redirecting G3 work and stress the model with persistent reference faults spanning multiple generations. Then compare the same topology with and without diverse references on newly reserved draws. This pilot uses independent environments across generations, a finite menu of dispatch rules and synthetic charges. It leaves arbitrary multistage optimization, independent review, external validation and the V5 confirmatory study open.
+[Phase 2](PHASE2.md) tests persistent reference faults, prices G3 reassignment and compares verifier lineages on new paired draws. Actual transfer costs still need measurement. This pilot uses independent environments across generations, a finite menu of dispatch rules and synthetic charges. It leaves arbitrary multistage optimization, independent review, external validation and the V5 confirmatory study open.

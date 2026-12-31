@@ -37,8 +37,11 @@ class Design:
     voters: int
     diverse: bool
     reserve: str
+    setup: float = 0
 
     def __post_init__(self):
+        if not 0 <= self.setup <= EFFORT or (self.setup and self.topology != "three"):
+            raise ValueError("invalid G3 routing charge")
         if self.topology not in SLOTS or self.voters not in (3, 5):
             raise ValueError("invalid topology or verifier size")
         if type(self.diverse) is not bool or self.reserve not in ALLOCATIONS:
@@ -46,7 +49,8 @@ class Design:
 
     @property
     def name(self):
-        return f"{self.topology}-{self.voters}-{'AB' if self.diverse else 'AA'}-{self.reserve}"
+        suffix = f"-setup{self.setup:g}" if self.setup else ""
+        return f"{self.topology}-{self.voters}-{'AB' if self.diverse else 'AA'}-{self.reserve}{suffix}"
 
     @property
     def slots(self):
@@ -68,7 +72,7 @@ class Design:
     def debit(self):
         return (self.units * PLAN["reserve_unit_effort"]
                 + 2 * (self.voters-3) * PLAN["extra_voter_effort"]
-                + self.diverse * PLAN["second_lineage_effort"])
+                + self.diverse * PLAN["second_lineage_effort"] + self.setup)
 
     @property
     def mass(self):

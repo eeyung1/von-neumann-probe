@@ -1,5 +1,9 @@
 # Von Neumann Probe · V6 research draft
 
+[Phase 2 results](research/v6/PHASE2.md) · [Persistence and routing protocol](research/v6/PHASE2_PROTOCOL.md)
+
+Under strong fault persistence, flexible three-child routing beat binary by 1.760 percentage points at the reference transfer cost. At 1.5 times that cost it fell behind by 0.314 points. Both designs used different verifier lineages. These synthetic comparisons assume three setup effort units for routing.
+
 [First V6 experiment](research/v6/README.md) · [Protocol](research/v6/PROTOCOL.md) · [Reproduce all 56 policies](research/v6/README.md#replay)
 
 A three-child schedule with two verifier lineages gained 2,848 joint successes per 100,000 synthetic missions against the V6 binary comparator under shared faults. All seven recovery allocations tied for this design in training. Physical performance remains unknown.
