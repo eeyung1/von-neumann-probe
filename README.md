@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 **V5 is on `main`.** It studies when to spend scarce resources on prevention or repair. **V6 is active research** on [`research/v6.0`](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0) in [draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2). All results are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 progress through Phase 8
+## V6 progress through Phase 9
+
+[Phase 9 shared power loss](research/v6/phase9/README.md) · [Protocol](research/v6/phase9/PROTOCOL.md) · [Results](research/v6/phase9/results.json) · [Simulation](simulator/v6/phase9) · [Numerical audit](research/v6/phase9/audit.py)
+
+With one million fresh simulated missions per scenario, **four of five scenarios** met the 95% lower bound when emergency shutdowns were independent of regular outages. Only **one of five** passed when those outages overlapped as much as their individual probabilities allowed. In the degraded case, raising the conditional emergency shutdown probability during a double regular outage from 5% to about 8.57% exhausted the margin. The actual degree of overlap remains unknown.
+
+### Phase 8 and earlier work
 
 [Phase 8 report and replay instructions](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0/research/v6/phase8) · [Simulation code](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0/simulator/v6/phase8) · [Working paper](https://github.com/eeyung1/von-neumann-probe/blob/research/v6.0/research/v6/PAPER.md)
 
