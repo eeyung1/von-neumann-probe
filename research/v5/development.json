@@ -1,0 +1,14 @@
+{
+  "name": "late-failure-1",
+  "namespace": "v5.0-development",
+  "seed": 731,
+  "generator": "shake256-be64-v1",
+  "replicates": 1000000,
+  "population_scenarios": 1,
+  "outage_per_generation": 0.005,
+  "false_release_per_released_slot": 0.00005,
+  "recovery_functional_probability": 0.9,
+  "failure_hour": 1080,
+  "g2_kit_slots": [3, 5],
+  "description": "One synthetic development scenario. Use the analytical yields as first attempts, perfect detection, no salvage, independent generation outages, independent silent false releases and a single repair outcome per G2 slot. Each parent has its own 25 kW supply. Two internal 10 g repair kits displace standard material in every policy. No priced prevention penalty, external spares or empirical defect ceiling."
+}
