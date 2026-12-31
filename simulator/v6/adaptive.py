@@ -122,7 +122,7 @@ def reassign(d, case, ready, second, handoff):
     return owners, moved
 
 
-def simulate(strategy, binary, inputs, case):
+def simulate(strategy, binary, inputs, case, *, station_rule=None):
     data, enabled, backup, handoff = inputs
     d, losses = budget(strategy, binary)
     if d.energy+case.service*P4["service_kw"] > LIMIT_KWH:
@@ -153,7 +153,10 @@ def simulate(strategy, binary, inputs, case):
                 if g == 5 and not binary:
                     parents = TERMINAL
                 available = backup[:, g-3] & (strategy.stations == 2)
-                start = stations(ready, lag, case.service, available)
+                if station_rule is None:
+                    start = stations(ready, lag, case.service, available)
+                else:
+                    start = station_rule(ready, lag, case.service, g-3, stats)
                 first = start+hours
                 second = np.maximum(first, d.window)+hours
                 if g == 5 and strategy.late and not binary:
@@ -177,7 +180,11 @@ def simulate(strategy, binary, inputs, case):
         if g == 0:
             first_two = live[:, :2].copy()
         bad_gens += bad.any(axis=1)
-    stats["joint"] = (bad_gens == 0) & ((live & ~bad).sum(axis=1) >= 50)
+    short = (live & ~bad).sum(axis=1) < 50
+    if station_rule is not None:
+        stats["short"] = short
+        stats["overlap"] = short & (bad_gens > 0)
+    stats["joint"] = (bad_gens == 0) & ~short
     stats["repeated"] = bad_gens >= 2
     stats["bad"] = bad_gens > 0
     return first_two, stats
