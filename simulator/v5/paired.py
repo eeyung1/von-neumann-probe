@@ -39,10 +39,18 @@ RECOVER = int(CONFIG["recovery_functional_probability"] * SCALE)
 PROFILE = {p: (4, 6, 7).index(n) for p, n in anchors.POLICY_PROTECTED_SLOTS.items()}
 
 
-def draw(index):
+def draw_words(index):
     """Fixed offsets encode cause, attempt and slot, which determines generation."""
     raw = shake_256(KEY + b"/" + index.to_bytes(8, "big")).digest(WORDS.size)
-    numbers = WORDS.unpack(raw)
+    return WORDS.unpack(raw)
+
+
+def draw(index):
+    return classify(draw_words(index))
+
+
+def classify(numbers):
+    """Apply the baseline thresholds to a fixed indexed draw."""
     outage = next((i+1 for i, v in enumerate(numbers[252:258]) if v < OUTAGE), 7)
     length = (1 << min(outage, 7)) - 2
     potential = [(i, v) for i, v in enumerate(numbers[:length]) if v < MAX_FAIL[i]]
