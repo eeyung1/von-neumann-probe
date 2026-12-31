@@ -6,6 +6,8 @@ Von Neumann Probe · V6 research paper · Working draft for independent review
 
 [Study protocol](PHASE5_PROTOCOL.md) · [Parameters and seeds](phase5-plan.json) · [Paired results](phase5.json) · [Simulator](../../simulator/v6) · [Tests](../../tests/v6)
 
+**Follow-up.** [Phase 6](PHASE6.md) tests the capacity forecast proposed below. The frozen selection missed the required lower bound in two scenarios. The original Phase 5 results and assumptions are preserved here.
+
 ## Abstract
 
 A binary fleet loses its ability to reach 50 terminal probes if one of four second-generation builds fails and no recovery is available. A third founding branch can absorb that loss, but it shortens each build window and increases sensitivity to shared infrastructure. We compared seven policies across 36 synthetic conditions. In the primary one-million-mission comparison, two clearance stations, conditional use of a third verifier and late reassignment produced **97.6627% joint success**, versus **94.4383%** for the earlier adaptive policy. The gain was 3.2244 percentage points with a simultaneous 95% interval of 3.1508 to 3.2979 points. The new policy lost under degraded and severe conditions. A separate analysis varying only station availability placed the crossover at an estimated **5.27% outage probability** per generation. The earlier policy had the lowest worst-case loss on the finite screen. These results identify clearance availability as a priority for measurement. No physical reliability claim follows from the simulation.

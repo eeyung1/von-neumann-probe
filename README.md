@@ -1,5 +1,9 @@
 # Von Neumann Probe · V6 research draft
 
+[Phase 6 validation](research/v6/PHASE6.md) · [Frozen protocol](research/v6/PHASE6_PROTOCOL.md) · [Selection record](research/v6/phase6-lock.json) · [Validation data](research/v6/phase6.json)
+
+The frozen policy cleared the 95% lower bound in three of five synthetic scenarios. It missed in nominal and degraded conditions. A separate one-backup forecast comparison warrants a fresh test. The reliability target remains unresolved across the full set.
+
 [V6 research paper](research/v6/PAPER.md) · [Phase 5 protocol](research/v6/PHASE5_PROTOCOL.md) · [Robustness results](research/v6/phase5.json)
 
 In one million synthetic missions, two clearance stations, dynamic inspection and terminal reassignment achieved 97.6627% joint success against 94.4383% for the Phase 4 switch. The ranking reversed under stress. With other primary inputs held fixed, the estimated advantage disappeared near a 5.27% backup outage probability per generation.
