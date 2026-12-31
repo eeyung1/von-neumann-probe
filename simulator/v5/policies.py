@@ -256,6 +256,7 @@ class RecoveryContext:
     workshop_caps_kw: Mapping[str, Any] | None = None
     existing_loads: Iterable[Any] = ()
     material: str = "standard"
+    partial_material: str | None = None
     unknown_limits: tuple[str, ...] = ()
     supported_caps: tuple[int, ...] = PARTIAL_CAPS
     transfer_loss_fraction: Any = ZERO
@@ -674,6 +675,8 @@ class PolicyEngine:
     ) -> tuple[bool, list[str], SelectedAction | None]:
         reasons: list[str] = []
         material = context.material
+        if kind != "replacement" and context.partial_material is not None:
+            material = context.partial_material
         if not isinstance(material, str) or not material:
             raise ValueError("material must be a nonempty string")
         if not isinstance(context.workshop, str) or not context.workshop:
