@@ -1,0 +1,3 @@
+# Corrected power report
+
+Grok reports 9173/10000 joint passes. Arithmetic verified: estimate 0.9173, SE 0.0027542823021614905, approximate 95% interval [0.9119016066877634, 0.9226983933122366]. This interval quantifies resampling error only, conditional on the pilot model. Actual paired counts, simulator provenance, cross-scenario dependence and executable resampling procedure remain unverified. Request all five integer 16-cell vectors and code. Seed 61001 is exposed for planning and must never be used for independent confirmation; 61002 is planning-only. Select a new confirmation seed after protocol freeze. No merge or confirmation claimed.
