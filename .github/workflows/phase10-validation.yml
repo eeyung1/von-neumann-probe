@@ -1,0 +1,23 @@
+name: Phase 10 validation
+on:
+  push:
+    branches: [research/v6.0]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    if: github.ref == 'refs/heads/research/v6.0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r research/v6/requirements.txt
+      - run: python -B -m unittest discover
+      - run: python -B research/v6/phase9/audit.py
+      - run: python -B research/v6/phase10/validate.py
+      - run: python -B research/v6/phase10/power_bounds.py
+      - run: python -B -m simulator.v6.phase9 check --workers 4
