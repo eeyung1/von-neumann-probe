@@ -289,6 +289,7 @@ class EventClock:
     def __init__(self) -> None:
         self._heap: list[tuple[tuple[Decimal, int, int, int], Event]] = []
         self._sequence = count()
+        self._last = None
 
     def schedule(self, time: Any, phase: int, node: int, kind: str,
                  data: Mapping[str, Any] | None = None) -> Event:
@@ -298,6 +299,8 @@ class EventClock:
         _validate_node(node)
         if not isinstance(kind, str) or not kind:
             raise ValueError("kind must be a nonempty string")
+        if self._last is not None and (when, phase, node) < self._last:
+            raise ValueError("event would precede an already processed event")
         sequence = next(self._sequence)
         event = Event(when, phase, node, kind, data, sequence)
         heappush(self._heap, ((when, phase, node, sequence), event))
@@ -306,7 +309,9 @@ class EventClock:
     def pop(self) -> Event:
         if not self._heap:
             raise IndexError("event clock is empty")
-        return heappop(self._heap)[1]
+        key, event = heappop(self._heap)
+        self._last = key[:3]
+        return event
 
     def peek(self) -> Event:
         if not self._heap:
@@ -329,6 +334,12 @@ class EventClock:
 # ---------------------------------------------------------------------------
 
 
+def slot_window(slot: int) -> tuple[Decimal, Decimal]:
+    """Absolute hours. Odd ordinals are the first child of a pair."""
+    start = (2 * (generation(slot) - 1) + (slot + 1) % 2) * WINDOW_HOURS
+    return start, start + WINDOW_HOURS
+
+
 class AncestryLedger:
     """Tracks released slots 1..126, allowing at most one release per slot."""
 
@@ -344,6 +355,10 @@ class AncestryLedger:
                 raise ValueError(
                     f"slot {slot} requires ancestor slot {ancestor} released first")
         when = None if time is None else _nonneg(time, "release time")
+        if when is not None:
+            start, end = slot_window(slot)
+            if not start <= when <= end:
+                raise ValueError(f"slot {slot} release outside its assigned window")
         self._released[slot] = when
         return {
             "slot": slot,
@@ -821,7 +836,7 @@ class ResourceLedger:
         return {"slot": slot, "start_hour": start, "end_hour": end, "label": label}
 
     def record_build(self, slot: int, design: str, *, start_hour: Any = ZERO,
-                     material: str | None = None,
+                     material: str | None = None, workshop: str = "shared",
                      label: str | None = None) -> dict[str, Any]:
         if design not in HARDWARE:
             raise ValueError("design must be one of A, B or C")
@@ -838,6 +853,10 @@ class ResourceLedger:
         energy_value = budget["build_energy_kwh"]
         self._check_available(account, mass_map, energy_value)
         self._check_cumulative(account, mass_map, energy_value)
+        # Same uniform nominal load used by the replacement policy.
+        # Validate before mutating stock so a refused build costs nothing.
+        self.power.add_load(f"build:{slot}@{start}", workshop, start, end,
+                            energy_value / NOMINAL_BUILD_HOURS, slot)
         _sub_map(account.stock, mass_map)
         _add_map(account.consumed_mass, mass_map)
         account.energy_stock -= energy_value
@@ -935,6 +954,10 @@ class ResourceLedger:
         _validate_slot(recipient, "recipient")
         if donor == recipient:
             raise ValueError("donor and recipient must be different slots")
+        if parent_slot(donor) != parent_slot(recipient):
+            raise ValueError("transfers require siblings")
+        if generation(recipient) == 2 and donor > recipient:
+            raise ValueError("future G2 donor")
         donor_account = self._ensure(donor)
         recipient_account = self._ensure(recipient)
         if donor not in self.released_stock:

@@ -56,10 +56,10 @@ class TopologyTests(unittest.TestCase):
         self.assertEqual(first["time"], D("10"))
         with self.assertRaises(ValueError):
             ledger.release(1)  # at most one release per slot
-        ledger.release(2, time=D("10"))
-        ledger.release(3, time=D("20"))
+        ledger.release(2, time=D("1210"))
+        ledger.release(3, time=D("2420"))
         self.assertTrue(ledger.is_released(3))
-        self.assertEqual(ledger.release_time(3), D("20"))
+        self.assertEqual(ledger.release_time(3), D("2420"))
         self.assertFalse(ledger.can_release(3))
         with self.assertRaises(ValueError):
             ledger.release(4, time="-1")
@@ -72,7 +72,39 @@ class TopologyTests(unittest.TestCase):
             ledger.release(126)
 
 
+    def test_absolute_windows_and_anachronistic_release(self):
+        ledger = core.AncestryLedger()
+        ledger.release(1, 1080)
+        for when in (100, 2399, 3601):
+            with self.assertRaises(ValueError):
+                ledger.release(3, when)
+        ledger.release(3, 3600)
+        self.assertEqual(core.slot_window(126), (13200, 14400))
+
+    def test_ledger_rejects_wrong_or_future_g2_donor(self):
+        ledger = core.ResourceLedger()
+        ledger.release_stock(3)
+        ledger.release_stock(4)
+        for donor, target in [(3, 6), (4, 3)]:
+            with self.assertRaises(ValueError):
+                ledger.create_transfer("invalid", donor, target, energy=1)
+        self.assertFalse(ledger.transfers)
+        ledger.create_transfer("ok", 3, 4, energy=1)
+        ledger.reconcile()
+
+
 class EventClockTests(unittest.TestCase):
+    def test_no_travel_back_through_time_phase_or_node(self):
+        clock = core.EventClock()
+        clock.schedule(10, 1, 3, "check")
+        clock.pop()
+        for key in [(9, 2, 5), (10, 0, 4), (10, 1, 2)]:
+            with self.assertRaises(ValueError):
+                clock.schedule(*key, "stale")
+        clock.schedule(10, 1, 3, "second check")
+        clock.schedule(10, 2, 1, "new work")
+        self.assertEqual(len(list(clock)), 2)
+
     def test_same_timestamp_phase_and_node_order(self):
         clock = core.EventClock()
         # Inserted in reverse of the required order.
@@ -113,6 +145,18 @@ class EventClockTests(unittest.TestCase):
 
 
 class HardwareAndRepairConstantsTests(unittest.TestCase):
+    def test_build_load_and_atomic_overload_refusal(self):
+        ledger = core.ResourceLedger()
+        ledger.record_build(1, "C")
+        self.assertEqual(ledger.power.active_kw("shared", 500), D("18838.46") / 1080)
+        before = ledger.balance(2)
+        with self.assertRaises(ValueError):
+            ledger.record_build(2, "A")
+        self.assertEqual(before, ledger.balance(2))
+        ledger.record_build(2, "A", workshop="other")
+        self.assertEqual(ledger.power.active_kw("shared", 1080), 0)
+        ledger.reconcile()
+
     def test_synthetic_hardware_budgets(self):
         self.assertEqual([core.hardware_budget(d)["cycles"] for d in "ABC"],
                          [7, 3, 5])
