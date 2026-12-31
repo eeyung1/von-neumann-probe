@@ -1,0 +1,51 @@
+{
+  "files": {
+    "research/v6/phase8/lock.json": "02a32cf19d602f8bff60b0ff34e388bf3884c3bce792bff2ea266a36bff70348",
+    "research/v6/phase9/PROTOCOL.md": "318006e6ea8e8620706d6176bfe0d1be84a69b77776e4db8743a53aec1b56ae9",
+    "research/v6/phase9/plan.json": "17e7524b5ec992e0454c84e117a8b34fafa3aef8d487562a92e9c28e41723c0f",
+    "simulator/v6/phase9/__init__.py": "90380f02456094b4a839a4ae2fbe00c634a2766da0a78ba638465b64c3377ddf",
+    "simulator/v6/phase9/__main__.py": "a853cab74a246270108e19a133de092789c7543058c5b418035e8a62cc5d77bf",
+    "simulator/v6/phase9/power.py": "c4f8fd9d2eb2eae8fa18f02b71d89da85ce61e4bcbc9ac3b5863dc0072ead6d2",
+    "simulator/v6/phase9/study.py": "c40bfb3ff2ec6f962553e8b7d00e0cd72e0d7c9f40288043a7385a63b8d3aa18"
+  },
+  "plan": {
+    "alpha": 0.05,
+    "base": "8c975b578e9b252d3901b3755ccfff0be8b497eb",
+    "block": 2500,
+    "dependence_mix": [
+      0,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "extra_blackout": [
+      0,
+      0.001,
+      0.0025,
+      0.005,
+      0.01,
+      0.02
+    ],
+    "id": "v6-phase-9",
+    "n": 1000000,
+    "stress_seed": 60901,
+    "synthetic": true,
+    "target": 0.95
+  },
+  "selected": {
+    "cutoff": 0,
+    "minima": {
+      "common": 0.959531346848,
+      "degraded": 0.950962843936,
+      "expensive": 0.9506910843359999,
+      "nominal": 0.9535530274079999,
+      "severe": 0.960882837376
+    },
+    "modules": 2,
+    "quantile": 0.99,
+    "threshold": 0.01,
+    "worst": 0.9506910843359999
+  }
+}
