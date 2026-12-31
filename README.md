@@ -1,4 +1,10 @@
-# Von Neumann Probe · V5 research
+# Von Neumann Probe · V6 research draft
+
+[First V6 experiment](research/v6/README.md) · [Protocol](research/v6/PROTOCOL.md) · [Reproduce all 56 policies](research/v6/README.md#replay)
+
+A three-child schedule with two verifier lineages gained 2,848 joint successes per 100,000 synthetic missions against the V6 binary comparator under shared faults. All seven recovery allocations tied for this design in training. Physical performance remains unknown.
+
+## V5 research
 
 **Can one bounded repair improve on protecting seven early builds?** In one synthetic development scenario P6 gained 1,688 joint successes per million paired missions over P2. All three hardware designs followed the same recovery paths. The cost of prevention and real defect exposure remain unknown.
 
