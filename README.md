@@ -1,5 +1,9 @@
 # Von Neumann Probe · V6 research draft
 
+[V6 research paper](research/v6/PAPER.md) · [Phase 5 protocol](research/v6/PHASE5_PROTOCOL.md) · [Robustness results](research/v6/phase5.json)
+
+In one million synthetic missions, two clearance stations, dynamic inspection and terminal reassignment achieved 97.6627% joint success against 94.4383% for the Phase 4 switch. The ranking reversed under stress. With other primary inputs held fixed, the estimated advantage disappeared near a 5.27% backup outage probability per generation.
+
 [Phase 4 results](research/v6/PHASE4.md) · [Stress protocol](research/v6/PHASE4_PROTOCOL.md) · [Replay](research/v6/PHASE4.md#replay)
 
 The third verifier's benefit depended on its reference. In 150,000 synthetic missions with full carrier returns, an independent third reference reduced repeat missions from 151 to 5. Always sharing an existing reference left 151. A separate congestion test found a 49-terminal upper bound for the fixed three-child, three-bank design. Adaptive branching avoided that limit.

@@ -136,7 +136,7 @@ def child_lag(parent_lag, slack):
     return first, second
 
 
-def inspect_builds(d, data, g, loss, active, source, inheritance):
+def inspect_builds(d, data, g, loss, active, source, inheritance, *, enabled=None):
     """Inspect the combined intrinsic and inherited state of completed builds."""
     gen = data.gens[g]
     w = len(loss)
@@ -146,7 +146,10 @@ def inspect_builds(d, data, g, loss, active, source, inheritance):
     defect[:, :w] |= inherited
     passed = gates(gen, 5, d.diverse, defect=defect)
     if d.third:
-        passed &= (defect == data.third_error[g]) | data.third_open[:, g, None]
+        third_passed = (defect == data.third_error[g]) | data.third_open[:, g, None]
+        if enabled is not None:
+            third_passed |= ~enabled[:, None]
+        passed &= third_passed
     live = built & passed[:, :w]
     bad = live & defect[:, :w]
     return live, bad, built, inherited
