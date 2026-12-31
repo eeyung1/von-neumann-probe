@@ -77,12 +77,12 @@ def draw(seed, block, n, regime, *, rho=0, scope="all"):
     return result
 
 
-def gates(gen, voters, diverse):
+def gates(gen, voters, diverse, *, defect=None):
     p = PLAN["vote_error"]
     error = sum(comb(voters, i)*p**i*(1-p)**(voters-i)
                 for i in range(voters//2+1, voters+1))
     # Conditional on the references, independent votes within and across banks.
-    a, b = (gen.votes < error) == gen.defect
+    a, b = (gen.votes < error) == (gen.defect if defect is None else defect)
     return ((a | gen.reference[:, 0, None])
             & (b | gen.reference[:, int(diverse), None]))
 

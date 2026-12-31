@@ -1,0 +1,20 @@
+{
+  "id": "v6-phase-3",
+  "base": "0f37c1ed2d768107dc91c774b23c348811eeedee",
+  "synthetic": true,
+  "train_seed": 60331,
+  "check_seed": 60332,
+  "bank_seed": 60334,
+  "crossing_seed": 60333,
+  "train_n": 30000,
+  "check_n": 200000,
+  "crossing_n": 300000,
+  "block": 3000,
+  "persistence": [0, 0.9, 1],
+  "scales": [1, 1.5],
+  "inheritance": 0.5,
+  "routing_effort": 3,
+  "third_bank": {"kg": 0.1, "kwh": 35, "hours": 3.5, "effort": 0.65},
+  "repeat_penalty": 10,
+  "alpha": 0.05
+}

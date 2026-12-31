@@ -1,5 +1,9 @@
 # Von Neumann Probe · V6 research draft
 
+[Phase 3 results](research/v6/PHASE3.md) · [Inheritance and transport protocol](research/v6/PHASE3_PROTOCOL.md) · [Reproduce Phase 3](research/v6/PHASE3.md#replay)
+
+With one carrier and strict shifts, binary overtook flexible routing near 1.40× reference transfer cost. Allowing later workshops to absorb delays kept routing ahead through the modeled mass limit. In a separate synthetic test under strong persistence, an independent third verifier bank reduced missions with repeated defective releases from 237 to 6 per 200,000.
+
 [Phase 2 results](research/v6/PHASE2.md) · [Persistence and routing protocol](research/v6/PHASE2_PROTOCOL.md)
 
 Under strong fault persistence, flexible three-child routing beat binary by 1.760 percentage points at the reference transfer cost. At 1.5 times that cost it fell behind by 0.314 points. Both designs used different verifier lineages. These synthetic comparisons assume three setup effort units for routing.
