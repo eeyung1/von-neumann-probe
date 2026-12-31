@@ -6,6 +6,8 @@ P6 produced 962,805 joint successes per million trials. P2 produced 961,117. P6 
 
 The [frozen study](study.json) still has no registered population scenarios. This separate [development input](development.json) explores a single synthetic case. No calibration data, holdout observations or evaluation seeds were used. The 95% requirement remains unverified for hardware.
 
+The [reserve cost follow-up](RESERVE_COST.md) varies how much early prevention P6 gives up to fund readiness. It adds a separate exact probability check and leaves this original experiment unchanged.
+
 ## Results
 
 Each row below applies to A, B and C separately. The designs shared draws. Differences in mass and energy did not cross a feasibility boundary in this scenario, so the three designs do not provide independent replications.

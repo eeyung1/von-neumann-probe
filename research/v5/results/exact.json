@@ -1,0 +1,149 @@
+[
+  {
+    "policy": "P0",
+    "hardware": "A",
+    "expected": 0.9520175107398657,
+    "observed": 0.952321,
+    "standardized_error": 1.419970987977963
+  },
+  {
+    "policy": "P1",
+    "hardware": "A",
+    "expected": 0.9606436820105373,
+    "observed": 0.960958,
+    "standardized_error": 1.6165191059284016
+  },
+  {
+    "policy": "P2",
+    "hardware": "A",
+    "expected": 0.9608046072265707,
+    "observed": 0.961117,
+    "standardized_error": 1.609777785422125
+  },
+  {
+    "policy": "P3",
+    "hardware": "A",
+    "expected": 0.9565747451810964,
+    "observed": 0.956959,
+    "standardized_error": 1.885335649022646
+  },
+  {
+    "policy": "P4",
+    "hardware": "A",
+    "expected": 0.9520175107398657,
+    "observed": 0.952321,
+    "standardized_error": 1.419970987977963
+  },
+  {
+    "policy": "P5",
+    "hardware": "A",
+    "expected": 0.9611319796223272,
+    "observed": 0.961501,
+    "standardized_error": 1.9092492306088817
+  },
+  {
+    "policy": "P6",
+    "hardware": "A",
+    "expected": 0.9624771132754367,
+    "observed": 0.962805,
+    "standardized_error": 1.7253631038709898
+  },
+  {
+    "policy": "P0",
+    "hardware": "B",
+    "expected": 0.9520175107398657,
+    "observed": 0.952321,
+    "standardized_error": 1.419970987977963
+  },
+  {
+    "policy": "P1",
+    "hardware": "B",
+    "expected": 0.9606436820105373,
+    "observed": 0.960958,
+    "standardized_error": 1.6165191059284016
+  },
+  {
+    "policy": "P2",
+    "hardware": "B",
+    "expected": 0.9608046072265707,
+    "observed": 0.961117,
+    "standardized_error": 1.609777785422125
+  },
+  {
+    "policy": "P3",
+    "hardware": "B",
+    "expected": 0.9565747451810964,
+    "observed": 0.956959,
+    "standardized_error": 1.885335649022646
+  },
+  {
+    "policy": "P4",
+    "hardware": "B",
+    "expected": 0.9520175107398657,
+    "observed": 0.952321,
+    "standardized_error": 1.419970987977963
+  },
+  {
+    "policy": "P5",
+    "hardware": "B",
+    "expected": 0.9611319796223272,
+    "observed": 0.961501,
+    "standardized_error": 1.9092492306088817
+  },
+  {
+    "policy": "P6",
+    "hardware": "B",
+    "expected": 0.9624771132754367,
+    "observed": 0.962805,
+    "standardized_error": 1.7253631038709898
+  },
+  {
+    "policy": "P0",
+    "hardware": "C",
+    "expected": 0.9520175107398657,
+    "observed": 0.952321,
+    "standardized_error": 1.419970987977963
+  },
+  {
+    "policy": "P1",
+    "hardware": "C",
+    "expected": 0.9606436820105373,
+    "observed": 0.960958,
+    "standardized_error": 1.6165191059284016
+  },
+  {
+    "policy": "P2",
+    "hardware": "C",
+    "expected": 0.9608046072265707,
+    "observed": 0.961117,
+    "standardized_error": 1.609777785422125
+  },
+  {
+    "policy": "P3",
+    "hardware": "C",
+    "expected": 0.9565747451810964,
+    "observed": 0.956959,
+    "standardized_error": 1.885335649022646
+  },
+  {
+    "policy": "P4",
+    "hardware": "C",
+    "expected": 0.9520175107398657,
+    "observed": 0.952321,
+    "standardized_error": 1.419970987977963
+  },
+  {
+    "policy": "P5",
+    "hardware": "C",
+    "expected": 0.9611319796223272,
+    "observed": 0.961501,
+    "standardized_error": 1.9092492306088817
+  },
+  {
+    "policy": "P6",
+    "hardware": "C",
+    "expected": 0.9624771132754367,
+    "observed": 0.962805,
+    "standardized_error": 1.7253631038709898
+  }
+]

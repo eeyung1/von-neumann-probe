@@ -9,7 +9,7 @@ Can a fleet recover from an early failure more reliably than it can prevent that
 | V4 executable baseline, `961d159` | [Blueprint](../BLUEPRINT_V4.md), [tests](../tests/) and [reference benchmarks](../benchmarks/README.md) |
 | V5.0 design freeze, `9ee832f` | [Mathematics](../BLUEPRINT_V5.md), [experiment protocol](v5/PROTOCOL.md) and [numerical anchors](v5/study.json) |
 | V5.1 to V5.4 development | [Integrated event runs, 584 timing cases and 21 paired results](v5/DEVELOPMENT.md). The frozen V5.0 study remains unchanged. |
-| V5.5 review | Independent reproduction, cost calibration and held-out evaluation are open. |
+| V5.5 review preparation | [Exact audit and reserve cost sensitivity](v5/RESERVE_COST.md) and [calibration intake](v5/intake/README.md) are available. Independent review, physical calibration and held-out evaluation are open. |
 
 [Start a contribution](../CONTRIBUTING.md). Branch from `research/v5.0-protocol`. Pick one ID below. The first six questions can be explored independently. Keep the frozen study intact and put proposed amendments in new files.
 

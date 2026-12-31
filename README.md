@@ -2,7 +2,9 @@
 
 **Can one bounded repair improve on protecting seven early builds?** In one synthetic development scenario P6 gained 1,688 joint successes per million paired missions over P2. All three hardware designs followed the same recovery paths. The cost of prevention and real defect exposure remain unknown.
 
-[Results and limitations](research/v5/DEVELOPMENT.md) · [21 cells](research/v5/results/paired.json) · [Failure challenges](research/v5/results/challenges.json) · [Example trace](research/v5/results/transfer.json)
+**Where the reserve comes from matters.** Charging the same three modeled effort units to first-generation protection lost 1,602 successes per million against P2. Charging them to second-generation protection gained 1,402. The model has no measured conversion from effort to physical resources.
+
+[Reserve cost study](research/v5/RESERVE_COST.md) · [Calibration templates](research/v5/intake/README.md) · [Results and limitations](research/v5/DEVELOPMENT.md) · [21 cells](research/v5/results/paired.json) · [Failure challenges](research/v5/results/challenges.json) · [Example trace](research/v5/results/transfer.json)
 
 Run the checks from the repository root with CPython 3.12 or later. The last command repeats the development study offline, including one million paired missions per design. It leaves the frozen references unchanged.
 
