@@ -1,0 +1,103 @@
+{
+  "method": "Exact regular outage polygon vertices and greedy shutdown allocation using Phase 9 conditional lower bounds; exploratory, not fresh Monte Carlo or Python LP replay",
+  "candidate": {
+    "d": 0.01,
+    "lambda": 0.01,
+    "q": 0.005,
+    "bounds": {
+      "nominal": 0.9529994738739686,
+      "degraded": 0.95116049480286,
+      "severe": 0.9612891549167025,
+      "common": 0.9599933597483149,
+      "expensive": 0.9502760237483889
+    }
+  },
+  "grid": [
+    {
+      "d": 0,
+      "l": 0,
+      "q": 0.019814706610815164,
+      "binding": "expensive"
+    },
+    {
+      "d": 0,
+      "l": 0.01,
+      "q": 0.019814706610815164,
+      "binding": "expensive"
+    },
+    {
+      "d": 0,
+      "l": 0.05,
+      "q": 0.019814706610815164,
+      "binding": "expensive"
+    },
+    {
+      "d": 0.01,
+      "l": 0,
+      "q": 0.014977470488092877,
+      "binding": "expensive"
+    },
+    {
+      "d": 0.01,
+      "l": 0.01,
+      "q": 0.012580381455784957,
+      "binding": "expensive"
+    },
+    {
+      "d": 0.01,
+      "l": 0.05,
+      "q": 0.0028102322492810573,
+      "binding": "expensive"
+    },
+    {
+      "d": 0.02,
+      "l": 0,
+      "q": 0.010066382641304016,
+      "binding": "expensive"
+    },
+    {
+      "d": 0.02,
+      "l": 0.01,
+      "q": 0.005180036263353715,
+      "binding": "expensive"
+    },
+    {
+      "d": 0.02,
+      "l": 0.05,
+      "q": null
+    },
+    {
+      "d": 0.03,
+      "l": 0,
+      "q": 0.005079544539568133,
+      "binding": "expensive"
+    },
+    {
+      "d": 0.03,
+      "l": 0.01,
+      "q": 0.0001680753925546697,
+      "binding": "expensive"
+    },
+    {
+      "d": 0.03,
+      "l": 0.05,
+      "q": null
+    },
+    {
+      "d": 0.04,
+      "l": 0,
+      "q": 0.000014988613289119714,
+      "binding": "expensive"
+    },
+    {
+      "d": 0.04,
+      "l": 0.01,
+      "q": null
+    },
+    {
+      "d": 0.04,
+      "l": 0.05,
+      "q": null
+    }
+  ]
+}
