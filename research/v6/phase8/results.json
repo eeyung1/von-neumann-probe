@@ -1,0 +1,548 @@
+{
+  "alpha": 0.0005555555555555556,
+  "direct_pass": true,
+  "plan": {
+    "alarm_thresholds": [
+      0.01,
+      0.025,
+      0.05
+    ],
+    "alpha": 0.05,
+    "base": "67aeb1d8cfb065825e88af6764dbaca6025a531f",
+    "block": 2500,
+    "direct_n": 1000000,
+    "direct_seed": 60802,
+    "emergency": {
+      "clearances": 16,
+      "common_loss": [
+        0,
+        0.05
+      ],
+      "effort": 0.4,
+      "energy_kwh": 300,
+      "failure": 0.02,
+      "mass_kg": 0.65,
+      "startup_hours": 6,
+      "startup_kw": 10
+    },
+    "id": "v6-phase-8",
+    "modules": [
+      0,
+      1,
+      2
+    ],
+    "posterior_quantiles": [
+      0.5,
+      0.9,
+      0.99
+    ],
+    "screen_n": 25000,
+    "screen_seed": 60801,
+    "stress_n": 250000,
+    "stress_seed": 60803,
+    "synthetic": true,
+    "target": 0.95
+  },
+  "robust_pass": false,
+  "scenarios": {
+    "common": {
+      "conditional": {
+        "island": {
+          "off": {
+            "lower": 0.9843098009149253,
+            "rate": 0.985116,
+            "successes": 246279,
+            "upper": 0.985893292768969
+          },
+          "on": {
+            "lower": 0.9611517705347986,
+            "rate": 0.962408,
+            "successes": 240602,
+            "upper": 0.9636367118395173
+          }
+        },
+        "mixed": {
+          "off": {
+            "lower": 0.9843098009149253,
+            "rate": 0.985116,
+            "successes": 246279,
+            "upper": 0.985893292768969
+          },
+          "on": {
+            "lower": 0.9611517705347986,
+            "rate": 0.962408,
+            "successes": 240602,
+            "upper": 0.9636367118395173
+          }
+        },
+        "one": {
+          "off": {
+            "lower": 0.2728502425618393,
+            "rate": 0.27576,
+            "successes": 68940,
+            "upper": 0.2786830843240453
+          },
+          "on": {
+            "lower": 0.9529590584293506,
+            "rate": 0.954336,
+            "successes": 238584,
+            "upper": 0.9556859097735177
+          }
+        },
+        "two": {
+          "off": {
+            "lower": 0.9843098009149253,
+            "rate": 0.985116,
+            "successes": 246279,
+            "upper": 0.985893292768969
+          },
+          "on": {
+            "lower": 0.9611517705347986,
+            "rate": 0.962408,
+            "successes": 240602,
+            "upper": 0.9636367118395173
+          }
+        }
+      },
+      "direct": {
+        "bad": 4783,
+        "binary": 984320,
+        "emergency_missions": 397672,
+        "joint": 961665,
+        "lower": 0.961034987009237,
+        "missed": 112,
+        "rate": 0.961665,
+        "repeated": 2058,
+        "status": "pass",
+        "triggers": 1000000,
+        "upper": 0.9622881524849706
+      },
+      "stress_status": "pass",
+      "worst": {
+        "lower": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.9593106036144818
+        },
+        "rate": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.960566942624
+        },
+        "upper": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.9617958215306174
+        }
+      }
+    },
+    "degraded": {
+      "conditional": {
+        "island": {
+          "off": {
+            "lower": 0.975067293435215,
+            "rate": 0.97608,
+            "successes": 244020,
+            "upper": 0.9770643595718741
+          },
+          "on": {
+            "lower": 0.9522856935924688,
+            "rate": 0.953672,
+            "successes": 238418,
+            "upper": 0.955031314500287
+          }
+        },
+        "mixed": {
+          "off": {
+            "lower": 0.975067293435215,
+            "rate": 0.97608,
+            "successes": 244020,
+            "upper": 0.9770643595718741
+          },
+          "on": {
+            "lower": 0.9522856935924688,
+            "rate": 0.953672,
+            "successes": 238418,
+            "upper": 0.955031314500287
+          }
+        },
+        "one": {
+          "off": {
+            "lower": 0.2861158941643057,
+            "rate": 0.289068,
+            "successes": 72267,
+            "upper": 0.29203264163539266
+          },
+          "on": {
+            "lower": 0.9443162744751744,
+            "rate": 0.945808,
+            "successes": 236452,
+            "upper": 0.9472732054134745
+          }
+        },
+        "two": {
+          "off": {
+            "lower": 0.975067293435215,
+            "rate": 0.97608,
+            "successes": 244020,
+            "upper": 0.9770643595718741
+          },
+          "on": {
+            "lower": 0.9522856935924688,
+            "rate": 0.953672,
+            "successes": 238418,
+            "upper": 0.955031314500287
+          }
+        }
+      },
+      "direct": {
+        "bad": 3141,
+        "binary": 984299,
+        "emergency_missions": 147927,
+        "joint": 952992,
+        "lower": 0.9522979712249224,
+        "missed": 70,
+        "rate": 0.952992,
+        "repeated": 653,
+        "status": "pass",
+        "triggers": 1000000,
+        "upper": 0.9536792978631533
+      },
+      "stress_status": "pass",
+      "worst": {
+        "lower": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.9505647132294506
+        },
+        "rate": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.9519492807055999
+        },
+        "upper": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.9533069066651035
+        }
+      }
+    },
+    "expensive": {
+      "conditional": {
+        "island": {
+          "off": {
+            "lower": 0.9514866801996519,
+            "rate": 0.952884,
+            "successes": 238221,
+            "upper": 0.9542543752201396
+          },
+          "on": {
+            "lower": 0.9514866801996519,
+            "rate": 0.952884,
+            "successes": 238221,
+            "upper": 0.9542543752201396
+          }
+        },
+        "mixed": {
+          "off": {
+            "lower": 0.9514866801996519,
+            "rate": 0.952884,
+            "successes": 238221,
+            "upper": 0.9542543752201396
+          },
+          "on": {
+            "lower": 0.9514866801996519,
+            "rate": 0.952884,
+            "successes": 238221,
+            "upper": 0.9542543752201396
+          }
+        },
+        "one": {
+          "off": {
+            "lower": 0.9514866801996519,
+            "rate": 0.952884,
+            "successes": 238221,
+            "upper": 0.9542543752201396
+          },
+          "on": {
+            "lower": 0.9514866801996519,
+            "rate": 0.952884,
+            "successes": 238221,
+            "upper": 0.9542543752201396
+          }
+        },
+        "two": {
+          "off": {
+            "lower": 0.9514866801996519,
+            "rate": 0.952884,
+            "successes": 238221,
+            "upper": 0.9542543752201396
+          },
+          "on": {
+            "lower": 0.9514866801996519,
+            "rate": 0.952884,
+            "successes": 238221,
+            "upper": 0.9542543752201396
+          }
+        }
+      },
+      "direct": {
+        "bad": 4781,
+        "binary": 984320,
+        "emergency_missions": 397672,
+        "joint": 952040,
+        "lower": 0.9513393731954584,
+        "missed": 21,
+        "rate": 0.95204,
+        "repeated": 2056,
+        "status": "pass",
+        "triggers": 1000000,
+        "upper": 0.9527339101038261
+      },
+      "stress_status": "inconclusive",
+      "worst": {
+        "lower": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.94981929494127
+        },
+        "rate": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.9512141660783999
+        },
+        "upper": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.9525821398530038
+        }
+      }
+    },
+    "nominal": {
+      "conditional": {
+        "island": {
+          "off": {
+            "lower": 0.9755693305134505,
+            "rate": 0.976572,
+            "successes": 244143,
+            "upper": 0.9775462923828706
+          },
+          "on": {
+            "lower": 0.9529225486863531,
+            "rate": 0.9543,
+            "successes": 238575,
+            "upper": 0.9556504216794667
+          }
+        },
+        "mixed": {
+          "off": {
+            "lower": 0.9755693305134505,
+            "rate": 0.976572,
+            "successes": 244143,
+            "upper": 0.9775462923828706
+          },
+          "on": {
+            "lower": 0.9529225486863531,
+            "rate": 0.9543,
+            "successes": 238575,
+            "upper": 0.9556504216794667
+          }
+        },
+        "one": {
+          "off": {
+            "lower": 0.36319591309488264,
+            "rate": 0.366336,
+            "successes": 91584,
+            "upper": 0.3694840301747515
+          },
+          "on": {
+            "lower": 0.9454264008952179,
+            "rate": 0.946904,
+            "successes": 236726,
+            "upper": 0.9483550133016121
+          }
+        },
+        "two": {
+          "off": {
+            "lower": 0.9755693305134505,
+            "rate": 0.976572,
+            "successes": 244143,
+            "upper": 0.9775462923828706
+          },
+          "on": {
+            "lower": 0.9529225486863531,
+            "rate": 0.9543,
+            "successes": 238575,
+            "upper": 0.9556504216794667
+          }
+        }
+      },
+      "direct": {
+        "bad": 2727,
+        "binary": 984293,
+        "emergency_missions": 0,
+        "joint": 953541,
+        "lower": 0.9528508114619196,
+        "missed": 69,
+        "rate": 0.953541,
+        "repeated": 574,
+        "status": "pass",
+        "triggers": 1000000,
+        "upper": 0.9542244494297673
+      },
+      "stress_status": "pass",
+      "worst": {
+        "lower": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 0,
+          "primary": 0.02,
+          "value": 0.9529149955678388
+        },
+        "rate": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 0,
+          "primary": 0.02,
+          "value": 0.9542925477904
+        },
+        "upper": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 0,
+          "primary": 0.02,
+          "value": 0.9556430708259852
+        }
+      }
+    },
+    "severe": {
+      "conditional": {
+        "island": {
+          "off": {
+            "lower": 0.985476057831868,
+            "rate": 0.986252,
+            "successes": 246563,
+            "upper": 0.9869989640687538
+          },
+          "on": {
+            "lower": 0.9623099652872328,
+            "rate": 0.963548,
+            "successes": 240887,
+            "upper": 0.9647584483103381
+          }
+        },
+        "mixed": {
+          "off": {
+            "lower": 0.985476057831868,
+            "rate": 0.986252,
+            "successes": 246563,
+            "upper": 0.9869989640687538
+          },
+          "on": {
+            "lower": 0.9623099652872328,
+            "rate": 0.963548,
+            "successes": 240887,
+            "upper": 0.9647584483103381
+          }
+        },
+        "one": {
+          "off": {
+            "lower": 0.2744290351240151,
+            "rate": 0.277344,
+            "successes": 69336,
+            "upper": 0.28027219759976374
+          },
+          "on": {
+            "lower": 0.9540666322257066,
+            "rate": 0.955428,
+            "successes": 238857,
+            "upper": 0.9567622703537705
+          }
+        },
+        "two": {
+          "off": {
+            "lower": 0.985476057831868,
+            "rate": 0.986252,
+            "successes": 246563,
+            "upper": 0.9869989640687538
+          },
+          "on": {
+            "lower": 0.9623099652872328,
+            "rate": 0.963548,
+            "successes": 240887,
+            "upper": 0.9647584483103381
+          }
+        }
+      },
+      "direct": {
+        "bad": 3425,
+        "binary": 984304,
+        "emergency_missions": 397672,
+        "joint": 962972,
+        "lower": 0.9623523244775563,
+        "missed": 99,
+        "rate": 0.962972,
+        "repeated": 1407,
+        "status": "pass",
+        "triggers": 1000000,
+        "upper": 0.9635847954628767
+      },
+      "stress_status": "pass",
+      "worst": {
+        "lower": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.9604657996386003
+        },
+        "rate": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.9617040259568
+        },
+        "upper": {
+          "bias": -0.1,
+          "controller": 0.05,
+          "coupling": 1,
+          "primary": 0.02,
+          "value": 0.9629147235762473
+        }
+      }
+    }
+  },
+  "selected": {
+    "cutoff": 0,
+    "minima": {
+      "common": 0.959531346848,
+      "degraded": 0.950962843936,
+      "expensive": 0.9506910843359999,
+      "nominal": 0.9535530274079999,
+      "severe": 0.960882837376
+    },
+    "modules": 2,
+    "quantile": 0.99,
+    "threshold": 0.01,
+    "worst": 0.9506910843359999
+  }
+}
