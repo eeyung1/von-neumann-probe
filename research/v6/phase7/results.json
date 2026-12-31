@@ -1,0 +1,879 @@
+{
+  "alpha": 0.0008333333333333334,
+  "direct_pass": true,
+  "plan": {
+    "base": "937a5085b8cdcb9b3e18a8db944dd8b406d3f4fc",
+    "baseline": "hot1_cold0_risk1",
+    "bias": [
+      -0.1,
+      0.1
+    ],
+    "block": 2500,
+    "confirmation_n": 1000000,
+    "confirmation_seed": 60701,
+    "coupling": [
+      0,
+      1
+    ],
+    "family_alpha": 0.05,
+    "id": "v6-phase-7",
+    "policy": "hot1_cold0_risk0.05",
+    "primary_outage": [
+      0,
+      0.02
+    ],
+    "stress_n": 250000,
+    "stress_seed": 60702,
+    "synthetic": true,
+    "target": 0.95
+  },
+  "replace": false,
+  "results": {
+    "common": {
+      "direct": {
+        "expected_trigger": 0.9999999630165984,
+        "improved": true,
+        "lower": 0.9584917541575426,
+        "paired": {
+          "difference": 0.25737,
+          "losses": 16347,
+          "lower_difference": 0.2555667418730647,
+          "lower_win": 0.27231627850633133,
+          "ties": 709936,
+          "upper_loss": 0.016749536633266615,
+          "wins": 273717
+        },
+        "phase5": {
+          "attempts": 0,
+          "bad": 4671,
+          "binary": 0,
+          "forecast_mean": 0.4047944523809524,
+          "g6_starts": 0,
+          "g6_unavailable": 400471,
+          "joint": 701748,
+          "late_moves": 1190093,
+          "missed": 4194288,
+          "moved": 95972,
+          "overlap": 1372,
+          "repeated": 2068,
+          "short": 294953,
+          "starts": 0,
+          "third_builds": 72046625
+        },
+        "policy": {
+          "attempts": 0,
+          "bad": 4784,
+          "binary": 984420,
+          "forecast_mean": 0.4047944523809524,
+          "g6_starts": 0,
+          "g6_unavailable": 400471,
+          "joint": 959118,
+          "late_moves": 19845,
+          "missed": 36040,
+          "moved": 26188,
+          "overlap": 34,
+          "repeated": 2128,
+          "short": 36132,
+          "starts": 0,
+          "third_builds": 74196744
+        },
+        "rate": 0.959118,
+        "status": "pass",
+        "target_met": true,
+        "upper": 0.959737881575558
+      },
+      "stress": {
+        "bias_only": {
+          "lower": {
+            "bias": -0.1,
+            "coupling": 0.0,
+            "lower": 0.9579738417087533,
+            "primary_outage": 0.0,
+            "rate": 0.9592306262948163,
+            "upper": 0.9604619185992428
+          },
+          "rate": {
+            "bias": -0.1,
+            "coupling": 0.0,
+            "lower": 0.9579738417087533,
+            "primary_outage": 0.0,
+            "rate": 0.9592306262948163,
+            "upper": 0.9604619185992428
+          },
+          "upper": {
+            "bias": -0.1,
+            "coupling": 0.0,
+            "lower": 0.9579738417087533,
+            "primary_outage": 0.0,
+            "rate": 0.9592306262948163,
+            "upper": 0.9604619185992428
+          }
+        },
+        "combined": {
+          "lower": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.938908147324189,
+            "primary_outage": 0.02,
+            "rate": 0.9401384627258513,
+            "upper": 0.9413437904985748
+          },
+          "rate": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.938908147324189,
+            "primary_outage": 0.02,
+            "rate": 0.9401384627258513,
+            "upper": 0.9413437904985748
+          },
+          "upper": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.938908147324189,
+            "primary_outage": 0.02,
+            "rate": 0.9401384627258513,
+            "upper": 0.9413437904985748
+          }
+        },
+        "conditional": {
+          "off_one": {
+            "lower": 0.27468467687928355,
+            "rate": 0.277496,
+            "successes": 69374,
+            "upper": 0.28031965873595044
+          },
+          "off_two": {
+            "lower": 0.9838757763415736,
+            "rate": 0.984664,
+            "successes": 246166,
+            "upper": 0.985425282747044
+          },
+          "on_one": {
+            "lower": 0.9532925579667901,
+            "rate": 0.954616,
+            "successes": 238654,
+            "upper": 0.955914208964373
+          },
+          "on_two": {
+            "lower": 0.9610996602708628,
+            "rate": 0.962312,
+            "successes": 240578,
+            "upper": 0.9634986743643927
+          }
+        },
+        "infrastructure_only": {
+          "lower": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9389109591583544,
+            "primary_outage": 0.02,
+            "rate": 0.9401412709799555,
+            "upper": 0.9413465950170516
+          },
+          "rate": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9389109591583544,
+            "primary_outage": 0.02,
+            "rate": 0.9401412709799555,
+            "upper": 0.9413465950170516
+          },
+          "upper": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9389109591583544,
+            "primary_outage": 0.02,
+            "rate": 0.9401412709799555,
+            "upper": 0.9413465950170516
+          }
+        },
+        "status": "below",
+        "unperturbed": {
+          "bias": 0.0,
+          "coupling": 0.0,
+          "lower": 0.9579768098157456,
+          "primary_outage": 0.0,
+          "rate": 0.9592335904791115,
+          "upper": 0.9604648786966233
+        }
+      }
+    },
+    "degraded": {
+      "direct": {
+        "expected_trigger": 0.9878932193391101,
+        "improved": true,
+        "lower": 0.9508813743348982,
+        "paired": {
+          "difference": 0.078251,
+          "losses": 20163,
+          "lower_difference": 0.07687103051507713,
+          "lower_win": 0.09747977387875847,
+          "ties": 881423,
+          "upper_loss": 0.020608743363681348,
+          "wins": 98414
+        },
+        "phase5": {
+          "attempts": 0,
+          "bad": 3214,
+          "binary": 0,
+          "forecast_mean": 0.16670883333333333,
+          "g6_starts": 0,
+          "g6_unavailable": 150157,
+          "joint": 873309,
+          "late_moves": 863749,
+          "missed": 1547332,
+          "moved": 95667,
+          "overlap": 322,
+          "repeated": 691,
+          "short": 123799,
+          "starts": 0,
+          "third_builds": 71987056
+        },
+        "policy": {
+          "attempts": 0,
+          "bad": 3192,
+          "binary": 972465,
+          "forecast_mean": 0.16670883333333333,
+          "g6_starts": 0,
+          "g6_unavailable": 150157,
+          "joint": 951560,
+          "late_moves": 29577,
+          "missed": 32557,
+          "moved": 27004,
+          "overlap": 122,
+          "repeated": 691,
+          "short": 45370,
+          "starts": 0,
+          "third_builds": 72157511
+        },
+        "rate": 0.95156,
+        "status": "pass",
+        "target_met": true,
+        "upper": 0.9522323667207282
+      },
+      "stress": {
+        "bias_only": {
+          "lower": {
+            "bias": -0.1,
+            "coupling": 0.0,
+            "lower": 0.9192911782719465,
+            "primary_outage": 0.0,
+            "rate": 0.9206073795831339,
+            "upper": 0.9219002285059071
+          },
+          "rate": {
+            "bias": -0.1,
+            "coupling": 0.0,
+            "lower": 0.9192911782719465,
+            "primary_outage": 0.0,
+            "rate": 0.9206073795831339,
+            "upper": 0.9219002285059071
+          },
+          "upper": {
+            "bias": -0.1,
+            "coupling": 0.0,
+            "lower": 0.9192911782719465,
+            "primary_outage": 0.0,
+            "rate": 0.9206073795831339,
+            "upper": 0.9219002285059071
+          }
+        },
+        "combined": {
+          "lower": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.9056594973924299,
+            "primary_outage": 0.02,
+            "rate": 0.9069357293123756,
+            "upper": 0.9081888126941001
+          },
+          "rate": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.9056594973924299,
+            "primary_outage": 0.02,
+            "rate": 0.9069357293123756,
+            "upper": 0.9081888126941001
+          },
+          "upper": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.9056594973924299,
+            "primary_outage": 0.02,
+            "rate": 0.9069357293123756,
+            "upper": 0.9081888126941001
+          }
+        },
+        "conditional": {
+          "off_one": {
+            "lower": 0.28566301293207114,
+            "rate": 0.288508,
+            "successes": 72127,
+            "upper": 0.2913647120397722
+          },
+          "off_two": {
+            "lower": 0.9747450799732011,
+            "rate": 0.975728,
+            "successes": 243932,
+            "upper": 0.9766844951408264
+          },
+          "on_one": {
+            "lower": 0.9445036780770728,
+            "rate": 0.94594,
+            "successes": 236485,
+            "upper": 0.9473515746516878
+          },
+          "on_two": {
+            "lower": 0.9522708308886273,
+            "rate": 0.953608,
+            "successes": 238402,
+            "upper": 0.9549199925548284
+          }
+        },
+        "infrastructure_only": {
+          "lower": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9314100244638699,
+            "primary_outage": 0.02,
+            "rate": 0.9327319116369375,
+            "upper": 0.9340292261484064
+          },
+          "rate": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9314100244638699,
+            "primary_outage": 0.02,
+            "rate": 0.9327319116369375,
+            "upper": 0.9340292261484064
+          },
+          "upper": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9314100244638699,
+            "primary_outage": 0.02,
+            "rate": 0.9327319116369375,
+            "upper": 0.9340292261484064
+          }
+        },
+        "status": "below",
+        "unperturbed": {
+          "bias": 0.0,
+          "coupling": 0.0,
+          "lower": 0.9501405692369437,
+          "primary_outage": 0.0,
+          "rate": 0.9514915239364685,
+          "upper": 0.9528174198601989
+        }
+      }
+    },
+    "expensive": {
+      "direct": {
+        "expected_trigger": 0.9999999630165984,
+        "improved": false,
+        "lower": 0.95217895579054,
+        "paired": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower_difference": -7.090051701186262e-06,
+          "lower_win": 0.0,
+          "ties": 1000000,
+          "upper_loss": 7.090051701186262e-06,
+          "wins": 0
+        },
+        "phase5": {
+          "attempts": 0,
+          "bad": 4779,
+          "binary": 984420,
+          "forecast_mean": 0.4047944523809524,
+          "g6_starts": 0,
+          "g6_unavailable": 400471,
+          "joint": 952849,
+          "late_moves": 0,
+          "missed": 11125,
+          "moved": 0,
+          "overlap": 38,
+          "repeated": 2126,
+          "short": 42410,
+          "starts": 0,
+          "third_builds": 73977187
+        },
+        "policy": {
+          "attempts": 0,
+          "bad": 4779,
+          "binary": 984420,
+          "forecast_mean": 0.4047944523809524,
+          "g6_starts": 0,
+          "g6_unavailable": 400471,
+          "joint": 952849,
+          "late_moves": 0,
+          "missed": 11125,
+          "moved": 0,
+          "overlap": 38,
+          "repeated": 2126,
+          "short": 42410,
+          "starts": 0,
+          "third_builds": 73977187
+        },
+        "rate": 0.952849,
+        "status": "pass",
+        "target_met": true,
+        "upper": 0.9535127673135771
+      },
+      "stress": {
+        "bias_only": {
+          "lower": {
+            "bias": 0.1,
+            "coupling": 0.0,
+            "lower": 0.9519262397007803,
+            "primary_outage": 0.0,
+            "rate": 0.953268,
+            "upper": 0.9545846027996044
+          },
+          "rate": {
+            "bias": 0.1,
+            "coupling": 0.0,
+            "lower": 0.9519262397007803,
+            "primary_outage": 0.0,
+            "rate": 0.953268,
+            "upper": 0.9545846027996044
+          },
+          "upper": {
+            "bias": -0.1,
+            "coupling": 0.0,
+            "lower": 0.9519262397007804,
+            "primary_outage": 0.0,
+            "rate": 0.9532680000000001,
+            "upper": 0.9545846027996044
+          }
+        },
+        "combined": {
+          "lower": {
+            "bias": 0.1,
+            "coupling": 1,
+            "lower": 0.9328877149067647,
+            "primary_outage": 0.02,
+            "rate": 0.9342026400000001,
+            "upper": 0.9354929107436124
+          },
+          "rate": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.9328877149067648,
+            "primary_outage": 0.02,
+            "rate": 0.9342026400000001,
+            "upper": 0.9354929107436124
+          },
+          "upper": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.9328877149067648,
+            "primary_outage": 0.02,
+            "rate": 0.9342026400000001,
+            "upper": 0.9354929107436124
+          }
+        },
+        "conditional": {
+          "off_one": {
+            "lower": 0.9519262397007803,
+            "rate": 0.953268,
+            "successes": 238317,
+            "upper": 0.9545846027996044
+          },
+          "off_two": {
+            "lower": 0.9519262397007803,
+            "rate": 0.953268,
+            "successes": 238317,
+            "upper": 0.9545846027996044
+          },
+          "on_one": {
+            "lower": 0.9519262397007803,
+            "rate": 0.953268,
+            "successes": 238317,
+            "upper": 0.9545846027996044
+          },
+          "on_two": {
+            "lower": 0.9519262397007803,
+            "rate": 0.953268,
+            "successes": 238317,
+            "upper": 0.9545846027996044
+          }
+        },
+        "infrastructure_only": {
+          "lower": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9328877149067647,
+            "primary_outage": 0.02,
+            "rate": 0.9342026400000001,
+            "upper": 0.9354929107436124
+          },
+          "rate": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9328877149067647,
+            "primary_outage": 0.02,
+            "rate": 0.9342026400000001,
+            "upper": 0.9354929107436124
+          },
+          "upper": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9328877149067647,
+            "primary_outage": 0.02,
+            "rate": 0.9342026400000001,
+            "upper": 0.9354929107436124
+          }
+        },
+        "status": "below",
+        "unperturbed": {
+          "bias": 0.0,
+          "coupling": 0.0,
+          "lower": 0.9519262397007803,
+          "primary_outage": 0.0,
+          "rate": 0.953268,
+          "upper": 0.9545846027996044
+        }
+      }
+    },
+    "nominal": {
+      "direct": {
+        "expected_trigger": 0.0,
+        "improved": false,
+        "lower": 0.9760199249962288,
+        "paired": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower_difference": -7.090051701186262e-06,
+          "lower_win": 0.0,
+          "ties": 1000000,
+          "upper_loss": 7.090051701186262e-06,
+          "wins": 0
+        },
+        "phase5": {
+          "attempts": 0,
+          "bad": 2754,
+          "binary": 0,
+          "forecast_mean": 0.023809523809523808,
+          "g6_starts": 0,
+          "g6_unavailable": 0,
+          "joint": 976500,
+          "late_moves": 673408,
+          "missed": 69,
+          "moved": 95384,
+          "overlap": 49,
+          "repeated": 614,
+          "short": 20795,
+          "starts": 0,
+          "third_builds": 65446466
+        },
+        "policy": {
+          "attempts": 0,
+          "bad": 2754,
+          "binary": 0,
+          "forecast_mean": 0.023809523809523808,
+          "g6_starts": 0,
+          "g6_unavailable": 0,
+          "joint": 976500,
+          "late_moves": 673408,
+          "missed": 69,
+          "moved": 95384,
+          "overlap": 49,
+          "repeated": 614,
+          "short": 20795,
+          "starts": 0,
+          "third_builds": 65446466
+        },
+        "rate": 0.9765,
+        "status": "pass",
+        "target_met": true,
+        "upper": 0.97697346747951
+      },
+      "stress": {
+        "bias_only": {
+          "lower": {
+            "bias": 0.1,
+            "coupling": 0.0,
+            "lower": 0.9546692383243691,
+            "primary_outage": 0.0,
+            "rate": 0.9559697775227505,
+            "upper": 0.9572450070579719
+          },
+          "rate": {
+            "bias": 0.1,
+            "coupling": 0.0,
+            "lower": 0.9546692383243691,
+            "primary_outage": 0.0,
+            "rate": 0.9559697775227505,
+            "upper": 0.9572450070579719
+          },
+          "upper": {
+            "bias": 0.1,
+            "coupling": 0.0,
+            "lower": 0.9546692383243691,
+            "primary_outage": 0.0,
+            "rate": 0.9559697775227505,
+            "upper": 0.9572450070579719
+          }
+        },
+        "combined": {
+          "lower": {
+            "bias": 0.1,
+            "coupling": 0,
+            "lower": 0.953548292138127,
+            "primary_outage": 0.02,
+            "rate": 0.9548539013469447,
+            "upper": 0.9561342629137369
+          },
+          "rate": {
+            "bias": 0.1,
+            "coupling": 0,
+            "lower": 0.953548292138127,
+            "primary_outage": 0.02,
+            "rate": 0.9548539013469447,
+            "upper": 0.9561342629137369
+          },
+          "upper": {
+            "bias": 0.1,
+            "coupling": 0,
+            "lower": 0.953548292138127,
+            "primary_outage": 0.02,
+            "rate": 0.9548539013469447,
+            "upper": 0.9561342629137369
+          }
+        },
+        "conditional": {
+          "off_one": {
+            "lower": 0.3638072954053716,
+            "rate": 0.366836,
+            "successes": 91709,
+            "upper": 0.36987208667491844
+          },
+          "off_two": {
+            "lower": 0.9752181321629045,
+            "rate": 0.976192,
+            "successes": 244048,
+            "upper": 0.9771394164522093
+          },
+          "on_one": {
+            "lower": 0.9454270177437466,
+            "rate": 0.946852,
+            "successes": 236713,
+            "upper": 0.9482521839773619
+          },
+          "on_two": {
+            "lower": 0.9528708716772938,
+            "rate": 0.9542,
+            "successes": 238550,
+            "upper": 0.9555039185790015
+          }
+        },
+        "infrastructure_only": {
+          "lower": {
+            "bias": 0.0,
+            "coupling": 0,
+            "lower": 0.9629899154277539,
+            "primary_outage": 0.02,
+            "rate": 0.9640048799999998,
+            "upper": 0.9649940698566634
+          },
+          "rate": {
+            "bias": 0.0,
+            "coupling": 0,
+            "lower": 0.9629899154277539,
+            "primary_outage": 0.02,
+            "rate": 0.9640048799999998,
+            "upper": 0.9649940698566634
+          },
+          "upper": {
+            "bias": 0.0,
+            "coupling": 0,
+            "lower": 0.9629899154277539,
+            "primary_outage": 0.02,
+            "rate": 0.9640048799999998,
+            "upper": 0.9649940698566634
+          }
+        },
+        "status": "pass",
+        "unperturbed": {
+          "bias": 0.0,
+          "coupling": 0.0,
+          "lower": 0.9752181321629045,
+          "primary_outage": 0.0,
+          "rate": 0.976192,
+          "upper": 0.9771394164522093
+        }
+      }
+    },
+    "severe": {
+      "direct": {
+        "expected_trigger": 0.9999999630165984,
+        "improved": true,
+        "lower": 0.9597257522914945,
+        "paired": {
+          "difference": 0.257623,
+          "losses": 16377,
+          "lower_difference": 0.25581892936184264,
+          "lower_win": 0.2725988253447182,
+          "ties": 709623,
+          "upper_loss": 0.016779895982875548,
+          "wins": 274000
+        },
+        "phase5": {
+          "attempts": 0,
+          "bad": 3405,
+          "binary": 0,
+          "forecast_mean": 0.4047944523809524,
+          "g6_starts": 0,
+          "g6_unavailable": 400471,
+          "joint": 702720,
+          "late_moves": 1190548,
+          "missed": 4193140,
+          "moved": 96180,
+          "overlap": 871,
+          "repeated": 1425,
+          "short": 294746,
+          "starts": 0,
+          "third_builds": 72004958
+        },
+        "policy": {
+          "attempts": 0,
+          "bad": 3477,
+          "binary": 984393,
+          "forecast_mean": 0.4047944523809524,
+          "g6_starts": 0,
+          "g6_unavailable": 400471,
+          "joint": 960343,
+          "late_moves": 19872,
+          "missed": 36306,
+          "moved": 26257,
+          "overlap": 35,
+          "repeated": 1471,
+          "short": 36215,
+          "starts": 0,
+          "third_builds": 74149642
+        },
+        "rate": 0.960343,
+        "status": "pass",
+        "target_met": true,
+        "upper": 0.9609538663540304
+      },
+      "stress": {
+        "bias_only": {
+          "lower": {
+            "bias": -0.1,
+            "coupling": 0.0,
+            "lower": 0.9592922758577007,
+            "primary_outage": 0.0,
+            "rate": 0.9605298179409849,
+            "upper": 0.9617417946924619
+          },
+          "rate": {
+            "bias": -0.1,
+            "coupling": 0.0,
+            "lower": 0.9592922758577007,
+            "primary_outage": 0.0,
+            "rate": 0.9605298179409849,
+            "upper": 0.9617417946924619
+          },
+          "upper": {
+            "bias": -0.1,
+            "coupling": 0.0,
+            "lower": 0.9592922758577007,
+            "primary_outage": 0.0,
+            "rate": 0.9605298179409849,
+            "upper": 0.9617417946924619
+          }
+        },
+        "combined": {
+          "lower": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.940202331566304,
+            "primary_outage": 0.02,
+            "rate": 0.94141373481189,
+            "upper": 0.9426000787199601
+          },
+          "rate": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.940202331566304,
+            "primary_outage": 0.02,
+            "rate": 0.94141373481189,
+            "upper": 0.9426000787199601
+          },
+          "upper": {
+            "bias": -0.1,
+            "coupling": 1,
+            "lower": 0.940202331566304,
+            "primary_outage": 0.02,
+            "rate": 0.94141373481189,
+            "upper": 0.9426000787199601
+          }
+        },
+        "conditional": {
+          "off_one": {
+            "lower": 0.2739789130925133,
+            "rate": 0.276788,
+            "successes": 69197,
+            "upper": 0.27960946178405055
+          },
+          "off_two": {
+            "lower": 0.9853441546744953,
+            "rate": 0.986096,
+            "successes": 246524,
+            "upper": 0.9868208199825316
+          },
+          "on_one": {
+            "lower": 0.9545050754668679,
+            "rate": 0.955812,
+            "successes": 238953,
+            "upper": 0.9570936243833609
+          },
+          "on_two": {
+            "lower": 0.9624887193751306,
+            "rate": 0.96368,
+            "successes": 240920,
+            "upper": 0.9648455382297295
+          }
+        },
+        "infrastructure_only": {
+          "lower": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9402051512457458,
+            "primary_outage": 0.02,
+            "rate": 0.9414165509546175,
+            "upper": 0.9426028911699932
+          },
+          "rate": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9402051512457458,
+            "primary_outage": 0.02,
+            "rate": 0.9414165509546175,
+            "upper": 0.9426028911699932
+          },
+          "upper": {
+            "bias": 0.0,
+            "coupling": 1,
+            "lower": 0.9402051512457458,
+            "primary_outage": 0.02,
+            "rate": 0.9414165509546175,
+            "upper": 0.9426028911699932
+          }
+        },
+        "status": "below",
+        "unperturbed": {
+          "bias": 0.0,
+          "coupling": 0.0,
+          "lower": 0.9592952522517196,
+          "primary_outage": 0.0,
+          "rate": 0.9605327904523651,
+          "upper": 0.961744763156547
+        }
+      }
+    }
+  },
+  "robust_pass": false
+}

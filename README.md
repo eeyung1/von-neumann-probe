@@ -1,5 +1,9 @@
 # Von Neumann Probe · V6 research draft
 
+[Phase 7 confirmation](research/v6/phase7/README.md) · [Frozen protocol](research/v6/phase7/PROTOCOL.md) · [Results](research/v6/phase7/results.json)
+
+The one-backup, 5% forecast policy cleared the 95% lower bound in all five original synthetic scenarios. Under wider forecast bias and correlated terminal outages, only one scenario remained above the target throughout the range. The degraded scenario reached a worst-case estimate of 90.6936%.
+
 [Phase 6 validation](research/v6/PHASE6.md) · [Frozen protocol](research/v6/PHASE6_PROTOCOL.md) · [Selection record](research/v6/phase6-lock.json) · [Validation data](research/v6/phase6.json)
 
 The frozen policy cleared the 95% lower bound in three of five synthetic scenarios. It missed in nominal and degraded conditions. A separate one-backup forecast comparison warrants a fresh test. The reliability target remains unresolved across the full set.
