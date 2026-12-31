@@ -20,4 +20,6 @@ jobs:
       - run: python -B research/v6/phase9/audit.py
       - run: python -B research/v6/phase10/validate.py
       - run: python -B research/v6/phase10/power_bounds.py
+      - run: python -B research/v6/phase10/resource_audit.py
+      - run: python -B research/v6/phase10/confirm.py --help
       - run: python -B -m simulator.v6.phase9 check --workers 4
