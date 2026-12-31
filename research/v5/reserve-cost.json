@@ -1,0 +1,20 @@
+{
+  "study": "development-reserve-cost-1",
+  "base": "late-failure-1",
+  "scope": "Exploratory sensitivity only. Reuse the published development draws. No evaluation inputs.",
+  "primary_policy": "P6",
+  "comparator": "P2",
+  "source_slots": {
+    "G1": [1, 2],
+    "G2": [3, 4, 5, 6],
+    "G1+G2": [1, 2, 3, 4, 5, 6]
+  },
+  "total_debits": {
+    "G1": [1, 2, 3],
+    "G2": [3, 7, 8, 9],
+    "G1+G2": [3, 5, 6]
+  },
+  "common_zero_control": true,
+  "rule": "Subtract the total from planned P6 prevention effort equally across source slots, reserving it for recovery on every mission. P2 retains all prevention. Keep all physical slot limits and kit allocations unchanged.",
+  "unit": "dimensionless planned effort from Blueprint V5 section 2"
+}

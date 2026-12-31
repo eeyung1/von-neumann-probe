@@ -1,0 +1,1402 @@
+{
+  "synthetic": true,
+  "complete": true,
+  "decision": "unresolved",
+  "input_sha256": "5bef7d16f3215561ab3b937c8d59dc2335bb9982a7a3b88a18e9e0a73fcacd4d",
+  "scenario": {
+    "name": "late-failure-1",
+    "namespace": "v5.0-development",
+    "seed": 731,
+    "generator": "shake256-be64-v1",
+    "replicates": 1000000,
+    "population_scenarios": 1,
+    "outage_per_generation": 0.005,
+    "false_release_per_released_slot": 5e-05,
+    "recovery_functional_probability": 0.9,
+    "failure_hour": 1080,
+    "g2_kit_slots": [
+      3,
+      5
+    ],
+    "description": "One synthetic development scenario. Use the analytical yields as first attempts, perfect detection, no salvage, independent generation outages, independent silent false releases and a single repair outcome per G2 slot. Each parent has its own 25 kW supply. Two internal 10 g repair kits displace standard material in every policy. No priced prevention penalty, external spares or empirical defect ceiling."
+  },
+  "tail_alpha": 0.005555555555555556,
+  "cells": [
+    {
+      "hardware": "A",
+      "policy": "P0",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 952321,
+      "J": 0.952321,
+      "lower_J": 0.951777335897147,
+      "surviving": 970697,
+      "J_given_survival": 0.9810692729039031,
+      "count_short": 41786,
+      "defective": 5960,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 12435,
+        "count+defect": 48,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5893,
+        "none": 952321
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {},
+      "mass_kg": {
+        "mean": 12113.721771,
+        "maximum": 12597.48,
+        "worst_5_mean": 12597.48
+      },
+      "energy_kwh": {
+        "mean": 2226004.814919,
+        "maximum": 2314899.72,
+        "worst_5_mean": 2314899.72
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 16.9273639762037,
+        "maximum": 17.011314814814813,
+        "worst_5_mean": 17.011314814814813
+      }
+    },
+    {
+      "hardware": "A",
+      "policy": "P1",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 960958,
+      "J": 0.960958,
+      "lower_J": 0.9604635330992684,
+      "surviving": 970697,
+      "J_given_survival": 0.9899670030915929,
+      "count_short": 33095,
+      "defective": 5978,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 3780,
+        "count+defect": 12,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5947,
+        "none": 960958
+      },
+      "eligible": 1998,
+      "detected_eligible": 1998,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {},
+      "mass_kg": {
+        "mean": 12139.752163879999,
+        "maximum": 12597.48,
+        "worst_5_mean": 12597.48
+      },
+      "energy_kwh": {
+        "mean": 2230788.13262932,
+        "maximum": 2314899.72,
+        "worst_5_mean": 2314899.72
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 16.9273639762037,
+        "maximum": 17.011314814814813,
+        "worst_5_mean": 17.011314814814813
+      }
+    },
+    {
+      "hardware": "A",
+      "policy": "P2",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 961117,
+      "J": 0.961117,
+      "lower_J": 0.9606234942571268,
+      "surviving": 970697,
+      "J_given_survival": 0.9901308029179033,
+      "count_short": 32928,
+      "defective": 5986,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 3613,
+        "count+defect": 12,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5955,
+        "none": 961117
+      },
+      "eligible": 1998,
+      "detected_eligible": 1998,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {},
+      "mass_kg": {
+        "mean": 12145.82994808,
+        "maximum": 12597.48,
+        "worst_5_mean": 12597.48
+      },
+      "energy_kwh": {
+        "mean": 2231904.97988312,
+        "maximum": 2314899.72,
+        "worst_5_mean": 2314899.72
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 16.9273639762037,
+        "maximum": 17.011314814814813,
+        "worst_5_mean": 17.011314814814813
+      }
+    },
+    {
+      "hardware": "A",
+      "policy": "P3",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 956959,
+      "J": 0.956959,
+      "lower_J": 0.956441053072536,
+      "surviving": 970697,
+      "J_given_survival": 0.9858472829317491,
+      "count_short": 37121,
+      "defective": 5964,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 7793,
+        "count+defect": 25,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5920,
+        "none": 956959
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 5490,
+      "completed_eligible": 5490,
+      "restored_eligible": 4951,
+      "eta": 0.45669218706761366,
+      "attempted": 5527,
+      "infeasible_candidates_by_mission": {
+        "insufficient local stock for material 'kit'": 5354
+      },
+      "mass_kg": {
+        "mean": 12120.979474450001,
+        "maximum": 12597.48,
+        "worst_5_mean": 12597.48
+      },
+      "energy_kwh": {
+        "mean": 2227339.66104602,
+        "maximum": 2314899.72,
+        "worst_5_mean": 2314899.72
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 16.97151743922222,
+        "maximum": 25.0,
+        "worst_5_mean": 17.894384075185183
+      }
+    },
+    {
+      "hardware": "A",
+      "policy": "P4",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 952321,
+      "J": 0.952321,
+      "lower_J": 0.951777335897147,
+      "surviving": 970697,
+      "J_given_survival": 0.9810692729039031,
+      "count_short": 41786,
+      "defective": 5960,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 12435,
+        "count+defect": 48,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5893,
+        "none": 952321
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {
+        "cumulative energy would exceed 20000 kWh slot limit": 10881,
+        "cumulative mass would exceed 100 kg slot limit": 10881,
+        "insufficient local stock energy": 10881,
+        "insufficient local stock for material 'standard'": 10881,
+        "remaining time insufficient for full replacement: ends at 2160 h after 1200 h slot deadline": 10881
+      },
+      "mass_kg": {
+        "mean": 12113.721771,
+        "maximum": 12597.48,
+        "worst_5_mean": 12597.48
+      },
+      "energy_kwh": {
+        "mean": 2226004.814919,
+        "maximum": 2314899.72,
+        "worst_5_mean": 2314899.72
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 16.9273639762037,
+        "maximum": 17.011314814814813,
+        "worst_5_mean": 17.011314814814813
+      }
+    },
+    {
+      "hardware": "A",
+      "policy": "P5",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 961501,
+      "J": 0.961501,
+      "lower_J": 0.9610098247297446,
+      "surviving": 970697,
+      "J_given_survival": 0.9905263949512567,
+      "count_short": 32557,
+      "defective": 5968,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 3247,
+        "count+defect": 7,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5942,
+        "none": 961501
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 10841,
+      "completed_eligible": 10841,
+      "restored_eligible": 9798,
+      "eta": 0.9037911631768287,
+      "attempted": 10881,
+      "infeasible_candidates_by_mission": {
+        "insufficient local stock for material 'kit'": 5354
+      },
+      "mass_kg": {
+        "mean": 12128.052413129999,
+        "maximum": 12597.48,
+        "worst_5_mean": 12597.48
+      },
+      "energy_kwh": {
+        "mean": 2228640.5234694798,
+        "maximum": 2314899.72,
+        "worst_5_mean": 2314899.72
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.014288859703704,
+        "maximum": 25.0,
+        "worst_5_mean": 18.749812484814814
+      }
+    },
+    {
+      "hardware": "A",
+      "policy": "P6",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 962805,
+      "J": 0.962805,
+      "lower_J": 0.9623218378718632,
+      "surviving": 970697,
+      "J_given_survival": 0.9918697595645191,
+      "count_short": 31232,
+      "defective": 5987,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 1924,
+        "count+defect": 5,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5963,
+        "none": 962805
+      },
+      "eligible": 1998,
+      "detected_eligible": 1998,
+      "attempted_eligible": 1998,
+      "completed_eligible": 1998,
+      "restored_eligible": 1785,
+      "eta": 0.8933933933933934,
+      "attempted": 2000,
+      "infeasible_candidates_by_mission": {
+        "insufficient local stock for material 'kit'": 1053
+      },
+      "mass_kg": {
+        "mean": 12148.4393461,
+        "maximum": 12597.48,
+        "worst_5_mean": 12597.48
+      },
+      "energy_kwh": {
+        "mean": 2232384.9075059,
+        "maximum": 2314899.72,
+        "worst_5_mean": 2314899.72
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 16.943341346574073,
+        "maximum": 25.0,
+        "worst_5_mean": 17.33086222222222
+      }
+    },
+    {
+      "hardware": "B",
+      "policy": "P0",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 952321,
+      "J": 0.952321,
+      "lower_J": 0.951777335897147,
+      "surviving": 970697,
+      "J_given_survival": 0.9810692729039031,
+      "count_short": 41786,
+      "defective": 5960,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 12435,
+        "count+defect": 48,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5893,
+        "none": 952321
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {},
+      "mass_kg": {
+        "mean": 11510.33775,
+        "maximum": 11970.0,
+        "worst_5_mean": 11970.0
+      },
+      "energy_kwh": {
+        "mean": 2339441.010867,
+        "maximum": 2432865.96,
+        "worst_5_mean": 2432865.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.789974768425928,
+        "maximum": 17.878203703703704,
+        "worst_5_mean": 17.8782037037037
+      }
+    },
+    {
+      "hardware": "B",
+      "policy": "P1",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 960958,
+      "J": 0.960958,
+      "lower_J": 0.9604635330992684,
+      "surviving": 970697,
+      "J_given_survival": 0.9899670030915929,
+      "count_short": 33095,
+      "defective": 5978,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 3780,
+        "count+defect": 12,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5947,
+        "none": 960958
+      },
+      "eligible": 1998,
+      "detected_eligible": 1998,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {},
+      "mass_kg": {
+        "mean": 11535.07157,
+        "maximum": 11970.0,
+        "worst_5_mean": 11970.0
+      },
+      "energy_kwh": {
+        "mean": 2344468.0842787605,
+        "maximum": 2432865.96,
+        "worst_5_mean": 2432865.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.789974768425928,
+        "maximum": 17.878203703703704,
+        "worst_5_mean": 17.8782037037037
+      }
+    },
+    {
+      "hardware": "B",
+      "policy": "P2",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 961117,
+      "J": 0.961117,
+      "lower_J": 0.9606234942571268,
+      "surviving": 970697,
+      "J_given_survival": 0.9901308029179033,
+      "count_short": 32928,
+      "defective": 5986,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 3613,
+        "count+defect": 12,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5955,
+        "none": 961117
+      },
+      "eligible": 1998,
+      "detected_eligible": 1998,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {},
+      "mass_kg": {
+        "mean": 11540.84662,
+        "maximum": 11970.0,
+        "worst_5_mean": 11970.0
+      },
+      "energy_kwh": {
+        "mean": 2345641.84556216,
+        "maximum": 2432865.96,
+        "worst_5_mean": 2432865.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.789974768425928,
+        "maximum": 17.878203703703704,
+        "worst_5_mean": 17.8782037037037
+      }
+    },
+    {
+      "hardware": "B",
+      "policy": "P3",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 956959,
+      "J": 0.956959,
+      "lower_J": 0.956441053072536,
+      "surviving": 970697,
+      "J_given_survival": 0.9858472829317491,
+      "count_short": 37121,
+      "defective": 5964,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 7793,
+        "count+defect": 25,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5920,
+        "none": 956959
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 5490,
+      "completed_eligible": 5490,
+      "restored_eligible": 4951,
+      "eta": 0.45669218706761366,
+      "attempted": 5527,
+      "infeasible_candidates_by_mission": {
+        "insufficient local stock for material 'kit'": 5354
+      },
+      "mass_kg": {
+        "mean": 11517.23395027,
+        "maximum": 11970.0,
+        "worst_5_mean": 11970.0
+      },
+      "energy_kwh": {
+        "mean": 2340843.81959186,
+        "maximum": 2432865.96,
+        "worst_5_mean": 2432865.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.829336936555556,
+        "maximum": 25.0,
+        "worst_5_mean": 18.6654470662963
+      }
+    },
+    {
+      "hardware": "B",
+      "policy": "P4",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 952321,
+      "J": 0.952321,
+      "lower_J": 0.951777335897147,
+      "surviving": 970697,
+      "J_given_survival": 0.9810692729039031,
+      "count_short": 41786,
+      "defective": 5960,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 12435,
+        "count+defect": 48,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5893,
+        "none": 952321
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {
+        "cumulative energy would exceed 20000 kWh slot limit": 10881,
+        "cumulative mass would exceed 100 kg slot limit": 10881,
+        "insufficient local stock energy": 10881,
+        "insufficient local stock for material 'standard'": 10881,
+        "remaining time insufficient for full replacement: ends at 2160 h after 1200 h slot deadline": 10881
+      },
+      "mass_kg": {
+        "mean": 11510.33775,
+        "maximum": 11970.0,
+        "worst_5_mean": 11970.0
+      },
+      "energy_kwh": {
+        "mean": 2339441.010867,
+        "maximum": 2432865.96,
+        "worst_5_mean": 2432865.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.789974768425928,
+        "maximum": 17.878203703703704,
+        "worst_5_mean": 17.8782037037037
+      }
+    },
+    {
+      "hardware": "B",
+      "policy": "P5",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 961501,
+      "J": 0.961501,
+      "lower_J": 0.9610098247297446,
+      "surviving": 970697,
+      "J_given_survival": 0.9905263949512567,
+      "count_short": 32557,
+      "defective": 5968,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 3247,
+        "count+defect": 7,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5942,
+        "none": 961501
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 10841,
+      "completed_eligible": 10841,
+      "restored_eligible": 9798,
+      "eta": 0.9037911631768287,
+      "attempted": 10881,
+      "infeasible_candidates_by_mission": {
+        "insufficient local stock for material 'kit'": 5354
+      },
+      "mass_kg": {
+        "mean": 11523.95458881,
+        "maximum": 11970.0,
+        "worst_5_mean": 11970.0
+      },
+      "energy_kwh": {
+        "mean": 2342210.91444164,
+        "maximum": 2432865.96,
+        "worst_5_mean": 2432865.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.867467033925927,
+        "maximum": 25.0,
+        "worst_5_mean": 19.428049013703703
+      }
+    },
+    {
+      "hardware": "B",
+      "policy": "P6",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 962805,
+      "J": 0.962805,
+      "lower_J": 0.9623218378718632,
+      "surviving": 970697,
+      "J_given_survival": 0.9918697595645191,
+      "count_short": 31232,
+      "defective": 5987,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 1924,
+        "count+defect": 5,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5963,
+        "none": 962805
+      },
+      "eligible": 1998,
+      "detected_eligible": 1998,
+      "attempted_eligible": 1998,
+      "completed_eligible": 1998,
+      "restored_eligible": 1785,
+      "eta": 0.8933933933933934,
+      "attempted": 2000,
+      "infeasible_candidates_by_mission": {
+        "insufficient local stock for material 'kit'": 1053
+      },
+      "mass_kg": {
+        "mean": 11543.326045,
+        "maximum": 11970.0,
+        "worst_5_mean": 11970.0
+      },
+      "energy_kwh": {
+        "mean": 2346146.2081127004,
+        "maximum": 2432865.96,
+        "worst_5_mean": 2432865.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.80421836101852,
+        "maximum": 25.0,
+        "worst_5_mean": 18.163075555555555
+      }
+    },
+    {
+      "hardware": "C",
+      "policy": "P0",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 952321,
+      "J": 0.952321,
+      "lower_J": 0.951777335897147,
+      "surviving": 970697,
+      "J_given_survival": 0.9810692729039031,
+      "count_short": 41786,
+      "defective": 5960,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 12435,
+        "count+defect": 48,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5893,
+        "none": 952321
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {},
+      "mass_kg": {
+        "mean": 11813.241375,
+        "maximum": 12285.0,
+        "worst_5_mean": 12285.0
+      },
+      "energy_kwh": {
+        "mean": 2282495.129367,
+        "maximum": 2373645.96,
+        "worst_5_mean": 2373645.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.356937222129627,
+        "maximum": 17.443018518518517,
+        "worst_5_mean": 17.443018518518514
+      }
+    },
+    {
+      "hardware": "C",
+      "policy": "P1",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 960958,
+      "J": 0.960958,
+      "lower_J": 0.9604635330992684,
+      "surviving": 970697,
+      "J_given_survival": 0.9899670030915929,
+      "count_short": 33095,
+      "defective": 5978,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 3780,
+        "count+defect": 12,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5947,
+        "none": 960958
+      },
+      "eligible": 1998,
+      "detected_eligible": 1998,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {},
+      "mass_kg": {
+        "mean": 11838.626085,
+        "maximum": 12285.0,
+        "worst_5_mean": 12285.0
+      },
+      "energy_kwh": {
+        "mean": 2287399.83545876,
+        "maximum": 2373645.96,
+        "worst_5_mean": 2373645.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.356937222129627,
+        "maximum": 17.443018518518517,
+        "worst_5_mean": 17.443018518518514
+      }
+    },
+    {
+      "hardware": "C",
+      "policy": "P2",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 961117,
+      "J": 0.961117,
+      "lower_J": 0.9606234942571268,
+      "surviving": 970697,
+      "J_given_survival": 0.9901308029179033,
+      "count_short": 32928,
+      "defective": 5986,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 3613,
+        "count+defect": 12,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5955,
+        "none": 961117
+      },
+      "eligible": 1998,
+      "detected_eligible": 1998,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {},
+      "mass_kg": {
+        "mean": 11844.55311,
+        "maximum": 12285.0,
+        "worst_5_mean": 12285.0
+      },
+      "energy_kwh": {
+        "mean": 2288545.02544216,
+        "maximum": 2373645.96,
+        "worst_5_mean": 2373645.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.356937222129627,
+        "maximum": 17.443018518518517,
+        "worst_5_mean": 17.443018518518514
+      }
+    },
+    {
+      "hardware": "C",
+      "policy": "P3",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 956959,
+      "J": 0.956959,
+      "lower_J": 0.956441053072536,
+      "surviving": 970697,
+      "J_given_survival": 0.9858472829317491,
+      "count_short": 37121,
+      "defective": 5964,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 7793,
+        "count+defect": 25,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5920,
+        "none": 956959
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 5490,
+      "completed_eligible": 5490,
+      "restored_eligible": 4951,
+      "eta": 0.45669218706761366,
+      "attempted": 5527,
+      "infeasible_candidates_by_mission": {
+        "insufficient local stock for material 'kit'": 5354
+      },
+      "mass_kg": {
+        "mean": 11820.31905277,
+        "maximum": 12285.0,
+        "worst_5_mean": 12285.0
+      },
+      "energy_kwh": {
+        "mean": 2283863.82032186,
+        "maximum": 2373645.96,
+        "worst_5_mean": 2373645.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.398704658777778,
+        "maximum": 25.0,
+        "worst_5_mean": 18.27836725148148
+      }
+    },
+    {
+      "hardware": "C",
+      "policy": "P4",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 952321,
+      "J": 0.952321,
+      "lower_J": 0.951777335897147,
+      "surviving": 970697,
+      "J_given_survival": 0.9810692729039031,
+      "count_short": 41786,
+      "defective": 5960,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 12435,
+        "count+defect": 48,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5893,
+        "none": 952321
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 0,
+      "completed_eligible": 0,
+      "restored_eligible": 0,
+      "eta": 0.0,
+      "attempted": 0,
+      "infeasible_candidates_by_mission": {
+        "cumulative energy would exceed 20000 kWh slot limit": 10881,
+        "cumulative mass would exceed 100 kg slot limit": 10881,
+        "insufficient local stock energy": 10881,
+        "insufficient local stock for material 'standard'": 10881,
+        "remaining time insufficient for full replacement: ends at 2160 h after 1200 h slot deadline": 10881
+      },
+      "mass_kg": {
+        "mean": 11813.241375,
+        "maximum": 12285.0,
+        "worst_5_mean": 12285.0
+      },
+      "energy_kwh": {
+        "mean": 2282495.129367,
+        "maximum": 2373645.96,
+        "worst_5_mean": 2373645.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.356937222129627,
+        "maximum": 17.443018518518517,
+        "worst_5_mean": 17.443018518518514
+      }
+    },
+    {
+      "hardware": "C",
+      "policy": "P5",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 961501,
+      "J": 0.961501,
+      "lower_J": 0.9610098247297446,
+      "surviving": 970697,
+      "J_given_survival": 0.9905263949512567,
+      "count_short": 32557,
+      "defective": 5968,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 3247,
+        "count+defect": 7,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5942,
+        "none": 961501
+      },
+      "eligible": 10841,
+      "detected_eligible": 10841,
+      "attempted_eligible": 10841,
+      "completed_eligible": 10841,
+      "restored_eligible": 9798,
+      "eta": 0.9037911631768287,
+      "attempted": 10881,
+      "infeasible_candidates_by_mission": {
+        "insufficient local stock for material 'kit'": 5354
+      },
+      "mass_kg": {
+        "mean": 11827.21654881,
+        "maximum": 12285.0,
+        "worst_5_mean": 12285.0
+      },
+      "energy_kwh": {
+        "mean": 2285197.66596164,
+        "maximum": 2373645.96,
+        "worst_5_mean": 2373645.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.43916473762963,
+        "maximum": 25.0,
+        "worst_5_mean": 19.087568828518517
+      }
+    },
+    {
+      "hardware": "C",
+      "policy": "P6",
+      "scenario": "late-failure-1",
+      "trials": 1000000,
+      "successes": 962805,
+      "J": 0.962805,
+      "lower_J": 0.9623218378718632,
+      "surviving": 970697,
+      "J_given_survival": 0.9918697595645191,
+      "count_short": 31232,
+      "defective": 5987,
+      "hard_violations": 0,
+      "overlaps": {
+        "count": 1924,
+        "count+defect": 5,
+        "count+defect+outage": 19,
+        "count+outage": 29284,
+        "defect": 5963,
+        "none": 962805
+      },
+      "eligible": 1998,
+      "detected_eligible": 1998,
+      "attempted_eligible": 1998,
+      "completed_eligible": 1998,
+      "restored_eligible": 1785,
+      "eta": 0.8933933933933934,
+      "attempted": 2000,
+      "infeasible_candidates_by_mission": {
+        "insufficient local stock for material 'kit'": 1053
+      },
+      "mass_kg": {
+        "mean": 11847.0977825,
+        "maximum": 12285.0,
+        "worst_5_mean": 12285.0
+      },
+      "energy_kwh": {
+        "mean": 2289037.1214627004,
+        "maximum": 2373645.96,
+        "worst_5_mean": 2373645.96
+      },
+      "elapsed_h": {
+        "mean": 14152.5648,
+        "maximum": 14400,
+        "worst_5_mean": 14400.0
+      },
+      "peak_kw": {
+        "mean": 17.37205118509259,
+        "maximum": 25.0,
+        "worst_5_mean": 17.745297777777775
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "hardware": "A",
+      "contrast": "P6-P2",
+      "primary": true,
+      "wins": 1688,
+      "losses": 0,
+      "ties": 998312,
+      "difference": 0.001688,
+      "lower_win": 0.001585574048386298,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": 0.00158038110501876
+    },
+    {
+      "hardware": "A",
+      "contrast": "P1-P0",
+      "primary": false,
+      "wins": 8644,
+      "losses": 7,
+      "ties": 991349,
+      "difference": 0.008637,
+      "lower_win": 0.008410723334816891,
+      "upper_loss": 1.6963943969994233e-05,
+      "lower_difference": 0.008393759390846897
+    },
+    {
+      "hardware": "A",
+      "contrast": "P2-P1",
+      "primary": false,
+      "wins": 170,
+      "losses": 11,
+      "ties": 999819,
+      "difference": 0.000159,
+      "lower_win": 0.00013871282414470898,
+      "upper_loss": 2.2586757329023932e-05,
+      "lower_difference": 0.00011612606681568504
+    },
+    {
+      "hardware": "A",
+      "contrast": "P3-P0",
+      "primary": false,
+      "wins": 4638,
+      "losses": 0,
+      "ties": 995362,
+      "difference": 0.004638,
+      "lower_win": 0.004467270989215145,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": 0.004462078045847607
+    },
+    {
+      "hardware": "A",
+      "contrast": "P4-P0",
+      "primary": false,
+      "wins": 0,
+      "losses": 0,
+      "ties": 1000000,
+      "difference": 0.0,
+      "lower_win": 0.0,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": -5.19294336753795e-06
+    },
+    {
+      "hardware": "A",
+      "contrast": "P5-P3",
+      "primary": false,
+      "wins": 4542,
+      "losses": 0,
+      "ties": 995458,
+      "difference": 0.004542,
+      "lower_win": 0.004373058041599755,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": 0.004367865098232217
+    },
+    {
+      "hardware": "A",
+      "contrast": "P6-P5",
+      "primary": false,
+      "wins": 1332,
+      "losses": 28,
+      "ties": 998640,
+      "difference": 0.001304,
+      "lower_win": 0.0012412009752466053,
+      "upper_loss": 4.447619939584868e-05,
+      "lower_difference": 0.0011967247758507566
+    },
+    {
+      "hardware": "B",
+      "contrast": "P6-P2",
+      "primary": true,
+      "wins": 1688,
+      "losses": 0,
+      "ties": 998312,
+      "difference": 0.001688,
+      "lower_win": 0.001585574048386298,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": 0.00158038110501876
+    },
+    {
+      "hardware": "B",
+      "contrast": "P1-P0",
+      "primary": false,
+      "wins": 8644,
+      "losses": 7,
+      "ties": 991349,
+      "difference": 0.008637,
+      "lower_win": 0.008410723334816891,
+      "upper_loss": 1.6963943969994233e-05,
+      "lower_difference": 0.008393759390846897
+    },
+    {
+      "hardware": "B",
+      "contrast": "P2-P1",
+      "primary": false,
+      "wins": 170,
+      "losses": 11,
+      "ties": 999819,
+      "difference": 0.000159,
+      "lower_win": 0.00013871282414470898,
+      "upper_loss": 2.2586757329023932e-05,
+      "lower_difference": 0.00011612606681568504
+    },
+    {
+      "hardware": "B",
+      "contrast": "P3-P0",
+      "primary": false,
+      "wins": 4638,
+      "losses": 0,
+      "ties": 995362,
+      "difference": 0.004638,
+      "lower_win": 0.004467270989215145,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": 0.004462078045847607
+    },
+    {
+      "hardware": "B",
+      "contrast": "P4-P0",
+      "primary": false,
+      "wins": 0,
+      "losses": 0,
+      "ties": 1000000,
+      "difference": 0.0,
+      "lower_win": 0.0,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": -5.19294336753795e-06
+    },
+    {
+      "hardware": "B",
+      "contrast": "P5-P3",
+      "primary": false,
+      "wins": 4542,
+      "losses": 0,
+      "ties": 995458,
+      "difference": 0.004542,
+      "lower_win": 0.004373058041599755,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": 0.004367865098232217
+    },
+    {
+      "hardware": "B",
+      "contrast": "P6-P5",
+      "primary": false,
+      "wins": 1332,
+      "losses": 28,
+      "ties": 998640,
+      "difference": 0.001304,
+      "lower_win": 0.0012412009752466053,
+      "upper_loss": 4.447619939584868e-05,
+      "lower_difference": 0.0011967247758507566
+    },
+    {
+      "hardware": "C",
+      "contrast": "P6-P2",
+      "primary": true,
+      "wins": 1688,
+      "losses": 0,
+      "ties": 998312,
+      "difference": 0.001688,
+      "lower_win": 0.001585574048386298,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": 0.00158038110501876
+    },
+    {
+      "hardware": "C",
+      "contrast": "P1-P0",
+      "primary": false,
+      "wins": 8644,
+      "losses": 7,
+      "ties": 991349,
+      "difference": 0.008637,
+      "lower_win": 0.008410723334816891,
+      "upper_loss": 1.6963943969994233e-05,
+      "lower_difference": 0.008393759390846897
+    },
+    {
+      "hardware": "C",
+      "contrast": "P2-P1",
+      "primary": false,
+      "wins": 170,
+      "losses": 11,
+      "ties": 999819,
+      "difference": 0.000159,
+      "lower_win": 0.00013871282414470898,
+      "upper_loss": 2.2586757329023932e-05,
+      "lower_difference": 0.00011612606681568504
+    },
+    {
+      "hardware": "C",
+      "contrast": "P3-P0",
+      "primary": false,
+      "wins": 4638,
+      "losses": 0,
+      "ties": 995362,
+      "difference": 0.004638,
+      "lower_win": 0.004467270989215145,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": 0.004462078045847607
+    },
+    {
+      "hardware": "C",
+      "contrast": "P4-P0",
+      "primary": false,
+      "wins": 0,
+      "losses": 0,
+      "ties": 1000000,
+      "difference": 0.0,
+      "lower_win": 0.0,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": -5.19294336753795e-06
+    },
+    {
+      "hardware": "C",
+      "contrast": "P5-P3",
+      "primary": false,
+      "wins": 4542,
+      "losses": 0,
+      "ties": 995458,
+      "difference": 0.004542,
+      "lower_win": 0.004373058041599755,
+      "upper_loss": 5.19294336753795e-06,
+      "lower_difference": 0.004367865098232217
+    },
+    {
+      "hardware": "C",
+      "contrast": "P6-P5",
+      "primary": false,
+      "wins": 1332,
+      "losses": 28,
+      "ties": 998640,
+      "difference": 0.001304,
+      "lower_win": 0.0012412009752466053,
+      "upper_loss": 4.447619939584868e-05,
+      "lower_difference": 0.0011967247758507566
+    }
+  ],
+  "nondominated": [
+    "A/P0",
+    "A/P1",
+    "A/P2",
+    "A/P3",
+    "A/P4",
+    "A/P5",
+    "A/P6",
+    "B/P0",
+    "B/P1",
+    "B/P2",
+    "B/P3",
+    "B/P4",
+    "B/P5",
+    "B/P6",
+    "C/P0",
+    "C/P1",
+    "C/P2",
+    "C/P3",
+    "C/P4",
+    "C/P5",
+    "C/P6"
+  ],
+  "common_reservations": {
+    "slots": 126,
+    "mass_kg": 12600,
+    "energy_kwh": 2520000,
+    "assigned_external_kg": 1.26,
+    "internal_kit_kg": 0.02
+  },
+  "limits": {
+    "slot_kg": 100,
+    "slot_kwh": 20000,
+    "workshop_kw": 25,
+    "mission_h": 14400
+  }
+}
