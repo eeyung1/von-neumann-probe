@@ -1,0 +1,1272 @@
+{
+  "plan": {
+    "phase": 15,
+    "exploratory": true,
+    "seed": 61501,
+    "n": 1000000,
+    "block": 2500,
+    "alpha": 0.05,
+    "shock_per_boundary": 0.001,
+    "restart_wh": 500,
+    "recovery": [
+      0.9,
+      0.99,
+      1.0
+    ],
+    "restart_hours": [
+      1,
+      20
+    ],
+    "routes": {
+      "original": [
+        10,
+        1,
+        []
+      ],
+      "g3": [
+        5,
+        1.35,
+        [
+          3
+        ]
+      ],
+      "g6": [
+        5,
+        1.35,
+        [
+          6
+        ]
+      ],
+      "both": [
+        5,
+        1.35,
+        [
+          3,
+          6
+        ]
+      ],
+      "fast_return": [
+        7,
+        1,
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    "primary": {
+      "restart_hours": 1,
+      "recovery": 0.99,
+      "expensive_route": "both"
+    }
+  },
+  "files": {
+    "research/v6/phase14/results.json": "7d1639e2cf94b52d813d7415ccf7bc8d19bc2ddc76780aa87c5c356e54222c9e",
+    "research/v6/phase15/plan.json": "9e41f11ac93319d69828736e31e2f7205d89c9da773e435835d6c8a0614b41dc",
+    "simulator/v6/phase15/__init__.py": "c5f0aa21f2df2cad08005b3acc7e833eef9361a40cf00cc6db3ddf1f48071abb",
+    "simulator/v6/phase15/__main__.py": "393388e145e3f621a0453817554772ca1358f4aac68bc738bb5f607b0f5dac82",
+    "simulator/v6/phase15/engine.py": "7e861ae45e8ac22bd58ef6d3835f3003a5d93dbc456dce63092c63362b99e283",
+    "simulator/v6/phase15/study.py": "5651ed7e6326bf24e181542112f8a4c0870ddb99af26e96adf8e11db5aa92591"
+  },
+  "tail": 0.0002314814814814815,
+  "results": {
+    "nominal": {
+      "original": {
+        "strata": {
+          "0": {
+            "peak_wh": 66000,
+            "counts": {
+              "two": 953544,
+              "one": 945703,
+              "mixed": 953544,
+              "island": 953544
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26629,
+              "two": 21046,
+              "one": 20768,
+              "mixed": 21046,
+              "island": 23933
+            }
+          },
+          "1": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 953538,
+              "one": 945703,
+              "mixed": 953538,
+              "island": 953538
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26623,
+              "two": 21046,
+              "one": 20768,
+              "mixed": 21243,
+              "island": 24412
+            }
+          },
+          "20": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 952054,
+              "one": 945343,
+              "mixed": 951742,
+              "island": 951494
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26065,
+              "two": 21832,
+              "one": 18216,
+              "mixed": 21093,
+              "island": 22154
+            }
+          }
+        },
+        "mission": {
+          "permanent": {
+            "rate": 0.9487833996371569,
+            "lower": 0.9480457924936421,
+            "upper": 0.9495133220419057,
+            "status": "below"
+          },
+          "1h_0.9": {
+            "rate": 0.9530571718507539,
+            "lower": 0.9523162419499398,
+            "upper": 0.9537903823973213,
+            "status": "pass"
+          },
+          "1h_0.99": {
+            "rate": 0.9534845490721136,
+            "lower": 0.9527432868955695,
+            "upper": 0.9542180884328629,
+            "status": "pass"
+          },
+          "1h_1": {
+            "rate": 0.9535320354300424,
+            "lower": 0.952790736333973,
+            "upper": 0.9542656113257009,
+            "status": "pass"
+          },
+          "20h_0.9": {
+            "rate": 0.9530504945399293,
+            "lower": 0.9523095147809907,
+            "upper": 0.9537837550588265,
+            "status": "pass"
+          },
+          "20h_0.99": {
+            "rate": 0.9534772040302066,
+            "lower": 0.9527358870097256,
+            "upper": 0.9542107983605184,
+            "status": "pass"
+          },
+          "20h_1": {
+            "rate": 0.9535246161957929,
+            "lower": 0.9527832617018072,
+            "upper": 0.954258247616262,
+            "status": "pass"
+          }
+        }
+      }
+    },
+    "degraded": {
+      "original": {
+        "strata": {
+          "0": {
+            "peak_wh": 66000,
+            "counts": {
+              "two": 952913,
+              "one": 944734,
+              "mixed": 952913,
+              "island": 952913
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26607,
+              "two": 21020,
+              "one": 20688,
+              "mixed": 21020,
+              "island": 24399
+            }
+          },
+          "1": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 952907,
+              "one": 944734,
+              "mixed": 952907,
+              "island": 952907
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26601,
+              "two": 21020,
+              "one": 20688,
+              "mixed": 21245,
+              "island": 24953
+            }
+          },
+          "20": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 951292,
+              "one": 944443,
+              "mixed": 950996,
+              "island": 950794
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26039,
+              "two": 21677,
+              "one": 17952,
+              "mixed": 21065,
+              "island": 22314
+            }
+          }
+        },
+        "mission": {
+          "permanent": {
+            "rate": 0.9470149496390804,
+            "lower": 0.946273454171399,
+            "upper": 0.9477487804163423,
+            "status": "below"
+          },
+          "1h_0.9": {
+            "rate": 0.9512807559219479,
+            "lower": 0.9505359201840212,
+            "upper": 0.9520178924442813,
+            "status": "pass"
+          },
+          "1h_0.99": {
+            "rate": 0.9517073365502345,
+            "lower": 0.9509621667852834,
+            "upper": 0.9524448036470752,
+            "status": "pass"
+          },
+          "1h_1": {
+            "rate": 0.951754734397822,
+            "lower": 0.951009527518757,
+            "upper": 0.9524922382251634,
+            "status": "pass"
+          },
+          "20h_0.9": {
+            "rate": 0.9512733214846998,
+            "lower": 0.9505284307219838,
+            "upper": 0.9520105131589625,
+            "status": "pass"
+          },
+          "20h_0.99": {
+            "rate": 0.9516991586692618,
+            "lower": 0.9509539283770422,
+            "upper": 0.9524366864332245,
+            "status": "pass"
+          },
+          "20h_1": {
+            "rate": 0.951746473911991,
+            "lower": 0.9510012058942708,
+            "upper": 0.9524840390192536,
+            "status": "pass"
+          }
+        }
+      }
+    },
+    "severe": {
+      "original": {
+        "strata": {
+          "0": {
+            "peak_wh": 66000,
+            "counts": {
+              "two": 962999,
+              "one": 954617,
+              "mixed": 962999,
+              "island": 962999
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26699,
+              "two": 21237,
+              "one": 20928,
+              "mixed": 21237,
+              "island": 24772
+            }
+          },
+          "1": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 962993,
+              "one": 954617,
+              "mixed": 962993,
+              "island": 962993
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26693,
+              "two": 21237,
+              "one": 20928,
+              "mixed": 21485,
+              "island": 25369
+            }
+          },
+          "20": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 961309,
+              "one": 954358,
+              "mixed": 961005,
+              "island": 960806
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26132,
+              "two": 21978,
+              "one": 17899,
+              "mixed": 21410,
+              "island": 22508
+            }
+          }
+        },
+        "mission": {
+          "permanent": {
+            "rate": 0.9570166314067862,
+            "lower": 0.9563551046474736,
+            "upper": 0.9576703222400058,
+            "status": "pass"
+          },
+          "1h_0.9": {
+            "rate": 0.9613274903803082,
+            "lower": 0.9606629835412126,
+            "upper": 0.9619841259968052,
+            "status": "pass"
+          },
+          "1h_0.99": {
+            "rate": 0.9617585762776604,
+            "lower": 0.9610937714305865,
+            "upper": 0.9624155063724851,
+            "status": "pass"
+          },
+          "1h_1": {
+            "rate": 0.9618064747106995,
+            "lower": 0.9611416367516281,
+            "upper": 0.9624634375253384,
+            "status": "pass"
+          },
+          "20h_0.9": {
+            "rate": 0.9613194221921655,
+            "lower": 0.9606548470779449,
+            "upper": 0.961976126222052,
+            "status": "pass"
+          },
+          "20h_0.99": {
+            "rate": 0.9617497012707035,
+            "lower": 0.9610848213209922,
+            "upper": 0.9624067066202567,
+            "status": "pass"
+          },
+          "20h_1": {
+            "rate": 0.9617975100572077,
+            "lower": 0.9611325962368863,
+            "upper": 0.9624545488867239,
+            "status": "pass"
+          }
+        }
+      }
+    },
+    "common": {
+      "original": {
+        "strata": {
+          "0": {
+            "peak_wh": 66000,
+            "counts": {
+              "two": 961793,
+              "one": 953419,
+              "mixed": 961793,
+              "island": 961793
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26667,
+              "two": 21240,
+              "one": 20901,
+              "mixed": 21240,
+              "island": 24748
+            }
+          },
+          "1": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 961786,
+              "one": 953419,
+              "mixed": 961786,
+              "island": 961786
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26660,
+              "two": 21240,
+              "one": 20901,
+              "mixed": 21488,
+              "island": 25329
+            }
+          },
+          "20": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 960107,
+              "one": 953157,
+              "mixed": 959804,
+              "island": 959606
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 26095,
+              "two": 21993,
+              "one": 17882,
+              "mixed": 21416,
+              "island": 22498
+            }
+          }
+        },
+        "mission": {
+          "permanent": {
+            "rate": 0.9558181135110926,
+            "lower": 0.9551464012694706,
+            "upper": 0.956482010367259,
+            "status": "pass"
+          },
+          "1h_0.9": {
+            "rate": 0.9601235692964322,
+            "lower": 0.9594488310610113,
+            "upper": 0.9607904569424934,
+            "status": "pass"
+          },
+          "1h_0.99": {
+            "rate": 0.9605541148749661,
+            "lower": 0.9598790740401654,
+            "upper": 0.961221301600017,
+            "status": "pass"
+          },
+          "1h_1": {
+            "rate": 0.9606019532725809,
+            "lower": 0.959926878815627,
+            "upper": 0.9612691732286307,
+            "status": "pass"
+          },
+          "20h_0.9": {
+            "rate": 0.9601155252036381,
+            "lower": 0.9594407200871223,
+            "upper": 0.9607824798686017,
+            "status": "pass"
+          },
+          "20h_0.99": {
+            "rate": 0.9605452663728926,
+            "lower": 0.9598701519688876,
+            "upper": 0.961212526818736,
+            "status": "pass"
+          },
+          "20h_1": {
+            "rate": 0.9605930153916987,
+            "lower": 0.959917866622417,
+            "upper": 0.9612603098131954,
+            "status": "pass"
+          }
+        }
+      }
+    },
+    "expensive": {
+      "original": {
+        "strata": {
+          "0": {
+            "peak_wh": 66000,
+            "counts": {
+              "two": 952135,
+              "one": 952135,
+              "mixed": 952135,
+              "island": 952135
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 0,
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            }
+          },
+          "1": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 952135,
+              "one": 952135,
+              "mixed": 952135,
+              "island": 952135
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 0,
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            }
+          },
+          "20": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 952135,
+              "one": 952135,
+              "mixed": 952135,
+              "island": 952135
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 0,
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            }
+          }
+        },
+        "mission": {
+          "permanent": {
+            "rate": 0.9462527840312928,
+            "lower": 0.9455056129734313,
+            "upper": 0.9469923034339176,
+            "status": "below"
+          },
+          "1h_0.9": {
+            "rate": 0.9505151839593616,
+            "lower": 0.9497646472661045,
+            "upper": 0.9512580345304668,
+            "status": "inconclusive"
+          },
+          "1h_0.99": {
+            "rate": 0.9509414239521685,
+            "lower": 0.9501905506953718,
+            "upper": 0.9516846076401217,
+            "status": "pass"
+          },
+          "1h_1": {
+            "rate": 0.9509887839513692,
+            "lower": 0.9502378732986236,
+            "upper": 0.9517320046523057,
+            "status": "pass"
+          },
+          "20h_0.9": {
+            "rate": 0.9505151839593616,
+            "lower": 0.9497646472661045,
+            "upper": 0.9512580345304668,
+            "status": "inconclusive"
+          },
+          "20h_0.99": {
+            "rate": 0.9509414239521685,
+            "lower": 0.9501905506953718,
+            "upper": 0.9516846076401217,
+            "status": "pass"
+          },
+          "20h_1": {
+            "rate": 0.9509887839513692,
+            "lower": 0.9502378732986236,
+            "upper": 0.9517320046523057,
+            "status": "pass"
+          }
+        }
+      },
+      "g3": {
+        "strata": {
+          "0": {
+            "peak_wh": 66000,
+            "counts": {
+              "two": 956582,
+              "one": 952315,
+              "mixed": 956582,
+              "island": 956582
+            },
+            "wins": {
+              "two": 4447,
+              "one": 180,
+              "mixed": 4447,
+              "island": 4447
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 13678,
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            }
+          },
+          "1": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 956581,
+              "one": 952312,
+              "mixed": 956581,
+              "island": 956581
+            },
+            "wins": {
+              "two": 4446,
+              "one": 177,
+              "mixed": 4446,
+              "island": 4446
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 13626,
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            }
+          },
+          "20": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 955843,
+              "one": 952254,
+              "mixed": 955705,
+              "island": 955693
+            },
+            "wins": {
+              "two": 3708,
+              "one": 119,
+              "mixed": 3570,
+              "island": 3558
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 13115,
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            }
+          }
+        },
+        "mission": {
+          "permanent": {
+            "rate": 0.9506554934363333,
+            "lower": 0.9499418544721213,
+            "upper": 0.9513614054235765,
+            "status": "inconclusive"
+          },
+          "1h_0.9": {
+            "rate": 0.9549377208765663,
+            "lower": 0.954220867287092,
+            "upper": 0.9556468126829467,
+            "status": "pass"
+          },
+          "1h_0.99": {
+            "rate": 0.9553659436205895,
+            "lower": 0.9546487685685889,
+            "upper": 0.9560753534088837,
+            "status": "pass"
+          },
+          "1h_1": {
+            "rate": 0.955413523925481,
+            "lower": 0.954696313155422,
+            "upper": 0.956122969045099,
+            "status": "pass"
+          },
+          "20h_0.9": {
+            "rate": 0.9549341839310428,
+            "lower": 0.9542173027729167,
+            "upper": 0.955643303366605,
+            "status": "pass"
+          },
+          "20h_0.99": {
+            "rate": 0.9553620529805137,
+            "lower": 0.9546448476029964,
+            "upper": 0.9560714931609077,
+            "status": "pass"
+          },
+          "20h_1": {
+            "rate": 0.9554095939860104,
+            "lower": 0.9546923525841162,
+            "upper": 0.9561190698047192,
+            "status": "pass"
+          }
+        }
+      },
+      "g6": {
+        "strata": {
+          "0": {
+            "peak_wh": 66000,
+            "counts": {
+              "two": 952135,
+              "one": 952135,
+              "mixed": 952135,
+              "island": 952135
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 0,
+              "two": 20666,
+              "one": 20666,
+              "mixed": 20666,
+              "island": 20666
+            }
+          },
+          "1": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 952135,
+              "one": 952135,
+              "mixed": 952135,
+              "island": 952135
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 0,
+              "two": 20666,
+              "one": 20666,
+              "mixed": 20666,
+              "island": 20666
+            }
+          },
+          "20": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 952135,
+              "one": 952135,
+              "mixed": 952135,
+              "island": 952135
+            },
+            "wins": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 0,
+              "two": 20666,
+              "one": 18674,
+              "mixed": 20666,
+              "island": 19485
+            }
+          }
+        },
+        "mission": {
+          "permanent": {
+            "rate": 0.9462527840312928,
+            "lower": 0.9455056129734313,
+            "upper": 0.9469923034339176,
+            "status": "below"
+          },
+          "1h_0.9": {
+            "rate": 0.9505151839593616,
+            "lower": 0.9497646472661045,
+            "upper": 0.9512580345304668,
+            "status": "inconclusive"
+          },
+          "1h_0.99": {
+            "rate": 0.9509414239521685,
+            "lower": 0.9501905506953718,
+            "upper": 0.9516846076401217,
+            "status": "pass"
+          },
+          "1h_1": {
+            "rate": 0.9509887839513692,
+            "lower": 0.9502378732986236,
+            "upper": 0.9517320046523057,
+            "status": "pass"
+          },
+          "20h_0.9": {
+            "rate": 0.9505151839593616,
+            "lower": 0.9497646472661045,
+            "upper": 0.9512580345304668,
+            "status": "inconclusive"
+          },
+          "20h_0.99": {
+            "rate": 0.9509414239521685,
+            "lower": 0.9501905506953718,
+            "upper": 0.9516846076401217,
+            "status": "pass"
+          },
+          "20h_1": {
+            "rate": 0.9509887839513692,
+            "lower": 0.9502378732986236,
+            "upper": 0.9517320046523057,
+            "status": "pass"
+          }
+        }
+      },
+      "both": {
+        "strata": {
+          "0": {
+            "peak_wh": 66000,
+            "counts": {
+              "two": 956817,
+              "one": 952378,
+              "mixed": 956817,
+              "island": 956817
+            },
+            "wins": {
+              "two": 4682,
+              "one": 243,
+              "mixed": 4682,
+              "island": 4682
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 13678,
+              "two": 20265,
+              "one": 13811,
+              "mixed": 20265,
+              "island": 20577
+            }
+          },
+          "1": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 956816,
+              "one": 952375,
+              "mixed": 956816,
+              "island": 956816
+            },
+            "wins": {
+              "two": 4681,
+              "one": 240,
+              "mixed": 4681,
+              "island": 4681
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 13626,
+              "two": 20267,
+              "one": 13825,
+              "mixed": 20267,
+              "island": 20671
+            }
+          },
+          "20": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 956174,
+              "one": 952291,
+              "mixed": 956027,
+              "island": 955889
+            },
+            "wins": {
+              "two": 4039,
+              "one": 156,
+              "mixed": 3892,
+              "island": 3754
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 13115,
+              "two": 19347,
+              "one": 12529,
+              "mixed": 19110,
+              "island": 19094
+            }
+          }
+        },
+        "mission": {
+          "permanent": {
+            "rate": 0.950888363727149,
+            "lower": 0.9501765521809409,
+            "upper": 0.9515924443107305,
+            "status": "pass"
+          },
+          "1h_0.9": {
+            "rate": 0.9551716401326559,
+            "lower": 0.9544566221926889,
+            "upper": 0.9558788922859177,
+            "status": "pass"
+          },
+          "1h_0.99": {
+            "rate": 0.9555999677732067,
+            "lower": 0.9548846291938636,
+            "upper": 0.9563075370834363,
+            "status": "pass"
+          },
+          "1h_1": {
+            "rate": 0.9556475597332679,
+            "lower": 0.9549321855273276,
+            "upper": 0.9563551642831606,
+            "status": "pass"
+          },
+          "20h_0.9": {
+            "rate": 0.955168504234266,
+            "lower": 0.9544534617623102,
+            "upper": 0.9558757809731859,
+            "status": "pass"
+          },
+          "20h_0.99": {
+            "rate": 0.9555965182849776,
+            "lower": 0.9548811527204469,
+            "upper": 0.9563041146394314,
+            "status": "pass"
+          },
+          "20h_1": {
+            "rate": 0.9556440754017234,
+            "lower": 0.9549286739380177,
+            "upper": 0.9563517072690143,
+            "status": "pass"
+          }
+        }
+      },
+      "fast_return": {
+        "strata": {
+          "0": {
+            "peak_wh": 66000,
+            "counts": {
+              "two": 956978,
+              "one": 952794,
+              "mixed": 956978,
+              "island": 956978
+            },
+            "wins": {
+              "two": 4843,
+              "one": 659,
+              "mixed": 4843,
+              "island": 4843
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 17766,
+              "two": 19724,
+              "one": 12638,
+              "mixed": 19724,
+              "island": 20675
+            }
+          },
+          "1": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 956977,
+              "one": 952787,
+              "mixed": 956977,
+              "island": 956977
+            },
+            "wins": {
+              "two": 4842,
+              "one": 652,
+              "mixed": 4842,
+              "island": 4842
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 17707,
+              "two": 19731,
+              "one": 12656,
+              "mixed": 19731,
+              "island": 20941
+            }
+          },
+          "20": {
+            "peak_wh": 66500,
+            "counts": {
+              "two": 956357,
+              "one": 952561,
+              "mixed": 956196,
+              "island": 956097
+            },
+            "wins": {
+              "two": 4222,
+              "one": 426,
+              "mixed": 4061,
+              "island": 3962
+            },
+            "losses": {
+              "two": 0,
+              "one": 0,
+              "mixed": 0,
+              "island": 0
+            },
+            "moves": {
+              "g3": 16720,
+              "two": 19228,
+              "one": 11691,
+              "mixed": 18735,
+              "island": 18834
+            }
+          }
+        },
+        "mission": {
+          "permanent": {
+            "rate": 0.9510493741040746,
+            "lower": 0.9503388287673585,
+            "upper": 0.9517521857223248,
+            "status": "pass"
+          },
+          "1h_0.9": {
+            "rate": 0.9553333757105359,
+            "lower": 0.9546196296831,
+            "upper": 0.9560393531830147,
+            "status": "pass"
+          },
+          "1h_0.99": {
+            "rate": 0.955761775871182,
+            "lower": 0.9550477097746741,
+            "upper": 0.9564680699290836,
+            "status": "pass"
+          },
+          "1h_1": {
+            "rate": 0.9558093758890317,
+            "lower": 0.9550952742292934,
+            "upper": 0.9565157051230913,
+            "status": "pass"
+          },
+          "20h_0.9": {
+            "rate": 0.955330313898858,
+            "lower": 0.9546165438665595,
+            "upper": 0.9560363154286027,
+            "status": "pass"
+          },
+          "20h_0.99": {
+            "rate": 0.9557584078783364,
+            "lower": 0.9550443153764796,
+            "upper": 0.9564647283992306,
+            "status": "pass"
+          },
+          "20h_1": {
+            "rate": 0.9558059738760563,
+            "lower": 0.9550918455442485,
+            "upper": 0.9565123298404115,
+            "status": "pass"
+          }
+        }
+      }
+    }
+  }
+}

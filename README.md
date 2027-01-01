@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 **V5 is on `main`.** It studies when to spend scarce resources on prevention or repair. **V6 is active research** on [`research/v6.0`](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0) in [draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2). All results are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 Phase 14 · Can 99.5% activation reliability restore 95% mission success?
+## V6 Phase 15 · Recoverable outages and lower-energy returns
+
+[Recovery and transfer study](research/v6/phase15/README.md) · [Matched results](research/v6/phase15/results.json) · [Simulator](simulator/v6/phase15)
+
+All five scenarios cleared 95% in simulation with one paid restart and a lower-power carrier return for expensive transfers. The smallest simultaneous lower bound was 95.0962% under degraded conditions. Changing G3 routing provided most of the transfer benefit. The assumed 99% recovery within one hour and the 5 kW return over 54.675 hours still need physical validation.
+
+### Phase 14 · Can 99.5% activation reliability restore 95% mission success?
 
 [Activation study](research/v6/phase14/README.md) · [Follow-up counts](research/v6/phase14/target-results.json) · [Simulator](simulator/v6/phase14)
 
