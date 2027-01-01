@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 **V5 is on `main`.** It studies when to spend scarce resources on prevention or repair. **V6 is active research** on [`research/v6.0`](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0) in [draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2). All results are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 Phase 11 · Workshop capacity inside the mission
+## V6 Phase 12 · When should workshops expand?
+
+[Held-out comparison](research/v6/phase12/README.md) · [Paired results](research/v6/phase12/paired.json) · [Simulator](simulator/v6/phase12)
+
+In 25 paired comparisons, attempting all available workshop additions immediately gave higher mission success than waiting for a forecast of at least 50 conforming terminals. Three initial lines with independent commissioning had a worst estimate of 95.1742%. Three of five lower bounds cleared 95%. Costs of supplying and expanding workshops remain uncalibrated.
+
+### Phase 11 · Workshop capacity inside the mission
 
 [Integrated pilot](research/v6/phase11/README.md) · [Results](research/v6/phase11/results.json) · [Simulator](simulator/v6/phase11) · [Tests](tests/v6/test_phase11.py)
 

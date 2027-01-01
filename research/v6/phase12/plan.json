@@ -1,0 +1,12 @@
+{
+  "phase": 12, "exploratory": true,
+  "train_seed": 61201, "test_seed": 61202, "train_n": 50000, "test_n": 50000,
+  "block": 2500, "alpha": 0.05, "minimum_examples": 40, "threshold": 50,
+  "profiles": {
+    "independent_2": {"initial": 2, "success": 0.99},
+    "independent_3": {"initial": 3, "success": 0.99},
+    "batch_2": {"initial": 2, "success": 0.99, "batch": true},
+    "combined_2": {"initial": 2, "success": 0.99, "retain": 0.99, "late": 0.10, "fatal": 0.001},
+    "combined_3": {"initial": 3, "success": 0.99, "retain": 0.99, "late": 0.10, "fatal": 0.001}
+  }
+}
