@@ -6,7 +6,7 @@
 
 ## Isolation and retry requirements
 
-[Central supply and storage audit](isolation/SUPPLY.md) · [Supply results](isolation/supply.json)
+[Shared-source outage limits and modular power](isolation/SHARED.md) · [Central supply and storage audit](isolation/SUPPLY.md) · [Supply results](isolation/supply.json)
 
 The 300 kWh allocation per module is an energy budget. A proposed 1.389 kW source plus two charged 40 kWh buffers falls 31.67 kWh short of simultaneous startup. Under the six-hour rule, losing two-module service leaves only one passing scenario even with optimistic single-module service. A higher peak supply needs its own mass, load and shared-failure checks.
 

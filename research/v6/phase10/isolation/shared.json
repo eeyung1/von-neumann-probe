@@ -1,0 +1,214 @@
+{
+  "measured": false,
+  "efficiency": 0.9,
+  "delivery": {
+    "net_kw": 22.5,
+    "spare_kw": 2.5,
+    "spare_kwh_in_start": 15.0,
+    "old_gap_kwh": 31.666666666666657,
+    "idle_time_h": 1.407407407407407,
+    "hypothetical_recharge_h": 7.333333333333332,
+    "new_start_gap_kwh": 0.0
+  },
+  "storage": [
+    {
+      "kwh_per_path": 0.0,
+      "min_source_kw": 22.22222222222222,
+      "min_2kw_units": 12,
+      "isolation_total_g": 50.0,
+      "cells_kg": 0.0,
+      "optimistic_total_kg": 100.0,
+      "over_cap_kg": 0.0,
+      "cells_additional_total_kg": 100.0
+    },
+    {
+      "kwh_per_path": 5.0,
+      "min_source_kw": 20.37037037037037,
+      "min_2kw_units": 11,
+      "isolation_total_g": 50.0,
+      "cells_kg": 20.0,
+      "optimistic_total_kg": 118.7,
+      "over_cap_kg": 18.7,
+      "cells_additional_total_kg": 120.0
+    },
+    {
+      "kwh_per_path": 10.0,
+      "min_source_kw": 18.51851851851852,
+      "min_2kw_units": 10,
+      "isolation_total_g": 50.0,
+      "cells_kg": 40.0,
+      "optimistic_total_kg": 138.7,
+      "over_cap_kg": 38.7,
+      "cells_additional_total_kg": 140.0
+    },
+    {
+      "kwh_per_path": 20.0,
+      "min_source_kw": 14.814814814814813,
+      "min_2kw_units": 8,
+      "isolation_total_g": 50.0,
+      "cells_kg": 80.0,
+      "optimistic_total_kg": 178.7,
+      "over_cap_kg": 78.7,
+      "cells_additional_total_kg": 180.0
+    }
+  ],
+  "two_2kw_units": {
+    "unit_kw": 2,
+    "installed": 2,
+    "required_online": 12,
+    "outage": 0.0,
+    "insufficient": 1.0,
+    "storage_if_all_online_kwh": 354.4
+  },
+  "joint_limits": [
+    {
+      "emergency_only_cap": 0.0,
+      "lower": {
+        "nominal": 0.9534552149078057,
+        "degraded": 0.951621793723694,
+        "severe": 0.9616289183463934,
+        "common": 0.9603998190008839,
+        "expensive": 0.9508945194703425
+      },
+      "additional_all_clearance_limits": {
+        "arbitrary": 0.0008945194703425807,
+        "independent": 0.000940713667001547
+      }
+    },
+    {
+      "emergency_only_cap": 0.01,
+      "lower": {
+        "nominal": 0.953453688382128,
+        "degraded": 0.9514236863226613,
+        "severe": 0.9614080724946782,
+        "common": 0.9601794602408356,
+        "expensive": 0.9507069483417069
+      },
+      "additional_all_clearance_limits": {
+        "arbitrary": 0.0007069483417069256,
+        "independent": 0.0007436027925745714
+      }
+    },
+    {
+      "emergency_only_cap": 0.04,
+      "lower": {
+        "nominal": 0.9534491088050946,
+        "degraded": 0.950829364119563,
+        "severe": 0.9607455349395329,
+        "common": 0.9595183839606908,
+        "expensive": 0.9501442349557998
+      },
+      "additional_all_clearance_limits": {
+        "arbitrary": 0.00014423495579984902,
+        "independent": 0.0001518032215461762
+      }
+    },
+    {
+      "emergency_only_cap": 0.0477,
+      "lower": {
+        "nominal": 0.9534479333803227,
+        "degraded": 0.9506768214207677,
+        "severe": 0.9605754836337121,
+        "common": 0.9593487077154536,
+        "expensive": 0.9499998051867503
+      },
+      "additional_all_clearance_limits": null
+    }
+  ],
+  "all_clearance_loss_0477": {
+    "arbitrary": 0.9031945194703426,
+    "independent": 0.9055368508916072
+  },
+  "modular_examples": [
+    {
+      "unit_kw": 1,
+      "installed": 23,
+      "required_online": 23,
+      "outage": 0.01,
+      "insufficient": 0.2063857163563445,
+      "storage_if_all_online_kwh": 0.0,
+      "conservative_floor": 0.744508803113998
+    },
+    {
+      "unit_kw": 1,
+      "installed": 24,
+      "required_online": 23,
+      "outage": 0.01,
+      "insufficient": 0.023854431118303702,
+      "storage_if_all_online_kwh": 0.0,
+      "conservative_floor": 0.9270400883520389
+    },
+    {
+      "unit_kw": 1,
+      "installed": 25,
+      "required_online": 23,
+      "outage": 0.01,
+      "insufficient": 0.0019506768897388216,
+      "storage_if_all_online_kwh": 0.0,
+      "conservative_floor": 0.9489438425806037
+    },
+    {
+      "unit_kw": 1,
+      "installed": 26,
+      "required_online": 23,
+      "outage": 0.01,
+      "insufficient": 0.00012536403735841442,
+      "storage_if_all_online_kwh": 0.0,
+      "conservative_floor": 0.9507691554329841
+    },
+    {
+      "unit_kw": 1,
+      "installed": 27,
+      "required_online": 23,
+      "outage": 0.01,
+      "insufficient": 6.718701953687892e-06,
+      "storage_if_all_online_kwh": 0.0,
+      "conservative_floor": 0.9508878007683889
+    },
+    {
+      "unit_kw": 2,
+      "installed": 12,
+      "required_online": 12,
+      "outage": 0.01,
+      "insufficient": 0.11361512828387071,
+      "storage_if_all_online_kwh": 0.0,
+      "conservative_floor": 0.8372793911864718
+    },
+    {
+      "unit_kw": 2,
+      "installed": 13,
+      "required_online": 12,
+      "outage": 0.01,
+      "insufficient": 0.007248943677935203,
+      "storage_if_all_online_kwh": 0.0,
+      "conservative_floor": 0.9436455757924074
+    },
+    {
+      "unit_kw": 2,
+      "installed": 14,
+      "required_online": 12,
+      "outage": 0.01,
+      "insufficient": 0.00033514167854939734,
+      "storage_if_all_online_kwh": 0.0,
+      "conservative_floor": 0.9505593777917931
+    },
+    {
+      "unit_kw": 2,
+      "installed": 15,
+      "required_online": 12,
+      "outage": 0.01,
+      "insufficient": 1.2497585244726212e-05,
+      "storage_if_all_online_kwh": 0.0,
+      "conservative_floor": 0.9508820218850979
+    },
+    {
+      "unit_kw": 2,
+      "installed": 16,
+      "required_online": 12,
+      "outage": 0.01,
+      "insufficient": 3.9843174580105026e-07,
+      "storage_if_all_online_kwh": 0.0,
+      "conservative_floor": 0.9508941210385967
+    }
+  ]
+}
