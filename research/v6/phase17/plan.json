@@ -1,0 +1,17 @@
+{
+  "phase": 17,
+  "seed": 61701,
+  "missions_per_scenario": 2000000,
+  "block": 2500,
+  "alpha": 0.05,
+  "target": 0.95,
+  "scenarios": ["nominal", "degraded", "severe", "common", "expensive"],
+  "modes": ["two", "one", "mixed", "island"],
+  "design": [0.01, 0.01, 0.003],
+  "stress": [0.03, 0.05, 0.01],
+  "shock": 0.001,
+  "restart_success": 0.99,
+  "restart_hours": 1,
+  "restart_wh": 500,
+  "expensive_route": "both"
+}
