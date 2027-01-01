@@ -1,0 +1,7 @@
+{
+  "seed": 61402, "n": 500000, "block": 2500, "alpha": 0.05,
+  "arm": "both_instant", "fatal_per_boundary": 0.001,
+  "scenarios": ["nominal", "degraded", "severe", "common", "expensive"],
+  "criterion": "Lower bound at least 0.95 in all five scenarios. Any upper bound below 0.95 rules out satisfying that criterion in the model.",
+  "stopping": "Fixed 500000 new missions per scenario with one selected arm. No interim decisions."
+}

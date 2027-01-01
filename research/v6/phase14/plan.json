@@ -1,0 +1,17 @@
+{
+  "phase": 14, "exploratory": true, "seed": 61401, "n": 50000, "block": 2500,
+  "alpha": 0.05, "fatal_per_boundary": 0.001,
+  "baseline": {"cost": 2000, "success": 0.99, "late": 0.10, "retain": 0.99,
+               "reserve_success": 1.0, "reserve_late": 0.0},
+  "arms": {
+    "baseline": {},
+    "reserve_only": {"reserve_success": 0.995},
+    "ordinary_only": {"success": 0.995},
+    "ordinary_instant": {"success": 0.995, "late": 0.0},
+    "both_instant": {"success": 0.995, "late": 0.0, "reserve_success": 0.995},
+    "delayed_reserves": {"success": 0.995, "late": 0.0, "reserve_success": 0.995, "reserve_late": 1.0},
+    "cheaper": {"success": 0.995, "late": 0.0, "reserve_success": 0.995, "cost": 1800},
+    "perfect_starts": {"success": 1.0, "late": 0.0},
+    "durable": {"success": 0.995, "late": 0.0, "reserve_success": 0.995, "retain": 1.0}
+  }
+}

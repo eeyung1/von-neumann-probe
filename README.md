@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 **V5 is on `main`.** It studies when to spend scarce resources on prevention or repair. **V6 is active research** on [`research/v6.0`](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0) in [draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2). All results are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 Phase 13 · How many reserve workshops should start before G2?
+## V6 Phase 14 · Can 99.5% activation reliability restore 95% mission success?
+
+[Activation study](research/v6/phase14/README.md) · [Follow-up counts](research/v6/phase14/target-results.json) · [Simulator](simulator/v6/phase14)
+
+Only two of five scenarios passed with 99.5% activation success, zero extra delay and 2 kWh per ordinary attempt. In 500,000 fresh conditional missions per scenario, expensive transfers had the lowest joint estimate at 94.6115% and an upper bound of 94.7018%. Even with permanent workshop loss removed, its lower bound reached only 94.9940%.
+
+### Phase 13 · How many reserve workshops should start before G2?
 
 [Budgeted commissioning study](research/v6/phase13/README.md) · [Held-out counts](research/v6/phase13/results.json) · [Simulator](simulator/v6/phase13)
 
