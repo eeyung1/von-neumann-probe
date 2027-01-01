@@ -4,6 +4,12 @@
 
 [Original counts and bounds](evidence/confirmation-results.json) · [Original manifest](evidence/confirmation-lock.json) · [Protocol](CONFIRMATION-PROTOCOL.md) · [Verification code](verify_evidence.py) · [Draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
 
+## Follow-up on shared failures
+
+[Dependence tests, derivation and replay instructions](dependence/README.md) · [Sensitivity results](dependence/results.json)
+
+Allowing the two emergency starts to depend on each other while keeping their individual availability fixed in each outage state preserved five passes. Allowing startup failures to concentrate during regular outages reduced the worst-case pass count to one, even with unchanged overall start frequencies. The frozen result applies to its specified dependence model. This follow-up uses archived counts and a separate replay of the Phase 9 pilot.
+
 ## Mathematical review
 
 [Derivation, coverage proof and joint power checks](audit/README.md) · [Paired pilot counts](audit/pilot-histogram.json) · [Resampling data](audit/paired-results.json)
