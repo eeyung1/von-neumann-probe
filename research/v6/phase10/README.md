@@ -4,6 +4,12 @@
 
 [Original counts and bounds](evidence/confirmation-results.json) · [Original manifest](evidence/confirmation-lock.json) · [Protocol](CONFIRMATION-PROTOCOL.md) · [Verification code](verify_evidence.py) · [Draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
 
+## Mathematical review
+
+[Derivation, coverage proof and joint power checks](audit/README.md) · [Paired pilot counts](audit/pilot-histogram.json) · [Resampling data](audit/paired-results.json)
+
+Direct enumeration of the eight-state distributions reproduced all 15 reported mission estimates and endpoints. The 40-tail coverage guarantee allows arbitrary pairing within a mission row. A separate power analysis uses the earlier Phase 9 pilot population. The original Phase 10 archive contains aggregate counts only, so it cannot establish the historical draw order.
+
 ## What ran
 
 The protocol's final sentence describes the commit **before** the experiment. The planning notes in this directory record earlier proposals. The following runs establish which design was tested.
