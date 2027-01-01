@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 **V5 is on `main`.** It studies when to spend scarce resources on prevention or repair. **V6 is active research** on [`research/v6.0`](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0) in [draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2). All results are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 Phase 12 · When should workshops expand?
+## V6 Phase 13 · How many reserve workshops should start before G2?
+
+[Budgeted commissioning study](research/v6/phase13/README.md) · [Held-out counts](research/v6/phase13/results.json) · [Simulator](simulator/v6/phase13)
+
+With 66.54 kWh available once and workshop hardware assumed on site, the best fixed choice under combined stress switched from two reserves at 2.0 kWh per ordinary attempt to one at 2.3 kWh. The adaptive policy matched the best fixed estimate in 17 of 20 comparisons and trailed slightly in three. No policy established 95% reliability in all five scenarios.
+
+### Phase 12 · When should workshops expand?
 
 [Held-out comparison](research/v6/phase12/README.md) · [Paired results](research/v6/phase12/paired.json) · [Simulator](simulator/v6/phase12)
 

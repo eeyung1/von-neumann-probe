@@ -1,0 +1,1498 @@
+{
+  "plan": {
+    "phase": 13,
+    "exploratory": true,
+    "train_seeds": [61301, 61302, 61303, 61304, 61305],
+    "test_seed": 61306,
+    "train_n_per_boundary": 5000,
+    "test_n": 25000,
+    "block": 2500,
+    "min_examples": 30,
+    "alpha": 0.05,
+    "budget_wh": 66540,
+    "costs_wh": [2000, 2300],
+    "reserve_multiplier": 2,
+    "available_reserves": 2,
+    "profiles": {
+      "independent": {"initial": 1, "success": 0.99},
+      "combined": {"initial": 1, "success": 0.99, "retain": 0.99, "late": 0.1, "fatal": 0.001}
+    }
+  },
+  "files": {"research/v6/phase10/isolation/check.py": "ff52d66bb540cd490d1a61e6175a44ca588f9137208ed25308a15f82d9cbb5c9", "research/v6/phase12/results.json": "beb827a0ff262aed8ca27759492ae18f202a15583b66ce1138b6c1f90a7b404d", "research/v6/phase13/plan.json": "5ee146319de96dcc18be285a559fe1e993d8aa8b5cc0be4e554342dbd1a4c3e6", "simulator/v6/phase13/__init__.py": "23a4ba6b1e88a84b666cee7918666715b86a85fd5f2714bb7215a235de3ed731", "simulator/v6/phase13/__main__.py": "708b2d1393a44b466ec0c809a17bcecc3b3ac6e2e03d24246e391ac5adae40a3", "simulator/v6/phase13/control.py": "8b3baf86d87b0c944b01c7e9ca29253b967f244b2775d7757e339a12c0dadd1f", "simulator/v6/phase13/engine.py": "9ae31c57dc7a2dc94652b0143a35d3df4dfac98efb75d4b86fd45463c4dfba5d", "simulator/v6/phase13/study.py": "7be9bbb1580b591453c3f66f7ce0e7204bf4f4ab3f04f4af18b42257cc6a9981"},
+  "tail": 5.208333333333334e-05,
+  "results": {
+    "independent_2000": {
+      "nominal": {
+        "actions": [
+          {
+            "one": [116534118332],
+            "both": [3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.915638692289202, "lower": 0.9086241325799961, "upper": 0.9223069599111392, "status": "below"},
+            "counts": {
+              "two": {"ok": 22891, "wins": 0, "losses": 0},
+              "one": {"ok": 22785, "wins": 0, "losses": 0},
+              "mixed": {"ok": 22891, "wins": 0, "losses": 0},
+              "island": {"ok": 22891, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1455888000, "reserves": 0, "attempts": 727944, "interrupted": 0, "changed": 0, "peak_wh": 62000}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.9528376436531849, "lower": 0.9474249259922521, "upper": 0.9578726053162444, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23821, "wins": 930, "losses": 0},
+              "one": {"ok": 23630, "wins": 845, "losses": 0},
+              "mixed": {"ok": 23821, "wins": 930, "losses": 0},
+              "island": {"ok": 23821, "wins": 930, "losses": 0}
+            },
+            "totals": {"spent_wh": 1579798000, "reserves": 25000, "attempts": 739899, "interrupted": 0, "changed": 0, "peak_wh": 66000}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9534776436531849, "lower": 0.9480983178668363, "upper": 0.9584786666913627, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23837, "wins": 946, "losses": 0},
+              "one": {"ok": 23646, "wins": 861, "losses": 0},
+              "mixed": {"ok": 23837, "wins": 946, "losses": 0},
+              "island": {"ok": 23837, "wins": 946, "losses": 0}
+            },
+            "totals": {"spent_wh": 1614182000, "reserves": 50000, "attempts": 707091, "interrupted": 0, "changed": 0, "peak_wh": 66000}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.9528376436531849, "lower": 0.9474249259922521, "upper": 0.9578726053162444, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23821, "wins": 930, "losses": 0},
+              "one": {"ok": 23630, "wins": 845, "losses": 0},
+              "mixed": {"ok": 23821, "wins": 930, "losses": 0},
+              "island": {"ok": 23821, "wins": 930, "losses": 0}
+            },
+            "totals": {"spent_wh": 1579798000, "reserves": 25000, "attempts": 739899, "interrupted": 0, "changed": 25000, "peak_wh": 66000}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9534776436531849, "lower": 0.9480983178668363, "upper": 0.9584786666913627, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23837, "wins": 946, "losses": 0},
+              "one": {"ok": 23646, "wins": 861, "losses": 0},
+              "mixed": {"ok": 23837, "wins": 946, "losses": 0},
+              "island": {"ok": 23837, "wins": 946, "losses": 0}
+            },
+            "totals": {"spent_wh": 1614182000, "reserves": 50000, "attempts": 707091, "interrupted": 0, "changed": 25000, "peak_wh": 66000}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9532776436531849, "lower": 0.9478878543084056, "upper": 0.9582893011415067, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23832, "wins": 941, "losses": 0},
+              "one": {"ok": 23641, "wins": 856, "losses": 0},
+              "mixed": {"ok": 23832, "wins": 941, "losses": 0},
+              "island": {"ok": 23832, "wins": 941, "losses": 0}
+            },
+            "totals": {"spent_wh": 1612226000, "reserves": 49454, "attempts": 707205, "interrupted": 0, "changed": 24862, "peak_wh": 66000}
+          }
+        }
+      },
+      "degraded": {
+        "actions": [
+          {
+            "one": [116534118332],
+            "both": [3904327842860]
+          },
+          {
+            "one": [7808668588675]
+          },
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.9140616726803168, "lower": 0.9070379752754008, "upper": 0.9207398981886277, "status": "below"},
+            "counts": {
+              "two": {"ok": 22879, "wins": 0, "losses": 0},
+              "one": {"ok": 22773, "wins": 0, "losses": 0},
+              "mixed": {"ok": 22879, "wins": 0, "losses": 0},
+              "island": {"ok": 22879, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1455830000, "reserves": 0, "attempts": 727915, "interrupted": 0, "changed": 0, "peak_wh": 62000}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.9512123282050301, "lower": 0.9457808208917408, "upper": 0.9562669469777942, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23809, "wins": 930, "losses": 0},
+              "one": {"ok": 23612, "wins": 839, "losses": 0},
+              "mixed": {"ok": 23809, "wins": 930, "losses": 0},
+              "island": {"ok": 23809, "wins": 930, "losses": 0}
+            },
+            "totals": {"spent_wh": 1579740000, "reserves": 25000, "attempts": 739870, "interrupted": 0, "changed": 0, "peak_wh": 66000}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.951851455721325, "lower": 0.9464530944741785, "upper": 0.9568723826472625, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23825, "wins": 946, "losses": 0},
+              "one": {"ok": 23626, "wins": 853, "losses": 0},
+              "mixed": {"ok": 23825, "wins": 946, "losses": 0},
+              "island": {"ok": 23825, "wins": 946, "losses": 0}
+            },
+            "totals": {"spent_wh": 1614184000, "reserves": 50000, "attempts": 707092, "interrupted": 0, "changed": 0, "peak_wh": 66000}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.9512123282050301, "lower": 0.9457808208917408, "upper": 0.9562669469777942, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23809, "wins": 930, "losses": 0},
+              "one": {"ok": 23612, "wins": 839, "losses": 0},
+              "mixed": {"ok": 23809, "wins": 930, "losses": 0},
+              "island": {"ok": 23809, "wins": 930, "losses": 0}
+            },
+            "totals": {"spent_wh": 1579740000, "reserves": 25000, "attempts": 739870, "interrupted": 0, "changed": 25000, "peak_wh": 66000}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.951851455721325, "lower": 0.9464530944741785, "upper": 0.9568723826472625, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23825, "wins": 946, "losses": 0},
+              "one": {"ok": 23626, "wins": 853, "losses": 0},
+              "mixed": {"ok": 23825, "wins": 946, "losses": 0},
+              "island": {"ok": 23825, "wins": 946, "losses": 0}
+            },
+            "totals": {"spent_wh": 1614184000, "reserves": 50000, "attempts": 707092, "interrupted": 0, "changed": 25000, "peak_wh": 66000}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9518115576796778, "lower": 0.9464111193681345, "upper": 0.9568345957496064, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23824, "wins": 945, "losses": 0},
+              "one": {"ok": 23626, "wins": 853, "losses": 0},
+              "mixed": {"ok": 23824, "wins": 945, "losses": 0},
+              "island": {"ok": 23824, "wins": 945, "losses": 0}
+            },
+            "totals": {"spent_wh": 1612990000, "reserves": 49709, "attempts": 707077, "interrupted": 0, "changed": 24862, "peak_wh": 66000}
+          }
+        }
+      },
+      "severe": {
+        "actions": [
+          {
+            "both": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.922839800556401, "lower": 0.9161447295469968, "upper": 0.9291820134157474, "status": "below"},
+            "counts": {
+              "two": {"ok": 23099, "wins": 0, "losses": 0},
+              "one": {"ok": 22991, "wins": 0, "losses": 0},
+              "mixed": {"ok": 23099, "wins": 0, "losses": 0},
+              "island": {"ok": 23099, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1466546000, "reserves": 0, "attempts": 733273, "interrupted": 0, "changed": 0, "peak_wh": 62000}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.9603801760266264, "lower": 0.9554517450387275, "upper": 0.9649238565687834, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24039, "wins": 940, "losses": 0},
+              "one": {"ok": 23838, "wins": 847, "losses": 0},
+              "mixed": {"ok": 24039, "wins": 940, "losses": 0},
+              "island": {"ok": 24039, "wins": 940, "losses": 0}
+            },
+            "totals": {"spent_wh": 1590732000, "reserves": 25000, "attempts": 745366, "interrupted": 0, "changed": 0, "peak_wh": 66000}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9610587304304855, "lower": 0.9561701472786696, "upper": 0.9655619778755493, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24056, "wins": 957, "losses": 0},
+              "one": {"ok": 23851, "wins": 860, "losses": 0},
+              "mixed": {"ok": 24056, "wins": 957, "losses": 0},
+              "island": {"ok": 24056, "wins": 957, "losses": 0}
+            },
+            "totals": {"spent_wh": 1624760000, "reserves": 50000, "attempts": 712380, "interrupted": 0, "changed": 0, "peak_wh": 66000}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.9603801760266264, "lower": 0.9554517450387275, "upper": 0.9649238565687834, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24039, "wins": 940, "losses": 0},
+              "one": {"ok": 23838, "wins": 847, "losses": 0},
+              "mixed": {"ok": 24039, "wins": 940, "losses": 0},
+              "island": {"ok": 24039, "wins": 940, "losses": 0}
+            },
+            "totals": {"spent_wh": 1590732000, "reserves": 25000, "attempts": 745366, "interrupted": 0, "changed": 25000, "peak_wh": 66000}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9610587304304855, "lower": 0.9561701472786696, "upper": 0.9655619778755493, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24056, "wins": 957, "losses": 0},
+              "one": {"ok": 23851, "wins": 860, "losses": 0},
+              "mixed": {"ok": 24056, "wins": 957, "losses": 0},
+              "island": {"ok": 24056, "wins": 957, "losses": 0}
+            },
+            "totals": {"spent_wh": 1624760000, "reserves": 50000, "attempts": 712380, "interrupted": 0, "changed": 25000, "peak_wh": 66000}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9610587304304855, "lower": 0.9561701472786696, "upper": 0.9655619778755493, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24056, "wins": 957, "losses": 0},
+              "one": {"ok": 23851, "wins": 860, "losses": 0},
+              "mixed": {"ok": 24056, "wins": 957, "losses": 0},
+              "island": {"ok": 24056, "wins": 957, "losses": 0}
+            },
+            "totals": {"spent_wh": 1623644000, "reserves": 49724, "attempts": 712374, "interrupted": 0, "changed": 24862, "peak_wh": 66000}
+          }
+        }
+      },
+      "common": {
+        "actions": [
+          {
+            "one": [116534118332],
+            "both": [3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.9216015978371493, "lower": 0.9148587220078769, "upper": 0.9279926583335479, "status": "below"},
+            "counts": {
+              "two": {"ok": 23068, "wins": 0, "losses": 0},
+              "one": {"ok": 22962, "wins": 0, "losses": 0},
+              "mixed": {"ok": 23068, "wins": 0, "losses": 0},
+              "island": {"ok": 23068, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1466614000, "reserves": 0, "attempts": 733307, "interrupted": 0, "changed": 0, "peak_wh": 62000}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.9592212440330189, "lower": 0.9542256759496286, "upper": 0.9638330600045094, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24010, "wins": 942, "losses": 0},
+              "one": {"ok": 23807, "wins": 845, "losses": 0},
+              "mixed": {"ok": 24010, "wins": 942, "losses": 0},
+              "island": {"ok": 24010, "wins": 942, "losses": 0}
+            },
+            "totals": {"spent_wh": 1590802000, "reserves": 25000, "attempts": 745401, "interrupted": 0, "changed": 0, "peak_wh": 66000}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9598996399956821, "lower": 0.954943239749223, "upper": 0.9644717039215549, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24027, "wins": 959, "losses": 0},
+              "one": {"ok": 23819, "wins": 857, "losses": 0},
+              "mixed": {"ok": 24027, "wins": 959, "losses": 0},
+              "island": {"ok": 24027, "wins": 959, "losses": 0}
+            },
+            "totals": {"spent_wh": 1624750000, "reserves": 50000, "attempts": 712375, "interrupted": 0, "changed": 0, "peak_wh": 66000}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.9592212440330189, "lower": 0.9542256759496286, "upper": 0.9638330600045094, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24010, "wins": 942, "losses": 0},
+              "one": {"ok": 23807, "wins": 845, "losses": 0},
+              "mixed": {"ok": 24010, "wins": 942, "losses": 0},
+              "island": {"ok": 24010, "wins": 942, "losses": 0}
+            },
+            "totals": {"spent_wh": 1590802000, "reserves": 25000, "attempts": 745401, "interrupted": 0, "changed": 25000, "peak_wh": 66000}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9598996399956821, "lower": 0.954943239749223, "upper": 0.9644717039215549, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24027, "wins": 959, "losses": 0},
+              "one": {"ok": 23819, "wins": 857, "losses": 0},
+              "mixed": {"ok": 24027, "wins": 959, "losses": 0},
+              "island": {"ok": 24027, "wins": 959, "losses": 0}
+            },
+            "totals": {"spent_wh": 1624750000, "reserves": 50000, "attempts": 712375, "interrupted": 0, "changed": 25000, "peak_wh": 66000}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9596607187303765, "lower": 0.9546904771009705, "upper": 0.9642468298520194, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24021, "wins": 953, "losses": 0},
+              "one": {"ok": 23818, "wins": 856, "losses": 0},
+              "mixed": {"ok": 24021, "wins": 953, "losses": 0},
+              "island": {"ok": 24021, "wins": 953, "losses": 0}
+            },
+            "totals": {"spent_wh": 1622820000, "reserves": 49457, "attempts": 712496, "interrupted": 0, "changed": 24862, "peak_wh": 66000}
+          }
+        }
+      },
+      "expensive": {
+        "actions": [
+          {
+            "both": [3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.9173834546112157, "lower": 0.9104813588005276, "upper": 0.9239372852140364, "status": "below"},
+            "counts": {
+              "two": {"ok": 22962, "wins": 0, "losses": 0},
+              "one": {"ok": 22962, "wins": 0, "losses": 0},
+              "mixed": {"ok": 22962, "wins": 0, "losses": 0},
+              "island": {"ok": 22962, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1463706000, "reserves": 0, "attempts": 731853, "interrupted": 0, "changed": 0, "peak_wh": 62000}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.949744773234815, "lower": 0.944238106469997, "upper": 0.9548758036246555, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23772, "wins": 810, "losses": 0},
+              "one": {"ok": 23772, "wins": 810, "losses": 0},
+              "mixed": {"ok": 23772, "wins": 810, "losses": 0},
+              "island": {"ok": 23772, "wins": 810, "losses": 0}
+            },
+            "totals": {"spent_wh": 1586510000, "reserves": 25000, "attempts": 743255, "interrupted": 0, "changed": 0, "peak_wh": 66000}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9501842479321726, "lower": 0.9446999412391688, "upper": 0.9552925434360201, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23783, "wins": 821, "losses": 0},
+              "one": {"ok": 23783, "wins": 821, "losses": 0},
+              "mixed": {"ok": 23783, "wins": 821, "losses": 0},
+              "island": {"ok": 23783, "wins": 821, "losses": 0}
+            },
+            "totals": {"spent_wh": 1620712000, "reserves": 50000, "attempts": 710356, "interrupted": 0, "changed": 0, "peak_wh": 66000}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.949744773234815, "lower": 0.944238106469997, "upper": 0.9548758036246555, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23772, "wins": 810, "losses": 0},
+              "one": {"ok": 23772, "wins": 810, "losses": 0},
+              "mixed": {"ok": 23772, "wins": 810, "losses": 0},
+              "island": {"ok": 23772, "wins": 810, "losses": 0}
+            },
+            "totals": {"spent_wh": 1586510000, "reserves": 25000, "attempts": 743255, "interrupted": 0, "changed": 25000, "peak_wh": 66000}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9501842479321726, "lower": 0.9446999412391688, "upper": 0.9552925434360201, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23783, "wins": 821, "losses": 0},
+              "one": {"ok": 23783, "wins": 821, "losses": 0},
+              "mixed": {"ok": 23783, "wins": 821, "losses": 0},
+              "island": {"ok": 23783, "wins": 821, "losses": 0}
+            },
+            "totals": {"spent_wh": 1620712000, "reserves": 50000, "attempts": 710356, "interrupted": 0, "changed": 25000, "peak_wh": 66000}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9501842479321726, "lower": 0.9446999412391688, "upper": 0.9552925434360201, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23783, "wins": 821, "losses": 0},
+              "one": {"ok": 23783, "wins": 821, "losses": 0},
+              "mixed": {"ok": 23783, "wins": 821, "losses": 0},
+              "island": {"ok": 23783, "wins": 821, "losses": 0}
+            },
+            "totals": {"spent_wh": 1617388000, "reserves": 49190, "attempts": 710314, "interrupted": 0, "changed": 24595, "peak_wh": 66000}
+          }
+        }
+      }
+    },
+    "combined_2000": {
+      "nominal": {
+        "actions": [
+          {
+            "both": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.5145194695135442, "lower": 0.5022288104386368, "upper": 0.5267980535595483, "status": "below"},
+            "counts": {
+              "two": {"ok": 12863, "wins": 0, "losses": 0},
+              "one": {"ok": 12820, "wins": 0, "losses": 0},
+              "mixed": {"ok": 12863, "wins": 0, "losses": 0},
+              "island": {"ok": 12863, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1247790000, "reserves": 0, "attempts": 623895, "interrupted": 548, "changed": 0, "peak_wh": 62000}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.8796381124551691, "lower": 0.871474440895579, "upper": 0.8874856733738445, "status": "below"},
+            "counts": {
+              "two": {"ok": 21991, "wins": 9130, "losses": 2},
+              "one": {"ok": 21838, "wins": 9020, "losses": 2},
+              "mixed": {"ok": 21991, "wins": 9130, "losses": 2},
+              "island": {"ok": 21991, "wins": 9130, "losses": 2}
+            },
+            "totals": {"spent_wh": 1534682000, "reserves": 25000, "attempts": 717341, "interrupted": 628, "changed": 0, "peak_wh": 66000}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9366374832735588, "lower": 0.9304558543148619, "upper": 0.9424551182060787, "status": "below"},
+            "counts": {
+              "two": {"ok": 23416, "wins": 10555, "losses": 2},
+              "one": {"ok": 23212, "wins": 10394, "losses": 2},
+              "mixed": {"ok": 23416, "wins": 10555, "losses": 2},
+              "island": {"ok": 23416, "wins": 10555, "losses": 2}
+            },
+            "totals": {"spent_wh": 1606750000, "reserves": 50000, "attempts": 703375, "interrupted": 626, "changed": 0, "peak_wh": 66000}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.883758075444486, "lower": 0.8757121435146401, "upper": 0.8914844492898109, "status": "below"},
+            "counts": {
+              "two": {"ok": 22094, "wins": 9233, "losses": 2},
+              "one": {"ok": 21938, "wins": 9120, "losses": 2},
+              "mixed": {"ok": 22094, "wins": 9233, "losses": 2},
+              "island": {"ok": 22094, "wins": 9233, "losses": 2}
+            },
+            "totals": {"spent_wh": 1536772000, "reserves": 25000, "attempts": 718386, "interrupted": 628, "changed": 25000, "peak_wh": 66000}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9377974709366643, "lower": 0.9316666388561757, "upper": 0.943563327515524, "status": "below"},
+            "counts": {
+              "two": {"ok": 23445, "wins": 10584, "losses": 2},
+              "one": {"ok": 23240, "wins": 10422, "losses": 2},
+              "mixed": {"ok": 23445, "wins": 10584, "losses": 2},
+              "island": {"ok": 23445, "wins": 10584, "losses": 2}
+            },
+            "totals": {"spent_wh": 1607118000, "reserves": 50000, "attempts": 703559, "interrupted": 626, "changed": 25000, "peak_wh": 66000}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9377974709366643, "lower": 0.9316666388561757, "upper": 0.943563327515524, "status": "below"},
+            "counts": {
+              "two": {"ok": 23445, "wins": 10584, "losses": 2},
+              "one": {"ok": 23240, "wins": 10422, "losses": 2},
+              "mixed": {"ok": 23445, "wins": 10584, "losses": 2},
+              "island": {"ok": 23445, "wins": 10584, "losses": 2}
+            },
+            "totals": {"spent_wh": 1606002000, "reserves": 49724, "attempts": 703553, "interrupted": 626, "changed": 24862, "peak_wh": 66000}
+          }
+        }
+      },
+      "degraded": {
+        "actions": [
+          {
+            "both": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.5134238640887078, "lower": 0.5011477412979891, "upper": 0.52568832656765, "status": "below"},
+            "counts": {
+              "two": {"ok": 12851, "wins": 0, "losses": 0},
+              "one": {"ok": 12806, "wins": 0, "losses": 0},
+              "mixed": {"ok": 12851, "wins": 0, "losses": 0},
+              "island": {"ok": 12851, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1247728000, "reserves": 0, "attempts": 623864, "interrupted": 548, "changed": 0, "peak_wh": 62000}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.878141785647155, "lower": 0.8699752977623515, "upper": 0.8859929135340904, "status": "below"},
+            "counts": {
+              "two": {"ok": 21980, "wins": 9133, "losses": 4},
+              "one": {"ok": 21822, "wins": 9020, "losses": 4},
+              "mixed": {"ok": 21980, "wins": 9133, "losses": 4},
+              "island": {"ok": 21980, "wins": 9133, "losses": 4}
+            },
+            "totals": {"spent_wh": 1534660000, "reserves": 25000, "attempts": 717330, "interrupted": 628, "changed": 0, "peak_wh": 66000}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9349510055528628, "lower": 0.9287520963715564, "upper": 0.9407868358894138, "status": "below"},
+            "counts": {
+              "two": {"ok": 23402, "wins": 10555, "losses": 4},
+              "one": {"ok": 23191, "wins": 10389, "losses": 4},
+              "mixed": {"ok": 23402, "wins": 10555, "losses": 4},
+              "island": {"ok": 23402, "wins": 10555, "losses": 4}
+            },
+            "totals": {"spent_wh": 1606744000, "reserves": 50000, "attempts": 703372, "interrupted": 626, "changed": 0, "peak_wh": 66000}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.8822567042935286, "lower": 0.8742074783975541, "upper": 0.8899871271083442, "status": "below"},
+            "counts": {
+              "two": {"ok": 22083, "wins": 9236, "losses": 4},
+              "one": {"ok": 21922, "wins": 9120, "losses": 4},
+              "mixed": {"ok": 22083, "wins": 9236, "losses": 4},
+              "island": {"ok": 22083, "wins": 9236, "losses": 4}
+            },
+            "totals": {"spent_wh": 1536750000, "reserves": 25000, "attempts": 718375, "interrupted": 628, "changed": 25000, "peak_wh": 66000}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9361095664605109, "lower": 0.9299611109975059, "upper": 0.9418939630433841, "status": "below"},
+            "counts": {
+              "two": {"ok": 23431, "wins": 10584, "losses": 4},
+              "one": {"ok": 23219, "wins": 10417, "losses": 4},
+              "mixed": {"ok": 23431, "wins": 10584, "losses": 4},
+              "island": {"ok": 23431, "wins": 10584, "losses": 4}
+            },
+            "totals": {"spent_wh": 1607114000, "reserves": 50000, "attempts": 703557, "interrupted": 626, "changed": 25000, "peak_wh": 66000}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9361095664605109, "lower": 0.9299611109975059, "upper": 0.9418939630433841, "status": "below"},
+            "counts": {
+              "two": {"ok": 23431, "wins": 10584, "losses": 4},
+              "one": {"ok": 23219, "wins": 10417, "losses": 4},
+              "mixed": {"ok": 23431, "wins": 10584, "losses": 4},
+              "island": {"ok": 23431, "wins": 10584, "losses": 4}
+            },
+            "totals": {"spent_wh": 1605998000, "reserves": 49724, "attempts": 703551, "interrupted": 626, "changed": 24862, "peak_wh": 66000}
+          }
+        }
+      },
+      "severe": {
+        "actions": [
+          {
+            "both": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.5183325073507836, "lower": 0.5060583191261216, "upper": 0.5305909530087125, "status": "below"},
+            "counts": {
+              "two": {"ok": 12974, "wins": 0, "losses": 0},
+              "one": {"ok": 12924, "wins": 0, "losses": 0},
+              "mixed": {"ok": 12974, "wins": 0, "losses": 0},
+              "island": {"ok": 12974, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1256790000, "reserves": 0, "attempts": 628395, "interrupted": 543, "changed": 0, "peak_wh": 62000}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.8863548448511386, "lower": 0.8784255354699803, "upper": 0.8939619207726462, "status": "below"},
+            "counts": {
+              "two": {"ok": 22186, "wins": 9214, "losses": 2},
+              "one": {"ok": 22024, "wins": 9102, "losses": 2},
+              "mixed": {"ok": 22186, "wins": 9214, "losses": 2},
+              "island": {"ok": 22186, "wins": 9214, "losses": 2}
+            },
+            "totals": {"spent_wh": 1545284000, "reserves": 25000, "attempts": 722642, "interrupted": 623, "changed": 0, "peak_wh": 66000}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9445571856274027, "lower": 0.9387951342686208, "upper": 0.9499480160440327, "status": "below"},
+            "counts": {
+              "two": {"ok": 23643, "wins": 10670, "losses": 1},
+              "one": {"ok": 23430, "wins": 10507, "losses": 1},
+              "mixed": {"ok": 23643, "wins": 10670, "losses": 1},
+              "island": {"ok": 23643, "wins": 10670, "losses": 1}
+            },
+            "totals": {"spent_wh": 1617284000, "reserves": 50000, "attempts": 708642, "interrupted": 622, "changed": 0, "peak_wh": 66000}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.8905094030298396, "lower": 0.8827049854787711, "upper": 0.8979881080426538, "status": "below"},
+            "counts": {
+              "two": {"ok": 22290, "wins": 9318, "losses": 2},
+              "one": {"ok": 22125, "wins": 9203, "losses": 2},
+              "mixed": {"ok": 22290, "wins": 9318, "losses": 2},
+              "island": {"ok": 22290, "wins": 9318, "losses": 2}
+            },
+            "totals": {"spent_wh": 1547382000, "reserves": 25000, "attempts": 723691, "interrupted": 623, "changed": 25000, "peak_wh": 66000}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9456756900522075, "lower": 0.9399674515629964, "upper": 0.9510117568442087, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23671, "wins": 10698, "losses": 1},
+              "one": {"ok": 23457, "wins": 10534, "losses": 1},
+              "mixed": {"ok": 23671, "wins": 10698, "losses": 1},
+              "island": {"ok": 23671, "wins": 10698, "losses": 1}
+            },
+            "totals": {"spent_wh": 1617658000, "reserves": 50000, "attempts": 708829, "interrupted": 622, "changed": 25000, "peak_wh": 66000}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9456756900522075, "lower": 0.9399674515629964, "upper": 0.9510117568442087, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23671, "wins": 10698, "losses": 1},
+              "one": {"ok": 23457, "wins": 10534, "losses": 1},
+              "mixed": {"ok": 23671, "wins": 10698, "losses": 1},
+              "island": {"ok": 23671, "wins": 10698, "losses": 1}
+            },
+            "totals": {"spent_wh": 1616542000, "reserves": 49724, "attempts": 708823, "interrupted": 622, "changed": 24862, "peak_wh": 66000}
+          }
+        }
+      },
+      "common": {
+        "actions": [
+          {
+            "both": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.5179331433398366, "lower": 0.5056587534108332, "upper": 0.5301921228320613, "status": "below"},
+            "counts": {
+              "two": {"ok": 12964, "wins": 0, "losses": 0},
+              "one": {"ok": 12915, "wins": 0, "losses": 0},
+              "mixed": {"ok": 12964, "wins": 0, "losses": 0},
+              "island": {"ok": 12964, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1256802000, "reserves": 0, "attempts": 628401, "interrupted": 544, "changed": 0, "peak_wh": 62000}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.885476687662404, "lower": 0.87752141392946, "upper": 0.8931104631206724, "status": "below"},
+            "counts": {
+              "two": {"ok": 22164, "wins": 9203, "losses": 3},
+              "one": {"ok": 22007, "wins": 9095, "losses": 3},
+              "mixed": {"ok": 22164, "wins": 9203, "losses": 3},
+              "island": {"ok": 22164, "wins": 9203, "losses": 3}
+            },
+            "totals": {"spent_wh": 1545348000, "reserves": 25000, "attempts": 722674, "interrupted": 624, "changed": 0, "peak_wh": 66000}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9434787918890082, "lower": 0.9376654812992073, "upper": 0.9489217975917862, "status": "below"},
+            "counts": {
+              "two": {"ok": 23616, "wins": 10654, "losses": 2},
+              "one": {"ok": 23405, "wins": 10492, "losses": 2},
+              "mixed": {"ok": 23616, "wins": 10654, "losses": 2},
+              "island": {"ok": 23616, "wins": 10654, "losses": 2}
+            },
+            "totals": {"spent_wh": 1617298000, "reserves": 50000, "attempts": 708649, "interrupted": 621, "changed": 0, "peak_wh": 66000}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.8895912935958906, "lower": 0.8817589782155771, "upper": 0.8970986654097612, "status": "below"},
+            "counts": {
+              "two": {"ok": 22267, "wins": 9306, "losses": 3},
+              "one": {"ok": 22107, "wins": 9195, "losses": 3},
+              "mixed": {"ok": 22267, "wins": 9306, "losses": 3},
+              "island": {"ok": 22267, "wins": 9306, "losses": 3}
+            },
+            "totals": {"spent_wh": 1547446000, "reserves": 25000, "attempts": 723723, "interrupted": 624, "changed": 25000, "peak_wh": 66000}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9445972963138132, "lower": 0.9388371625647784, "upper": 0.9499861750375054, "status": "below"},
+            "counts": {
+              "two": {"ok": 23644, "wins": 10682, "losses": 2},
+              "one": {"ok": 23432, "wins": 10519, "losses": 2},
+              "mixed": {"ok": 23644, "wins": 10682, "losses": 2},
+              "island": {"ok": 23644, "wins": 10682, "losses": 2}
+            },
+            "totals": {"spent_wh": 1617672000, "reserves": 50000, "attempts": 708836, "interrupted": 621, "changed": 25000, "peak_wh": 66000}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9445972963138132, "lower": 0.9388371625647784, "upper": 0.9499861750375054, "status": "below"},
+            "counts": {
+              "two": {"ok": 23644, "wins": 10682, "losses": 2},
+              "one": {"ok": 23432, "wins": 10519, "losses": 2},
+              "mixed": {"ok": 23644, "wins": 10682, "losses": 2},
+              "island": {"ok": 23644, "wins": 10682, "losses": 2}
+            },
+            "totals": {"spent_wh": 1616556000, "reserves": 49724, "attempts": 708830, "interrupted": 621, "changed": 24862, "peak_wh": 66000}
+          }
+        }
+      },
+      "expensive": {
+        "actions": [
+          {
+            "both": [3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.5159832469429427, "lower": 0.5037079846425698, "upper": 0.5282447204314323, "status": "below"},
+            "counts": {
+              "two": {"ok": 12915, "wins": 0, "losses": 0},
+              "one": {"ok": 12915, "wins": 0, "losses": 0},
+              "mixed": {"ok": 12915, "wins": 0, "losses": 0},
+              "island": {"ok": 12915, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1254364000, "reserves": 0, "attempts": 627182, "interrupted": 544, "changed": 0, "peak_wh": 62000}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.8786697289985397, "lower": 0.8705181103270937, "upper": 0.8865055459979164, "status": "below"},
+            "counts": {
+              "two": {"ok": 21993, "wins": 9081, "losses": 3},
+              "one": {"ok": 21993, "wins": 9081, "losses": 3},
+              "mixed": {"ok": 21993, "wins": 9081, "losses": 3},
+              "island": {"ok": 21993, "wins": 9081, "losses": 3}
+            },
+            "totals": {"spent_wh": 1541652000, "reserves": 25000, "attempts": 720826, "interrupted": 624, "changed": 0, "peak_wh": 66000}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9344031110725162, "lower": 0.928180519896467, "upper": 0.9402630867247813, "status": "below"},
+            "counts": {
+              "two": {"ok": 23388, "wins": 10475, "losses": 2},
+              "one": {"ok": 23388, "wins": 10475, "losses": 2},
+              "mixed": {"ok": 23388, "wins": 10475, "losses": 2},
+              "island": {"ok": 23388, "wins": 10475, "losses": 2}
+            },
+            "totals": {"spent_wh": 1613356000, "reserves": 50000, "attempts": 706678, "interrupted": 621, "changed": 0, "peak_wh": 66000}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.8826649535199717, "lower": 0.8746275252466619, "upper": 0.8903832370481037, "status": "below"},
+            "counts": {
+              "two": {"ok": 22093, "wins": 9181, "losses": 3},
+              "one": {"ok": 22093, "wins": 9181, "losses": 3},
+              "mixed": {"ok": 22093, "wins": 9181, "losses": 3},
+              "island": {"ok": 22093, "wins": 9181, "losses": 3}
+            },
+            "totals": {"spent_wh": 1543728000, "reserves": 25000, "attempts": 721864, "interrupted": 624, "changed": 25000, "peak_wh": 66000}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9354818216933029, "lower": 0.9293059388076385, "upper": 0.941294176786544, "status": "below"},
+            "counts": {
+              "two": {"ok": 23415, "wins": 10502, "losses": 2},
+              "one": {"ok": 23415, "wins": 10502, "losses": 2},
+              "mixed": {"ok": 23415, "wins": 10502, "losses": 2},
+              "island": {"ok": 23415, "wins": 10502, "losses": 2}
+            },
+            "totals": {"spent_wh": 1613722000, "reserves": 50000, "attempts": 706861, "interrupted": 621, "changed": 25000, "peak_wh": 66000}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9354818216933029, "lower": 0.9293059388076385, "upper": 0.941294176786544, "status": "below"},
+            "counts": {
+              "two": {"ok": 23415, "wins": 10502, "losses": 2},
+              "one": {"ok": 23415, "wins": 10502, "losses": 2},
+              "mixed": {"ok": 23415, "wins": 10502, "losses": 2},
+              "island": {"ok": 23415, "wins": 10502, "losses": 2}
+            },
+            "totals": {"spent_wh": 1609460000, "reserves": 49190, "attempts": 706350, "interrupted": 621, "changed": 24595, "peak_wh": 66000}
+          }
+        }
+      }
+    },
+    "independent_2300": {
+      "nominal": {
+        "actions": [
+          {
+            "one": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.9157586922892021, "lower": 0.9087484866174322, "upper": 0.9224225049888277, "status": "below"},
+            "counts": {
+              "two": {"ok": 22894, "wins": 0, "losses": 0},
+              "one": {"ok": 22788, "wins": 0, "losses": 0},
+              "mixed": {"ok": 22894, "wins": 0, "losses": 0},
+              "island": {"ok": 22894, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1560904200, "reserves": 0, "attempts": 678654, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.9519170761560461, "lower": 0.946456791288305, "upper": 0.9570003909472844, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23798, "wins": 918, "losses": 14},
+              "one": {"ok": 23561, "wins": 787, "losses": 14},
+              "mixed": {"ok": 23798, "wins": 918, "losses": 14},
+              "island": {"ok": 23798, "wins": 918, "losses": 14}
+            },
+            "totals": {"spent_wh": 1585654500, "reserves": 25000, "attempts": 639415, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9405970391453632, "lower": 0.9345912451544894, "upper": 0.9462354868187299, "status": "below"},
+            "counts": {
+              "two": {"ok": 23515, "wins": 828, "losses": 207},
+              "one": {"ok": 23275, "wins": 693, "losses": 206},
+              "mixed": {"ok": 23515, "wins": 828, "losses": 207},
+              "island": {"ok": 23515, "wins": 828, "losses": 207}
+            },
+            "totals": {"spent_wh": 1590680000, "reserves": 50000, "attempts": 591600, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.9519170761560461, "lower": 0.946456791288305, "upper": 0.9570003909472844, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23798, "wins": 918, "losses": 14},
+              "one": {"ok": 23561, "wins": 787, "losses": 14},
+              "mixed": {"ok": 23798, "wins": 918, "losses": 14},
+              "island": {"ok": 23798, "wins": 918, "losses": 14}
+            },
+            "totals": {"spent_wh": 1585654500, "reserves": 25000, "attempts": 639415, "interrupted": 0, "changed": 25000, "peak_wh": 64400}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9405970391453632, "lower": 0.9345912451544894, "upper": 0.9462354868187299, "status": "below"},
+            "counts": {
+              "two": {"ok": 23515, "wins": 828, "losses": 207},
+              "one": {"ok": 23275, "wins": 693, "losses": 206},
+              "mixed": {"ok": 23515, "wins": 828, "losses": 207},
+              "island": {"ok": 23515, "wins": 828, "losses": 207}
+            },
+            "totals": {"spent_wh": 1590680000, "reserves": 50000, "attempts": 591600, "interrupted": 0, "changed": 25000, "peak_wh": 64400}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9519170761560461, "lower": 0.946456791288305, "upper": 0.9570003909472844, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23798, "wins": 918, "losses": 14},
+              "one": {"ok": 23561, "wins": 787, "losses": 14},
+              "mixed": {"ok": 23798, "wins": 918, "losses": 14},
+              "island": {"ok": 23798, "wins": 918, "losses": 14}
+            },
+            "totals": {"spent_wh": 1585005900, "reserves": 24862, "attempts": 639409, "interrupted": 0, "changed": 24862, "peak_wh": 64400}
+          }
+        }
+      },
+      "degraded": {
+        "actions": [
+          {
+            "one": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.9141815294159598, "lower": 0.9071621643272124, "upper": 0.9208553218537258, "status": "below"},
+            "counts": {
+              "two": {"ok": 22882, "wins": 0, "losses": 0},
+              "one": {"ok": 22776, "wins": 0, "losses": 0},
+              "mixed": {"ok": 22882, "wins": 0, "losses": 0},
+              "island": {"ok": 22882, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1560913400, "reserves": 0, "attempts": 678658, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.9502912584224175, "lower": 0.944812448655476, "upper": 0.9553939656797402, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23786, "wins": 917, "losses": 13},
+              "one": {"ok": 23549, "wins": 786, "losses": 13},
+              "mixed": {"ok": 23786, "wins": 917, "losses": 13},
+              "island": {"ok": 23786, "wins": 917, "losses": 13}
+            },
+            "totals": {"spent_wh": 1585666000, "reserves": 25000, "attempts": 639420, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9389846104160637, "lower": 0.9329638900697411, "upper": 0.944638837727917, "status": "below"},
+            "counts": {
+              "two": {"ok": 23503, "wins": 828, "losses": 207},
+              "one": {"ok": 23263, "wins": 693, "losses": 206},
+              "mixed": {"ok": 23503, "wins": 828, "losses": 207},
+              "island": {"ok": 23503, "wins": 828, "losses": 207}
+            },
+            "totals": {"spent_wh": 1590700700, "reserves": 50000, "attempts": 591609, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.9502912584224175, "lower": 0.944812448655476, "upper": 0.9553939656797402, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23786, "wins": 917, "losses": 13},
+              "one": {"ok": 23549, "wins": 786, "losses": 13},
+              "mixed": {"ok": 23786, "wins": 917, "losses": 13},
+              "island": {"ok": 23786, "wins": 917, "losses": 13}
+            },
+            "totals": {"spent_wh": 1585666000, "reserves": 25000, "attempts": 639420, "interrupted": 0, "changed": 25000, "peak_wh": 64400}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9389846104160637, "lower": 0.9329638900697411, "upper": 0.944638837727917, "status": "below"},
+            "counts": {
+              "two": {"ok": 23503, "wins": 828, "losses": 207},
+              "one": {"ok": 23263, "wins": 693, "losses": 206},
+              "mixed": {"ok": 23503, "wins": 828, "losses": 207},
+              "island": {"ok": 23503, "wins": 828, "losses": 207}
+            },
+            "totals": {"spent_wh": 1590700700, "reserves": 50000, "attempts": 591609, "interrupted": 0, "changed": 25000, "peak_wh": 64400}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9502912584224175, "lower": 0.944812448655476, "upper": 0.9553939656797402, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23786, "wins": 917, "losses": 13},
+              "one": {"ok": 23549, "wins": 786, "losses": 13},
+              "mixed": {"ok": 23786, "wins": 917, "losses": 13},
+              "island": {"ok": 23786, "wins": 917, "losses": 13}
+            },
+            "totals": {"spent_wh": 1585017400, "reserves": 24862, "attempts": 639414, "interrupted": 0, "changed": 24862, "peak_wh": 64400}
+          }
+        }
+      },
+      "severe": {
+        "actions": [
+          {
+            "one": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.922959657292044, "lower": 0.9162692403264501, "upper": 0.9292971151459253, "status": "below"},
+            "counts": {
+              "two": {"ok": 23102, "wins": 0, "losses": 0},
+              "one": {"ok": 22994, "wins": 0, "losses": 0},
+              "mixed": {"ok": 23102, "wins": 0, "losses": 0},
+              "island": {"ok": 23102, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1572383500, "reserves": 0, "attempts": 683645, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.9595749519156929, "lower": 0.9545997923235258, "upper": 0.9641660548183785, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24019, "wins": 930, "losses": 13},
+              "one": {"ok": 23779, "wins": 798, "losses": 13},
+              "mixed": {"ok": 24019, "wins": 930, "losses": 13},
+              "island": {"ok": 24019, "wins": 930, "losses": 13}
+            },
+            "totals": {"spent_wh": 1596390900, "reserves": 25000, "attempts": 644083, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9479087378719153, "lower": 0.9423100047567127, "upper": 0.9531333990823359, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23727, "wins": 837, "losses": 212},
+              "one": {"ok": 23486, "wins": 703, "losses": 211},
+              "mixed": {"ok": 23727, "wins": 837, "losses": 212},
+              "island": {"ok": 23727, "wins": 837, "losses": 212}
+            },
+            "totals": {"spent_wh": 1600429700, "reserves": 50000, "attempts": 595839, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.9595749519156929, "lower": 0.9545997923235258, "upper": 0.9641660548183785, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24019, "wins": 930, "losses": 13},
+              "one": {"ok": 23779, "wins": 798, "losses": 13},
+              "mixed": {"ok": 24019, "wins": 930, "losses": 13},
+              "island": {"ok": 24019, "wins": 930, "losses": 13}
+            },
+            "totals": {"spent_wh": 1596390900, "reserves": 25000, "attempts": 644083, "interrupted": 0, "changed": 25000, "peak_wh": 64400}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9479087378719153, "lower": 0.9423100047567127, "upper": 0.9531333990823359, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23727, "wins": 837, "losses": 212},
+              "one": {"ok": 23486, "wins": 703, "losses": 211},
+              "mixed": {"ok": 23727, "wins": 837, "losses": 212},
+              "island": {"ok": 23727, "wins": 837, "losses": 212}
+            },
+            "totals": {"spent_wh": 1600429700, "reserves": 50000, "attempts": 595839, "interrupted": 0, "changed": 25000, "peak_wh": 64400}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9595749519156929, "lower": 0.9545997923235258, "upper": 0.9641660548183785, "status": "pass"},
+            "counts": {
+              "two": {"ok": 24019, "wins": 930, "losses": 13},
+              "one": {"ok": 23779, "wins": 798, "losses": 13},
+              "mixed": {"ok": 24019, "wins": 930, "losses": 13},
+              "island": {"ok": 24019, "wins": 930, "losses": 13}
+            },
+            "totals": {"spent_wh": 1595742300, "reserves": 24862, "attempts": 644077, "interrupted": 0, "changed": 24862, "peak_wh": 64400}
+          }
+        }
+      },
+      "common": {
+        "actions": [
+          {
+            "one": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.9217614068180066, "lower": 0.9150246728854827, "upper": 0.9281461908450827, "status": "below"},
+            "counts": {
+              "two": {"ok": 23072, "wins": 0, "losses": 0},
+              "one": {"ok": 22966, "wins": 0, "losses": 0},
+              "mixed": {"ok": 23072, "wins": 0, "losses": 0},
+              "island": {"ok": 23072, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1572376600, "reserves": 0, "attempts": 683642, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.9584566059320841, "lower": 0.9534173851217349, "upper": 0.9631127324544363, "status": "pass"},
+            "counts": {
+              "two": {"ok": 23991, "wins": 932, "losses": 13},
+              "one": {"ok": 23753, "wins": 800, "losses": 13},
+              "mixed": {"ok": 23991, "wins": 932, "losses": 13},
+              "island": {"ok": 23991, "wins": 932, "losses": 13}
+            },
+            "totals": {"spent_wh": 1596379400, "reserves": 25000, "attempts": 644078, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9468303441335209, "lower": 0.9411783874051584, "upper": 0.9521091469597986, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23700, "wins": 841, "losses": 213},
+              "one": {"ok": 23461, "wins": 707, "losses": 212},
+              "mixed": {"ok": 23700, "wins": 841, "losses": 213},
+              "island": {"ok": 23700, "wins": 841, "losses": 213}
+            },
+            "totals": {"spent_wh": 1600402100, "reserves": 50000, "attempts": 595827, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.9584566059320841, "lower": 0.9534173851217349, "upper": 0.9631127324544363, "status": "pass"},
+            "counts": {
+              "two": {"ok": 23991, "wins": 932, "losses": 13},
+              "one": {"ok": 23753, "wins": 800, "losses": 13},
+              "mixed": {"ok": 23991, "wins": 932, "losses": 13},
+              "island": {"ok": 23991, "wins": 932, "losses": 13}
+            },
+            "totals": {"spent_wh": 1596379400, "reserves": 25000, "attempts": 644078, "interrupted": 0, "changed": 25000, "peak_wh": 64400}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9468303441335209, "lower": 0.9411783874051584, "upper": 0.9521091469597986, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23700, "wins": 841, "losses": 213},
+              "one": {"ok": 23461, "wins": 707, "losses": 212},
+              "mixed": {"ok": 23700, "wins": 841, "losses": 213},
+              "island": {"ok": 23700, "wins": 841, "losses": 213}
+            },
+            "totals": {"spent_wh": 1600402100, "reserves": 50000, "attempts": 595827, "interrupted": 0, "changed": 25000, "peak_wh": 64400}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9584566059320841, "lower": 0.9534173851217349, "upper": 0.9631127324544363, "status": "pass"},
+            "counts": {
+              "two": {"ok": 23991, "wins": 932, "losses": 13},
+              "one": {"ok": 23753, "wins": 800, "losses": 13},
+              "mixed": {"ok": 23991, "wins": 932, "losses": 13},
+              "island": {"ok": 23991, "wins": 932, "losses": 13}
+            },
+            "totals": {"spent_wh": 1595730800, "reserves": 24862, "attempts": 644072, "interrupted": 0, "changed": 24862, "peak_wh": 64400}
+          }
+        }
+      },
+      "expensive": {
+        "actions": [
+          {
+            "one": [3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.9175432635920732, "lower": 0.9106471000062497, "upper": 0.9240910275342281, "status": "below"},
+            "counts": {
+              "two": {"ok": 22966, "wins": 0, "losses": 0},
+              "one": {"ok": 22966, "wins": 0, "losses": 0},
+              "mixed": {"ok": 22966, "wins": 0, "losses": 0},
+              "island": {"ok": 22966, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1569032400, "reserves": 0, "attempts": 682188, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.9489856805757428, "lower": 0.9434406673735047, "upper": 0.9541557045141664, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23753, "wins": 800, "losses": 13},
+              "one": {"ok": 23753, "wins": 800, "losses": 13},
+              "mixed": {"ok": 23753, "wins": 800, "losses": 13},
+              "island": {"ok": 23753, "wins": 800, "losses": 13}
+            },
+            "totals": {"spent_wh": 1592743100, "reserves": 25000, "attempts": 642497, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.9373196249731616, "lower": 0.9312244618695686, "upper": 0.9430497051010731, "status": "below"},
+            "counts": {
+              "two": {"ok": 23461, "wins": 707, "losses": 212},
+              "one": {"ok": 23461, "wins": 707, "losses": 212},
+              "mixed": {"ok": 23461, "wins": 707, "losses": 212},
+              "island": {"ok": 23461, "wins": 707, "losses": 212}
+            },
+            "totals": {"spent_wh": 1597826100, "reserves": 50000, "attempts": 594707, "interrupted": 0, "changed": 0, "peak_wh": 64400}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.9489856805757428, "lower": 0.9434406673735047, "upper": 0.9541557045141664, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23753, "wins": 800, "losses": 13},
+              "one": {"ok": 23753, "wins": 800, "losses": 13},
+              "mixed": {"ok": 23753, "wins": 800, "losses": 13},
+              "island": {"ok": 23753, "wins": 800, "losses": 13}
+            },
+            "totals": {"spent_wh": 1592743100, "reserves": 25000, "attempts": 642497, "interrupted": 0, "changed": 25000, "peak_wh": 64400}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.9373196249731616, "lower": 0.9312244618695686, "upper": 0.9430497051010731, "status": "below"},
+            "counts": {
+              "two": {"ok": 23461, "wins": 707, "losses": 212},
+              "one": {"ok": 23461, "wins": 707, "losses": 212},
+              "mixed": {"ok": 23461, "wins": 707, "losses": 212},
+              "island": {"ok": 23461, "wins": 707, "losses": 212}
+            },
+            "totals": {"spent_wh": 1597826100, "reserves": 50000, "attempts": 594707, "interrupted": 0, "changed": 25000, "peak_wh": 64400}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.9489856805757428, "lower": 0.9434406673735047, "upper": 0.9541557045141664, "status": "inconclusive"},
+            "counts": {
+              "two": {"ok": 23753, "wins": 800, "losses": 13},
+              "one": {"ok": 23753, "wins": 800, "losses": 13},
+              "mixed": {"ok": 23753, "wins": 800, "losses": 13},
+              "island": {"ok": 23753, "wins": 800, "losses": 13}
+            },
+            "totals": {"spent_wh": 1590783500, "reserves": 24595, "attempts": 642455, "interrupted": 0, "changed": 24595, "peak_wh": 64400}
+          }
+        }
+      }
+    },
+    "combined_2300": {
+      "nominal": {
+        "actions": [
+          {
+            "one": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.5021594695135443, "lower": 0.48986889079462537, "upper": 0.5144482523244233, "status": "below"},
+            "counts": {
+              "two": {"ok": 12554, "wins": 0, "losses": 0},
+              "one": {"ok": 12511, "wins": 0, "losses": 0},
+              "mixed": {"ok": 12554, "wins": 0, "losses": 0},
+              "island": {"ok": 12554, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1400637900, "reserves": 0, "attempts": 608973, "interrupted": 539, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.7623580631075918, "lower": 0.7517836282781507, "upper": 0.7727142221272807, "status": "below"},
+            "counts": {
+              "two": {"ok": 19059, "wins": 7331, "losses": 826},
+              "one": {"ok": 18902, "wins": 7216, "losses": 825},
+              "mixed": {"ok": 19059, "wins": 7331, "losses": 826},
+              "island": {"ok": 19059, "wins": 7331, "losses": 826}
+            },
+            "totals": {"spent_wh": 1573020600, "reserves": 25000, "attempts": 633922, "interrupted": 574, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.6509181001182748, "lower": 0.6391377203648013, "upper": 0.6625729557475024, "status": "below"},
+            "counts": {
+              "two": {"ok": 16273, "wins": 6369, "losses": 2650},
+              "one": {"ok": 16119, "wins": 6248, "losses": 2640},
+              "mixed": {"ok": 16273, "wins": 6369, "losses": 2650},
+              "island": {"ok": 16273, "wins": 6369, "losses": 2650}
+            },
+            "totals": {"spent_wh": 1586618200, "reserves": 50000, "attempts": 589834, "interrupted": 547, "changed": 0, "peak_wh": 64400}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.7668380260969088, "lower": 0.7563302803361294, "upper": 0.7771237648768928, "status": "below"},
+            "counts": {
+              "two": {"ok": 19171, "wins": 7421, "losses": 804},
+              "one": {"ok": 19011, "wins": 7303, "losses": 803},
+              "mixed": {"ok": 19171, "wins": 7421, "losses": 804},
+              "island": {"ok": 19171, "wins": 7421, "losses": 804}
+            },
+            "totals": {"spent_wh": 1574276400, "reserves": 25000, "attempts": 634468, "interrupted": 574, "changed": 25000, "peak_wh": 64400}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.6568780754444862, "lower": 0.6451425238209765, "upper": 0.6684831445360944, "status": "below"},
+            "counts": {
+              "two": {"ok": 16422, "wins": 6443, "losses": 2575},
+              "one": {"ok": 16266, "wins": 6320, "losses": 2565},
+              "mixed": {"ok": 16422, "wins": 6443, "losses": 2575},
+              "island": {"ok": 16422, "wins": 6443, "losses": 2575}
+            },
+            "totals": {"spent_wh": 1586650400, "reserves": 50000, "attempts": 589848, "interrupted": 547, "changed": 25000, "peak_wh": 64400}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.7668380260969088, "lower": 0.7563302803361294, "upper": 0.7771237648768928, "status": "below"},
+            "counts": {
+              "two": {"ok": 19171, "wins": 7421, "losses": 804},
+              "one": {"ok": 19011, "wins": 7303, "losses": 803},
+              "mixed": {"ok": 19171, "wins": 7421, "losses": 804},
+              "island": {"ok": 19171, "wins": 7421, "losses": 804}
+            },
+            "totals": {"spent_wh": 1573627800, "reserves": 24862, "attempts": 634462, "interrupted": 574, "changed": 24862, "peak_wh": 64400}
+          }
+        }
+      },
+      "degraded": {
+        "actions": [
+          {
+            "one": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.5011185725626972, "lower": 0.48884280882726955, "upper": 0.5133929096081626, "status": "below"},
+            "counts": {
+              "two": {"ok": 12543, "wins": 0, "losses": 0},
+              "one": {"ok": 12498, "wins": 0, "losses": 0},
+              "mixed": {"ok": 12543, "wins": 0, "losses": 0},
+              "island": {"ok": 12543, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1400589600, "reserves": 0, "attempts": 608952, "interrupted": 539, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.7608421563086126, "lower": 0.7502714535161488, "upper": 0.7711953483670273, "status": "below"},
+            "counts": {
+              "two": {"ok": 19044, "wins": 7330, "losses": 829},
+              "one": {"ok": 18889, "wins": 7218, "losses": 827},
+              "mixed": {"ok": 19044, "wins": 7330, "losses": 829},
+              "island": {"ok": 19044, "wins": 7330, "losses": 829}
+            },
+            "totals": {"spent_wh": 1573039000, "reserves": 25000, "attempts": 633930, "interrupted": 574, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.6496151598355129, "lower": 0.6378449873267193, "upper": 0.6612603955357094, "status": "below"},
+            "counts": {
+              "two": {"ok": 16260, "wins": 6367, "losses": 2650},
+              "one": {"ok": 16106, "wins": 6248, "losses": 2640},
+              "mixed": {"ok": 16260, "wins": 6367, "losses": 2650},
+              "island": {"ok": 16260, "wins": 6367, "losses": 2650}
+            },
+            "totals": {"spent_wh": 1586638900, "reserves": 50000, "attempts": 589843, "interrupted": 547, "changed": 0, "peak_wh": 64400}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.765276692916701, "lower": 0.7547717801904359, "upper": 0.7755604016095422, "status": "below"},
+            "counts": {
+              "two": {"ok": 19155, "wins": 7419, "losses": 807},
+              "one": {"ok": 18997, "wins": 7304, "losses": 805},
+              "mixed": {"ok": 19155, "wins": 7419, "losses": 807},
+              "island": {"ok": 19155, "wins": 7419, "losses": 807}
+            },
+            "totals": {"spent_wh": 1574301700, "reserves": 25000, "attempts": 634479, "interrupted": 574, "changed": 25000, "peak_wh": 64400}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.6556078882105267, "lower": 0.643882617404864, "upper": 0.6672032365646882, "status": "below"},
+            "counts": {
+              "two": {"ok": 16410, "wins": 6442, "losses": 2575},
+              "one": {"ok": 16254, "wins": 6321, "losses": 2565},
+              "mixed": {"ok": 16410, "wins": 6442, "losses": 2575},
+              "island": {"ok": 16410, "wins": 6442, "losses": 2575}
+            },
+            "totals": {"spent_wh": 1586671100, "reserves": 50000, "attempts": 589857, "interrupted": 547, "changed": 25000, "peak_wh": 64400}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.765276692916701, "lower": 0.7547717801904359, "upper": 0.7755604016095422, "status": "below"},
+            "counts": {
+              "two": {"ok": 19155, "wins": 7419, "losses": 807},
+              "one": {"ok": 18997, "wins": 7304, "losses": 805},
+              "mixed": {"ok": 19155, "wins": 7419, "losses": 807},
+              "island": {"ok": 19155, "wins": 7419, "losses": 807}
+            },
+            "totals": {"spent_wh": 1573653100, "reserves": 24862, "attempts": 634473, "interrupted": 574, "changed": 24862, "peak_wh": 64400}
+          }
+        }
+      },
+      "severe": {
+        "actions": [
+          {
+            "one": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.5057475501082729, "lower": 0.49347077837944825, "upper": 0.5180190454887649, "status": "below"},
+            "counts": {
+              "two": {"ok": 12659, "wins": 0, "losses": 0},
+              "one": {"ok": 12609, "wins": 0, "losses": 0},
+              "mixed": {"ok": 12659, "wins": 0, "losses": 0},
+              "island": {"ok": 12659, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1410732600, "reserves": 0, "attempts": 613362, "interrupted": 535, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.7690151006566807, "lower": 0.7585668907798879, "upper": 0.7792389927571264, "status": "below"},
+            "counts": {
+              "two": {"ok": 19249, "wins": 7420, "losses": 830},
+              "one": {"ok": 19087, "wins": 7306, "losses": 828},
+              "mixed": {"ok": 19249, "wins": 7420, "losses": 830},
+              "island": {"ok": 19249, "wins": 7420, "losses": 830}
+            },
+            "totals": {"spent_wh": 1583600600, "reserves": 25000, "attempts": 638522, "interrupted": 570, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.6567504006928141, "lower": 0.6450339261201171, "upper": 0.6683360022833259, "status": "below"},
+            "counts": {
+              "two": {"ok": 16439, "wins": 6445, "losses": 2665},
+              "one": {"ok": 16284, "wins": 6328, "losses": 2653},
+              "mixed": {"ok": 16439, "wins": 6445, "losses": 2665},
+              "island": {"ok": 16439, "wins": 6445, "losses": 2665}
+            },
+            "totals": {"spent_wh": 1596347200, "reserves": 50000, "attempts": 594064, "interrupted": 544, "changed": 0, "peak_wh": 64400}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.7736091335327393, "lower": 0.7632321776485708, "upper": 0.7837579449631745, "status": "below"},
+            "counts": {
+              "two": {"ok": 19364, "wins": 7509, "losses": 804},
+              "one": {"ok": 19199, "wins": 7392, "losses": 802},
+              "mixed": {"ok": 19364, "wins": 7509, "losses": 804},
+              "island": {"ok": 19364, "wins": 7509, "losses": 804}
+            },
+            "totals": {"spent_wh": 1584874800, "reserves": 25000, "attempts": 639076, "interrupted": 570, "changed": 25000, "peak_wh": 64400}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.6630625385542845, "lower": 0.6513960028774306, "upper": 0.6745929496584979, "status": "below"},
+            "counts": {
+              "two": {"ok": 16597, "wins": 6520, "losses": 2582},
+              "one": {"ok": 16440, "wins": 6401, "losses": 2570},
+              "mixed": {"ok": 16597, "wins": 6520, "losses": 2582},
+              "island": {"ok": 16597, "wins": 6520, "losses": 2582}
+            },
+            "totals": {"spent_wh": 1596379400, "reserves": 50000, "attempts": 594078, "interrupted": 544, "changed": 25000, "peak_wh": 64400}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.7736091335327393, "lower": 0.7632321776485708, "upper": 0.7837579449631745, "status": "below"},
+            "counts": {
+              "two": {"ok": 19364, "wins": 7509, "losses": 804},
+              "one": {"ok": 19199, "wins": 7392, "losses": 802},
+              "mixed": {"ok": 19364, "wins": 7509, "losses": 804},
+              "island": {"ok": 19364, "wins": 7509, "losses": 804}
+            },
+            "totals": {"spent_wh": 1584226200, "reserves": 24862, "attempts": 639070, "interrupted": 570, "changed": 24862, "peak_wh": 64400}
+          }
+        }
+      },
+      "common": {
+        "actions": [
+          {
+            "one": [116534118332, 3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.5054280905877544, "lower": 0.4931513546035052, "upper": 0.5176998159001298, "status": "below"},
+            "counts": {
+              "two": {"ok": 12651, "wins": 0, "losses": 0},
+              "one": {"ok": 12602, "wins": 0, "losses": 0},
+              "mixed": {"ok": 12651, "wins": 0, "losses": 0},
+              "island": {"ok": 12651, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1410755600, "reserves": 0, "attempts": 613372, "interrupted": 534, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.7682165310759825, "lower": 0.7577561134700114, "upper": 0.778453296055847, "status": "below"},
+            "counts": {
+              "two": {"ok": 19229, "wins": 7410, "losses": 832},
+              "one": {"ok": 19070, "wins": 7298, "losses": 830},
+              "mixed": {"ok": 19229, "wins": 7410, "losses": 832},
+              "island": {"ok": 19229, "wins": 7410, "losses": 832}
+            },
+            "totals": {"spent_wh": 1583589100, "reserves": 25000, "attempts": 638517, "interrupted": 569, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.6560314187201524, "lower": 0.644309401668386, "upper": 0.6676231609583241, "status": "below"},
+            "counts": {
+              "two": {"ok": 16421, "wins": 6441, "losses": 2671},
+              "one": {"ok": 16267, "wins": 6324, "losses": 2659},
+              "mixed": {"ok": 16421, "wins": 6441, "losses": 2671},
+              "island": {"ok": 16421, "wins": 6441, "losses": 2671}
+            },
+            "totals": {"spent_wh": 1596324200, "reserves": 50000, "attempts": 594054, "interrupted": 543, "changed": 0, "peak_wh": 64400}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.7727706117068268, "lower": 0.7623805186775755, "upper": 0.7829332587670013, "status": "below"},
+            "counts": {
+              "two": {"ok": 19343, "wins": 7498, "losses": 806},
+              "one": {"ok": 19181, "wins": 7383, "losses": 804},
+              "mixed": {"ok": 19343, "wins": 7498, "losses": 806},
+              "island": {"ok": 19343, "wins": 7498, "losses": 806}
+            },
+            "totals": {"spent_wh": 1584861000, "reserves": 25000, "attempts": 639070, "interrupted": 569, "changed": 25000, "peak_wh": 64400}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.6622236998459798, "lower": 0.6505503945611423, "upper": 0.6737615784687998, "status": "below"},
+            "counts": {
+              "two": {"ok": 16576, "wins": 6514, "losses": 2589},
+              "one": {"ok": 16420, "wins": 6395, "losses": 2577},
+              "mixed": {"ok": 16576, "wins": 6514, "losses": 2589},
+              "island": {"ok": 16576, "wins": 6514, "losses": 2589}
+            },
+            "totals": {"spent_wh": 1596356400, "reserves": 50000, "attempts": 594068, "interrupted": 543, "changed": 25000, "peak_wh": 64400}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.7727706117068268, "lower": 0.7623805186775755, "upper": 0.7829332587670013, "status": "below"},
+            "counts": {
+              "two": {"ok": 19343, "wins": 7498, "losses": 806},
+              "one": {"ok": 19181, "wins": 7383, "losses": 804},
+              "mixed": {"ok": 19343, "wins": 7498, "losses": 806},
+              "island": {"ok": 19343, "wins": 7498, "losses": 806}
+            },
+            "totals": {"spent_wh": 1584212400, "reserves": 24862, "attempts": 639064, "interrupted": 569, "changed": 24862, "peak_wh": 64400}
+          }
+        }
+      },
+      "expensive": {
+        "actions": [
+          {
+            "one": [3904327842860]
+          },
+          {},
+          {},
+          {},
+          {}
+        ],
+        "rules": {
+          "eager": {
+            "mission": {"rate": 0.5034781941908606, "lower": 0.49120178482471616, "upper": 0.5157512145036689, "status": "below"},
+            "counts": {
+              "two": {"ok": 12602, "wins": 0, "losses": 0},
+              "one": {"ok": 12602, "wins": 0, "losses": 0},
+              "mixed": {"ok": 12602, "wins": 0, "losses": 0},
+              "island": {"ok": 12602, "wins": 0, "losses": 0}
+            },
+            "totals": {"spent_wh": 1407951900, "reserves": 0, "attempts": 612153, "interrupted": 534, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_1": {
+            "mission": {"rate": 0.7618893162370823, "lower": 0.7513340048832304, "upper": 0.7722262447552142, "status": "below"},
+            "counts": {
+              "two": {"ok": 19070, "wins": 7298, "losses": 830},
+              "one": {"ok": 19070, "wins": 7298, "losses": 830},
+              "mixed": {"ok": 19070, "wins": 7298, "losses": 830},
+              "island": {"ok": 19070, "wins": 7298, "losses": 830}
+            },
+            "totals": {"spent_wh": 1580198900, "reserves": 25000, "attempts": 637043, "interrupted": 569, "changed": 0, "peak_wh": 64400}
+          },
+          "prepaid_2": {
+            "mission": {"rate": 0.6499031729013435, "lower": 0.6381351102137192, "upper": 0.6615460591720391, "status": "below"},
+            "counts": {
+              "two": {"ok": 16267, "wins": 6324, "losses": 2659},
+              "one": {"ok": 16267, "wins": 6324, "losses": 2659},
+              "mixed": {"ok": 16267, "wins": 6324, "losses": 2659},
+              "island": {"ok": 16267, "wins": 6324, "losses": 2659}
+            },
+            "totals": {"spent_wh": 1593773500, "reserves": 50000, "attempts": 592945, "interrupted": 543, "changed": 0, "peak_wh": 64400}
+          },
+          "g1_one": {
+            "mission": {"rate": 0.7663240154558719, "lower": 0.7558348697563072, "upper": 0.7765910848212378, "status": "below"},
+            "counts": {
+              "two": {"ok": 19181, "wins": 7383, "losses": 804},
+              "one": {"ok": 19181, "wins": 7383, "losses": 804},
+              "mixed": {"ok": 19181, "wins": 7383, "losses": 804},
+              "island": {"ok": 19181, "wins": 7383, "losses": 804}
+            },
+            "totals": {"spent_wh": 1581454700, "reserves": 25000, "attempts": 637589, "interrupted": 569, "changed": 25000, "peak_wh": 64400}
+          },
+          "g1_both": {
+            "mission": {"rate": 0.6560158664191345, "lower": 0.6442937255350756, "upper": 0.6676077454288997, "status": "below"},
+            "counts": {
+              "two": {"ok": 16420, "wins": 6395, "losses": 2577},
+              "one": {"ok": 16420, "wins": 6395, "losses": 2577},
+              "mixed": {"ok": 16420, "wins": 6395, "losses": 2577},
+              "island": {"ok": 16420, "wins": 6395, "losses": 2577}
+            },
+            "totals": {"spent_wh": 1593805700, "reserves": 50000, "attempts": 592959, "interrupted": 543, "changed": 25000, "peak_wh": 64400}
+          },
+          "adaptive": {
+            "mission": {"rate": 0.7663240154558719, "lower": 0.7558348697563072, "upper": 0.7765910848212378, "status": "below"},
+            "counts": {
+              "two": {"ok": 19181, "wins": 7383, "losses": 804},
+              "one": {"ok": 19181, "wins": 7383, "losses": 804},
+              "mixed": {"ok": 19181, "wins": 7383, "losses": 804},
+              "island": {"ok": 19181, "wins": 7383, "losses": 804}
+            },
+            "totals": {"spent_wh": 1578462400, "reserves": 24595, "attempts": 637098, "interrupted": 569, "changed": 24595, "peak_wh": 64400}
+          }
+        }
+      }
+    }
+  }
+}

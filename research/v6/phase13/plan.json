@@ -1,0 +1,11 @@
+{
+  "phase": 13, "exploratory": true,
+  "train_seeds": [61301, 61302, 61303, 61304, 61305], "test_seed": 61306,
+  "train_n_per_boundary": 5000, "test_n": 25000, "block": 2500,
+  "min_examples": 30, "alpha": 0.05, "budget_wh": 66540,
+  "costs_wh": [2000, 2300], "reserve_multiplier": 2, "available_reserves": 2,
+  "profiles": {
+    "independent": {"initial": 1, "success": 0.99},
+    "combined": {"initial": 1, "success": 0.99, "retain": 0.99, "late": 0.10, "fatal": 0.001}
+  }
+}
