@@ -2,7 +2,7 @@
 
 **The six-generation simulation assumes parallel workshops.** It measures reliability conditional on that capacity. A single serial production line cannot meet the target, and V6 has no verified process for building new lines. A fixed facility could contain many lines. Sustained exponential output requires expanding throughput, which could be built jointly by several probes.
 
-[Calculation](accounting.py) · [Results](results.json) · [Tests](../../../../tests/v6/test_phase10_workshops.py) · [Parent schedule](../../../../simulator/v6/adaptive.py) · [Power audit](../isolation/SHARED.md)
+[Cooperative growth and commissioning delays](GROWTH.md) · [Calculation](accounting.py) · [Results](results.json) · [Tests](../../../../tests/v6/test_phase10_workshops.py) · [Parent schedule](../../../../simulator/v6/adaptive.py) · [Power audit](../isolation/SHARED.md)
 
 ## Lower bound for 50 conforming terminals
 
