@@ -153,3 +153,23 @@ class Audit(unittest.TestCase):
                     status = ("pass" if result["lower"] >= .95 else
                               "below" if result["upper"] < .95 else "inconclusive")
                     self.assertEqual(result["status"], status)
+
+    def test_fixed_reserve_crossover(self):
+        from research.v6.phase13.crossover import OUTPUT, UNITS, summary
+        data = json.loads(OUTPUT.read_text())
+        self.assertEqual(data["tail"], .05/480)
+        self.assertEqual(set(data["results"]), {str(k) for k in range(28, 34)})
+        for units in UNITS:
+            cases = data["results"][str(units)]
+            self.assertEqual(set(cases), set(OUTAGES))
+            for label, row in cases.items():
+                cells = row["counts"]
+                self.assertEqual(set(cells), set(MODES))
+                for c in cells.values():
+                    self.assertTrue(0 <= c["losses"] <= c["one"] <= PLAN["test_n"]-c["wins"])
+                    self.assertTrue(0 <= c["wins"] <= c["both"] <= PLAN["test_n"]-c["losses"])
+                self.assertEqual(row, dict(counts=cells, **summary(cells, label)))
+                delta = row["both"]-row["one"]
+                self.assertLessEqual(row["lower"], delta)
+                self.assertLessEqual(delta, row["upper"])
+                self.assertEqual(delta > 0, units >= 30)

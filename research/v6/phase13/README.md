@@ -19,6 +19,25 @@ The adaptive policy beat the one-line, no-reserve baseline in all 20 paired comp
 
 The learned tables never selected half or hold. Only the independent 2.0 kWh degraded case learned a later change after G1. The two additional controls, activating one or both reserves before launch, matched their G1 counterparts with perfect retention and had lower observed rates under combined stress.
 
+## Follow-up · Where does the reserve choice change?
+
+[Fixed-policy sweep](crossover.py) · [Paired counts and bounds](crossover.json)
+
+We reused the combined-stress holdout after seeing the pilot. For the two fixed G1 rules, only the integer number of cost units matters. With ordinary price c in Wh, the budget buys floor(66,540 / c) units. One reserve consumes two units. We tested every attainable unit count between the original prices and recovered the original counts at both endpoints.
+
+| Cost units | One reserve, minimum estimate | Two reserves, minimum estimate |
+|---:|---:|---:|
+| 28 | 76.5277% | 65.5608% |
+| 29 | 84.1505% | 80.8743% |
+| 30 | 87.1549% | 88.8338% |
+| 31 | 88.0379% | 92.2218% |
+| 32 | 88.2097% | 93.2326% |
+| 33 | 88.2257% | 93.5482% |
+
+**At 2,218 Wh per ordinary attempt the budget buys 30 units. At 2,219 Wh it buys 29.** Two reserves led in all five scenarios with 30–33 units. One led in all five with 28–29 units. Across scenarios the smallest paired lower bound on the preferred rule's advantage was 0.7682 percentage points at 30 units and 2.1775 points at 29. These are within-scenario comparisons, not differences between table minima.
+
+The follow-up uses the paired method below with 0.05/480 per tail for six budgets, five scenarios, four clearance modes and four win/loss endpoints. The saved lower and upper bounds refer to two reserves minus one. This post-hoc sensitivity analysis is exploratory. The cutoff depends on fixed prices, the two-to-one charge ratio and immediate, reliable reserve activation conditional on shared survival. It needs fresh validation under measured costs and startup risks.
+
 ## What the allowance buys
 
 The [isolation ledger](../phase10/isolation/check.py) leaves 66,540 Wh from the founder's 20,000 kWh allowance. The two emergency clearance modules keep their power allocation. Assigning the last 50 g to isolation exhausts 100 kg. **Production lines are assumed to exist at the site.** The prices cover activation only. Manufacture, delivery, power scheduling and independence of the infrastructure still need evidence.
@@ -49,6 +68,7 @@ Use Python 3.12 with the [pinned dependencies](../requirements.txt) from the rep
 python3 -B -m unittest tests.v6.test_phase13
 OPENBLAS_NUM_THREADS=1 python3 -B -m simulator.v6.phase13 check --workers 6
 python3 -B -m research.v6.phase13.paired
+OPENBLAS_NUM_THREADS=1 python3 -B -m research.v6.phase13.crossover check --workers 6
 ```
 
-The check rebuilds the tables and held-out summaries. The tests independently verify the endpoints with beta quantiles and linear programming and compare the paired report to the saved file. The next useful experiment is to locate the reserve crossover between the tested prices and stress activation delay and failure on the reserves themselves.
+The check rebuilds the tables and held-out summaries. The tests independently verify the endpoints with beta quantiles and linear programming and compare the paired report to the saved file. The next useful experiment is to vary reserve activation delays, failure rates and prices independently.
