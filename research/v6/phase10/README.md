@@ -4,6 +4,12 @@
 
 [Original counts and bounds](evidence/confirmation-results.json) · [Original manifest](evidence/confirmation-lock.json) · [Protocol](CONFIRMATION-PROTOCOL.md) · [Verification code](verify_evidence.py) · [Draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
 
+## Isolation and retry requirements
+
+[Conditional availability, proposed hardware tests and timing](isolation/README.md) · [Results](isolation/results.json)
+
+With at least 97.7% availability per emergency path in each live-controller demand state, arbitrary dependence between starts retains five passes. The minimum lower bound is **95.089452%**. The 50 g allocation still needs physical verification. A second full startup would exceed both the six-hour window and the dedicated pack at maximum service. No retry credit is included.
+
 ## Follow-up on shared failures
 
 [Dependence tests, derivation and replay instructions](dependence/README.md) · [Sensitivity results](dependence/results.json)
