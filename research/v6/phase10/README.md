@@ -6,6 +6,10 @@
 
 ## Isolation and retry requirements
 
+[Central supply and storage audit](isolation/SUPPLY.md) · [Supply results](isolation/supply.json)
+
+The 300 kWh allocation per module is an energy budget. A proposed 1.389 kW source plus two charged 40 kWh buffers falls 31.67 kWh short of simultaneous startup. Under the six-hour rule, losing two-module service leaves only one passing scenario even with optimistic single-module service. A higher peak supply needs its own mass, load and shared-failure checks.
+
 [Conditional availability, proposed hardware tests and timing](isolation/README.md) · [Results](isolation/results.json)
 
 With at least 97.7% availability per emergency path in each live-controller demand state, arbitrary dependence between starts retains five passes. The minimum lower bound is **95.089452%**. The 50 g allocation still needs physical verification. A second full startup would exceed both the six-hour window and the dedicated pack at maximum service. No retry credit is included.
@@ -90,6 +94,6 @@ At the combined stress point the expensive-transfer interval crosses 95%, so the
 
 ## Limits before engineering use
 
-The [resource audit](resource_audit.py) adds 0.05 kg to 99.95 kg, leaving no founder mass margin. Reserved energy is 19,933.46 kWh, leaving 66.54 kWh. Two modules starting together require 20 kW in the model. Each module reserves 300 kWh and can draw 260 kWh. If a module's entire 300 kWh pack must fit inside its 0.65 kg, even assigning all module mass to energy storage implies about 462 kWh/kg. The design needs an explicit storage and mass ledger.
+The [resource audit](resource_audit.py) adds 0.05 kg to 99.95 kg, leaving no founder mass margin. Reserved energy is 19,933.46 kWh, leaving 66.54 kWh. Two modules starting together require 20 kW in the model. Each module reserves 300 kWh and can draw 260 kWh. If a module must store its entire 300 kWh allocation inside its 0.65 kg, even assigning all module mass to energy storage implies about 462 kWh/kg. The design needs an explicit storage and mass ledger.
 
 The study does not demonstrate that contactors, optical controls, wiring and insulation fit inside 50 g. It does not measure d, λ or q. Physical review needs a parts list, loaded timing and power measurements, and fault tests covering loss of shared upstream supplies. The [Phase 9 blackout test](../phase9/README.md) remains relevant. An independent upstream blackout of about 0.0951% per mission would exhaust the confirmed margin if every such blackout prevents success.

@@ -1,0 +1,130 @@
+{
+  "measured": false,
+  "slot_kwh": 20000.0,
+  "deadline_h": 14400,
+  "build_kwh": 18893.46,
+  "build_h": 1085.5,
+  "build_mean_kw": 17.40530631045601,
+  "averaging_over_mission_kw": 1.3888888888888888,
+  "pair_start_kwh": 120,
+  "pair_service_kwh": 400.0,
+  "full_pair_kwh": 520.0,
+  "literal_mass": {
+    "isolation_total_g": 100.0,
+    "cells_kg": 160.0,
+    "optimistic_total_kg": 258.75,
+    "over_cap_kg": 158.75,
+    "cells_additional_total_kg": 260.05
+  },
+  "original_isolation_mass": {
+    "isolation_total_g": 50.0,
+    "cells_kg": 160.0,
+    "optimistic_total_kg": 258.7,
+    "over_cap_kg": 158.7,
+    "cells_additional_total_kg": 260.0
+  },
+  "average_supply": {
+    "delivered_kw": 1.3888888888888888,
+    "usable_kwh_per_path": 40.0,
+    "min_pair_storage_kwh": 456.1111111111111,
+    "start_shortfall_kwh": 31.666666666666657,
+    "full_shortfall_kwh": 376.1111111111111,
+    "min_constant_kw": 9.565217391304348
+  },
+  "direct_efficiency_floor": 0.8666666666666667,
+  "direct_examples": [
+    {
+      "efficiency": 1.0,
+      "input_start_kw": 20.0,
+      "other_load_ceiling_kw": 5.0,
+      "input_kwh_per_path": 260.0,
+      "within_power_and_energy": true
+    },
+    {
+      "efficiency": 0.9,
+      "input_start_kw": 22.22222222222222,
+      "other_load_ceiling_kw": 2.7777777777777786,
+      "input_kwh_per_path": 288.88888888888886,
+      "within_power_and_energy": true
+    },
+    {
+      "efficiency": 0.85,
+      "input_start_kw": 23.529411764705884,
+      "other_load_ceiling_kw": 1.470588235294116,
+      "input_kwh_per_path": 305.88235294117646,
+      "within_power_and_energy": false
+    }
+  ],
+  "scenarios": {
+    "nominal": {
+      "optimistic_no_pair": {
+        "lower": 0.9534587259168645,
+        "rate": 0.9539087012279998,
+        "upper": 0.9543557569336011,
+        "status": "pass"
+      },
+      "powered_extra_shock_0477": {
+        "lower": 0.9534479333803227,
+        "rate": 0.9538979561551802,
+        "upper": 0.9543450593938407,
+        "status": "pass"
+      }
+    },
+    "degraded": {
+      "optimistic_no_pair": {
+        "lower": 0.9337362579775987,
+        "rate": 0.9341802268419999,
+        "upper": 0.9346213386910681,
+        "status": "below"
+      },
+      "powered_extra_shock_0477": {
+        "lower": 0.9506768214207677,
+        "rate": 0.9511291950508374,
+        "upper": 0.9515786600750475,
+        "status": "pass"
+      }
+    },
+    "severe": {
+      "optimistic_no_pair": {
+        "lower": 0.9436014827507127,
+        "rate": 0.94399729643,
+        "upper": 0.9443901896693288,
+        "status": "below"
+      },
+      "powered_extra_shock_0477": {
+        "lower": 0.9605754836337121,
+        "rate": 0.9609795896719159,
+        "upper": 0.9613807234651486,
+        "status": "pass"
+      }
+    },
+    "common": {
+      "optimistic_no_pair": {
+        "lower": 0.9423949724208616,
+        "rate": 0.9427970435979999,
+        "upper": 0.9431962020961777,
+        "status": "below"
+      },
+      "powered_extra_shock_0477": {
+        "lower": 0.9593487077154536,
+        "rate": 0.9597591593364333,
+        "upper": 0.9601666466036127,
+        "status": "pass"
+      }
+    },
+    "expensive": {
+      "optimistic_no_pair": {
+        "lower": 0.9330002337984973,
+        "rate": 0.93344755,
+        "upper": 0.9338920139156699,
+        "status": "below"
+      },
+      "powered_extra_shock_0477": {
+        "lower": 0.9499998051867503,
+        "rate": 0.9504552716366935,
+        "upper": 0.9509078338312172,
+        "status": "inconclusive"
+      }
+    }
+  }
+}

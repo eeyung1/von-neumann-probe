@@ -2,7 +2,7 @@
 
 **Yes in the model, provided each module is ready by hour six with probability at least 97.7% in every relevant outage state with a live controller.** All five lower bounds clear 95% under this assumption, even with arbitrary dependence between the two starts. No retry benefit is needed. The proposed hardware has no measured mass, timing or conditional reliability data yet.
 
-[Component ledger, checkpoint timing and common-fault limits](ENGINEERING.md) · [Calculation](check.py) · [Results](results.json) · [Regression tests](../../../../tests/v6/test_phase10_isolation.py) · [Earlier dependence tests](../dependence/README.md) · [Frozen evidence](../README.md)
+[Central supply and storage audit](SUPPLY.md) · [Component ledger, checkpoint timing and common-fault limits](ENGINEERING.md) · [Calculation](check.py) · [Results](results.json) · [Regression tests](../../../../tests/v6/test_phase10_isolation.py) · [Earlier dependence tests](../dependence/README.md) · [Frozen evidence](../README.md)
 
 ## What the isolation has to achieve
 
@@ -32,7 +32,7 @@ The last column relaxes that assumption using the [Phase 9 pilot](../dependence/
 
 ## Time and energy
 
-At maximum service each module uses 6 h × 10 kW plus 16 × 2.5 h × 5 kW. That leaves 40 kWh in its 300 kWh pack. The 66.54 kWh unallocated elsewhere in the system is outside the dedicated packs.
+At maximum service each module uses 6 h × 10 kW plus 16 × 2.5 h × 5 kW. That leaves 40 kWh in its 300 kWh reservation. Local storage is a separate design assumption. The 66.54 kWh unallocated elsewhere in the system is outside those reservations.
 
 | Schedule | Latest ready | Startup peak only | Heaviest pack draw | Fits six hours and pack? |
 |---|---:|---:|---:|---|
