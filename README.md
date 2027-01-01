@@ -2,9 +2,21 @@
 
 Can a self-replicating fleet deliver **50 conforming probes in six generations** without releasing a defective probe? In a binary tree, losing one of four second-generation builds caps output at 48. This project tests which changes to repair, branching and inspection can close that gap within fixed mass, energy and time limits.
 
-**V5 is on `main`.** It studies when to spend scarce resources on prevention or repair. **V6 is active research** on [`research/v6.0`](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0) in [draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2). All results are simulations under assumed failure rates. Physical validation remains open.
+[V5](research/v5/DEVELOPMENT.md) studies when to spend scarce resources on prevention or repair. [V6](research/v6/phase17/README.md) adds shared faults, production capacity and recovery timing. All reliability figures are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 Phase 15 · Recoverable outages and lower-energy returns
+## V6 Phase 17 · Confirmation and independent review
+
+[Review and replay guide](research/v6/phase17/README.md) · [Frozen protocol](research/v6/phase17/PROTOCOL.md) · [Results](research/v6/phase17/results.json) · [PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
+
+All five scenarios passed the 95% criterion on two million fresh potential missions per scenario. Degraded conditions had the lowest simultaneous lower bound at **95.150386%**. Under stronger clearance faults that bound fell to **95.008355%**. The study assumes one successful restart within an hour with 99% probability and lower-power carrier returns for expensive transfers.
+
+### Phase 16 · Restoring one early line
+
+[Early restoration comparison](research/v6/phase16/README.md) · [Results](research/v6/phase16/results.json)
+
+A 4 kWh restoration after G1 or G2 improved expensive-transfer conditional success by about 0.0036 percentage points. The final study retained the all-generation recovery policy.
+
+### Phase 15 · Recoverable outages and lower-energy returns
 
 [Recovery and transfer study](research/v6/phase15/README.md) · [Matched results](research/v6/phase15/results.json) · [Simulator](simulator/v6/phase15)
 
