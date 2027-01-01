@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 **V5 is on `main`.** It studies when to spend scarce resources on prevention or repair. **V6 is active research** on [`research/v6.0`](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0) in [draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2). All results are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 progress through Phase 10
+## V6 Phase 11 · Workshop capacity inside the mission
+
+[Integrated pilot](research/v6/phase11/README.md) · [Results](research/v6/phase11/results.json) · [Simulator](simulator/v6/phase11) · [Tests](tests/v6/test_phase11.py)
+
+The simulator now limits parent builds to available production lines. Released children can jointly commission new lines. With two starting lines and independent 99% commissioning, all five estimates exceeded 95% but only three lower bounds cleared the target. Sharing each generation’s commissioning outcome put all five upper bounds below 95%. These exploratory results use 100,000 missions per scenario. The original confirmation remains conditional on available fabrication capacity.
+
+### Phase 10
 
 [Phase 10 confirmation and verification](research/v6/phase10/README.md) · [Archived counts](research/v6/phase10/evidence/confirmation-results.json) · [Frozen manifest](research/v6/phase10/evidence/confirmation-lock.json) · [Original run](https://github.com/eeyung1/von-neumann-probe/actions/runs/53002530676)
 
