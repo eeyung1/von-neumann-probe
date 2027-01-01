@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 **V5 is on `main`.** It studies when to spend scarce resources on prevention or repair. **V6 is active research** on [`research/v6.0`](https://github.com/eeyung1/von-neumann-probe/tree/research/v6.0) in [draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2). All results are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 progress through Phase 9
+## V6 progress through Phase 10
+
+[Phase 10 confirmation and verification](research/v6/phase10/README.md) · [Archived counts](research/v6/phase10/evidence/confirmation-results.json) · [Frozen manifest](research/v6/phase10/evidence/confirmation-lock.json) · [Original run](https://github.com/eeyung1/von-neumann-probe/actions/runs/53002530676)
+
+The fixed clearance design passed the 95% lower-bound criterion in all five synthetic scenarios using two million potential missions per scenario. Expensive transfers had the smallest simultaneous lower bound at **95.090444%**. When three failure parameters were increased together in a separate sensitivity check, that bound fell to 94.950937%. The 50 g isolation allowance and failure assumptions still need physical validation.
+
+### Phase 9
 
 [Phase 9 shared power loss](research/v6/phase9/README.md) · [Protocol](research/v6/phase9/PROTOCOL.md) · [Results](research/v6/phase9/results.json) · [Simulation](simulator/v6/phase9) · [Numerical audit](research/v6/phase9/audit.py)
 
