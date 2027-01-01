@@ -30,17 +30,22 @@ def failure_range(t):
     return {"minimum": 1-t, "independent": 1-t*t, "maximum": min(1., 2*(1-t))}
 
 
-def lower_service(x, t):
-    """Sharp minimum with both path availabilities at least t in every demand state."""
+def lower_service(x, t, *, shock=0.):
+    """Per-state floor t before an optional extra loss of both paths."""
+    require(0 <= shock <= 1, "invalid extra common loss")
     require(0 <= t <= 1, "invalid start floor")
     require(x["mixed"] >= x["one"], "mixed service must be at least as good as one")
     # With one regular server, the worst case is coincident start failures.
     # With none, disjoint failures minimize the probability of two usable modules.
-    return (x["two"], t*x["mixed"]+(1-t)*x["one"], max(0., 2*t-1)*x["island"])
+    # The extra shock can strike useful starts first, once per pair.
+    one_or_more = max(0., t-shock)
+    both = max(0., 2*t-1-shock)
+    return (x["two"], one_or_more*x["mixed"]+(1-one_or_more)*x["one"],
+            both*x["island"])
 
 
-def minimum(p, x, t):
-    up = lower_service(x, t)
+def minimum(p, x, t, *, shock=0.):
+    up = lower_service(x, t, shock=shock)
     down = (x["two"], x["one"], 0.)
     prices = []
     for a, b, h in STATES:

@@ -2,7 +2,7 @@
 
 **Yes in the model, provided each module is ready by hour six with probability at least 97.7% in every relevant outage state with a live controller.** All five lower bounds clear 95% under this assumption, even with arbitrary dependence between the two starts. No retry benefit is needed. The proposed hardware has no measured mass, timing or conditional reliability data yet.
 
-[Calculation](check.py) · [Results](results.json) · [Regression tests](../../../../tests/v6/test_phase10_isolation.py) · [Earlier dependence tests](../dependence/README.md) · [Frozen evidence](../README.md)
+[Component ledger, checkpoint timing and common-fault limits](ENGINEERING.md) · [Calculation](check.py) · [Results](results.json) · [Regression tests](../../../../tests/v6/test_phase10_isolation.py) · [Earlier dependence tests](../dependence/README.md) · [Frozen evidence](../README.md)
 
 ## What the isolation has to achieve
 

@@ -1,0 +1,242 @@
+{
+  "measured": false,
+  "proposed_per_path_g": {
+    "contactor": 12,
+    "optical_interface_and_driver": 7,
+    "wiring_and_connectors": 3,
+    "mounting_and_insulation": 3
+  },
+  "allocation": {
+    "total_g": 50,
+    "margin_g": 0.0,
+    "fits": true
+  },
+  "pack_min_kwh_per_kg_if_internal": 461.53846153846155,
+  "illustrative_retry": {
+    "detect_s": 5,
+    "reset_s": 5,
+    "restore_s": 20,
+    "rollback_s": 30
+  },
+  "retry": {
+    "lost_s": 60,
+    "unchanged_ready_s": 21660,
+    "unchanged_on_time": false,
+    "ideal_min_per_path_kw": 10.027855153203342,
+    "concurrent_headroom_kw": 4.944289693593316,
+    "other_load_kw": 5.0,
+    "peak_ok": false,
+    "extra_per_pack_kwh_at_peak": 0.1671309192200532,
+    "pack_ok": true
+  },
+  "equal_marginal_correlation": [
+    -0.02354145342886389,
+    1.0
+  ],
+  "extra_blackout_limits": {
+    "adversarial": 0.0008945194703425807,
+    "independent": 0.000940713667001547
+  },
+  "conditional_common_loss": {
+    "nominal": {
+      "conditional_shock_limit": 1.0,
+      "grid": [
+        {
+          "shock": 0.0,
+          "lower": 0.9534552149078057,
+          "rate": 0.9539052056597558,
+          "upper": 0.9543522768287286,
+          "status": "pass"
+        },
+        {
+          "shock": 0.01,
+          "lower": 0.953453688382128,
+          "rate": 0.9539036858474758,
+          "upper": 0.9543507637396536,
+          "status": "pass"
+        },
+        {
+          "shock": 0.04,
+          "lower": 0.9534491088050946,
+          "rate": 0.9538991264106358,
+          "upper": 0.9543462244724286,
+          "status": "pass"
+        },
+        {
+          "shock": 0.05,
+          "lower": 0.9534475822794168,
+          "rate": 0.9538976065983558,
+          "upper": 0.9543447113833535,
+          "status": "pass"
+        },
+        {
+          "shock": 0.1,
+          "lower": 0.9534399496510281,
+          "rate": 0.9538900075369559,
+          "upper": 0.9543371459379785,
+          "status": "pass"
+        }
+      ]
+    },
+    "degraded": {
+      "conditional_shock_limit": 0.0818643682789979,
+      "grid": [
+        {
+          "shock": 0.0,
+          "lower": 0.951621793723694,
+          "rate": 0.9520743772195358,
+          "upper": 0.9525240490514068,
+          "status": "pass"
+        },
+        {
+          "shock": 0.01,
+          "lower": 0.9514236863226613,
+          "rate": 0.9518762258214859,
+          "upper": 0.9523258542974531,
+          "status": "pass"
+        },
+        {
+          "shock": 0.04,
+          "lower": 0.950829364119563,
+          "rate": 0.9512817716273358,
+          "upper": 0.9517312700355919,
+          "status": "pass"
+        },
+        {
+          "shock": 0.05,
+          "lower": 0.9506312567185302,
+          "rate": 0.9510836202292858,
+          "upper": 0.9515330752816382,
+          "status": "pass"
+        },
+        {
+          "shock": 0.1,
+          "lower": 0.9496407197133664,
+          "rate": 0.9500928632390359,
+          "upper": 0.9505421015118696,
+          "status": "inconclusive"
+        }
+      ]
+    },
+    "severe": {
+      "conditional_shock_limit": 0.5265626796283849,
+      "grid": [
+        {
+          "shock": 0.0,
+          "lower": 0.9616289183463934,
+          "rate": 0.9620326701094699,
+          "upper": 0.9624334458718146,
+          "status": "pass"
+        },
+        {
+          "shock": 0.01,
+          "lower": 0.9614080724946782,
+          "rate": 0.96181189852927,
+          "upper": 0.9622127493505009,
+          "status": "pass"
+        },
+        {
+          "shock": 0.04,
+          "lower": 0.9607455349395329,
+          "rate": 0.96114958378867,
+          "upper": 0.9615506597865601,
+          "status": "pass"
+        },
+        {
+          "shock": 0.05,
+          "lower": 0.9605246890878177,
+          "rate": 0.96092881220847,
+          "upper": 0.9613299632652464,
+          "status": "pass"
+        },
+        {
+          "shock": 0.1,
+          "lower": 0.9594204598292421,
+          "rate": 0.95982495430747,
+          "upper": 0.9602264806586783,
+          "status": "pass"
+        }
+      ]
+    },
+    "common": {
+      "conditional_shock_limit": 0.47194942459311484,
+      "grid": [
+        {
+          "shock": 0.0,
+          "lower": 0.9603998190008839,
+          "rate": 0.960809939957506,
+          "upper": 0.9612170928196399,
+          "status": "pass"
+        },
+        {
+          "shock": 0.01,
+          "lower": 0.9601794602408356,
+          "rate": 0.9605896505191259,
+          "upper": 0.9609968734871395,
+          "status": "pass"
+        },
+        {
+          "shock": 0.04,
+          "lower": 0.9595183839606908,
+          "rate": 0.9599287822039859,
+          "upper": 0.960336215489638,
+          "status": "pass"
+        },
+        {
+          "shock": 0.05,
+          "lower": 0.9592980252006424,
+          "rate": 0.9597084927656059,
+          "upper": 0.9601159961571376,
+          "status": "pass"
+        },
+        {
+          "shock": 0.1,
+          "lower": 0.958196231400401,
+          "rate": 0.9586070455737059,
+          "upper": 0.9590148994946354,
+          "status": "pass"
+        }
+      ]
+    },
+    "expensive": {
+      "conditional_shock_limit": 0.04768961390001447,
+      "grid": [
+        {
+          "shock": 0.0,
+          "lower": 0.9508945194703425,
+          "rate": 0.95135041488073,
+          "upper": 0.9518034033004565,
+          "status": "pass"
+        },
+        {
+          "shock": 0.01,
+          "lower": 0.9507069483417069,
+          "rate": 0.95116275382328,
+          "upper": 0.9516156528876181,
+          "status": "pass"
+        },
+        {
+          "shock": 0.04,
+          "lower": 0.9501442349557998,
+          "rate": 0.95059977065093,
+          "upper": 0.9510524016491028,
+          "status": "pass"
+        },
+        {
+          "shock": 0.05,
+          "lower": 0.949956663827164,
+          "rate": 0.95041210959348,
+          "upper": 0.9508646512362644,
+          "status": "inconclusive"
+        },
+        {
+          "shock": 0.1,
+          "lower": 0.9490188081839855,
+          "rate": 0.94947380430623,
+          "upper": 0.9499258991720723,
+          "status": "below"
+        }
+      ]
+    }
+  }
+}
