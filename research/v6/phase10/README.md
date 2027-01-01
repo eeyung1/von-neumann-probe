@@ -4,6 +4,12 @@
 
 [Original counts and bounds](evidence/confirmation-results.json) · [Original manifest](evidence/confirmation-lock.json) · [Protocol](CONFIRMATION-PROTOCOL.md) · [Verification code](verify_evidence.py) · [Draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
 
+## Workshop capacity and seed mass
+
+[Capacity bounds and feedstock accounting](workshops/README.md) · [Generation tables](workshops/results.json)
+
+Fifty terminal probes require at least 101 successful builds. One serial line can complete at most 13 in the mission window. Both full schedules use 32 productive parents at G6. The reliability results assume parallel fabrication capacity. Autonomous creation and powering of that capacity remain open.
+
 ## Isolation and retry requirements
 
 [Shared-source outage limits and modular power](isolation/SHARED.md) · [Central supply and storage audit](isolation/SUPPLY.md) · [Supply results](isolation/supply.json)

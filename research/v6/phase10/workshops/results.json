@@ -1,0 +1,208 @@
+{
+  "binary": {
+    "topology": "binary",
+    "generations": [
+      {
+        "generation": 1,
+        "builds": 2,
+        "lanes": 1,
+        "new_lanes_total": 0,
+        "prior_slots": 0,
+        "prior_free_kg": 0.0,
+        "prior_free_kwh": 0.0,
+        "build_mean_kw": 15.744549999999998
+      },
+      {
+        "generation": 2,
+        "builds": 4,
+        "lanes": 2,
+        "new_lanes_total": 1,
+        "prior_slots": 2,
+        "prior_free_kg": 2.3,
+        "prior_free_kwh": 1173.08,
+        "build_mean_kw": 31.489099999999997
+      },
+      {
+        "generation": 3,
+        "builds": 8,
+        "lanes": 4,
+        "new_lanes_total": 3,
+        "prior_slots": 6,
+        "prior_free_kg": 11.5,
+        "prior_free_kwh": 5599.24,
+        "build_mean_kw": 62.978199999999994
+      },
+      {
+        "generation": 4,
+        "builds": 16,
+        "lanes": 8,
+        "new_lanes_total": 7,
+        "prior_slots": 14,
+        "prior_free_kg": 29.9,
+        "prior_free_kwh": 14451.56,
+        "build_mean_kw": 125.95639999999999
+      },
+      {
+        "generation": 5,
+        "builds": 32,
+        "lanes": 16,
+        "new_lanes_total": 15,
+        "prior_slots": 30,
+        "prior_free_kg": 66.7,
+        "prior_free_kwh": 32156.2,
+        "build_mean_kw": 251.91279999999998
+      },
+      {
+        "generation": 6,
+        "builds": 64,
+        "lanes": 32,
+        "new_lanes_total": 31,
+        "prior_slots": 62,
+        "prior_free_kg": 140.3,
+        "prior_free_kwh": 67565.48,
+        "build_mean_kw": 503.82559999999995
+      }
+    ],
+    "build_slots": 126,
+    "allocated_kg": 12312.5,
+    "one_slot_stock_example": {
+      "demand_kg": 12312.5,
+      "extracted_kg": 13569.444444444443,
+      "waste_kg": 1356.9444444444441,
+      "unused_kg": 0.0
+    },
+    "allocated_kwh": 2381615.96,
+    "fixed_parallel_lanes": 32,
+    "new_reusable_lanes": 31,
+    "new_dedicated_lanes": 62,
+    "max_kg_per_added_lane": 2.3,
+    "max_kwh_per_added_lane": 1173.08,
+    "target_floor": {
+      "successes": [
+        2,
+        4,
+        7,
+        13,
+        25,
+        50
+      ],
+      "builds": 101,
+      "hours_per_build": 1082.0,
+      "energy_per_build_kwh": 18858.46,
+      "build_kwh": 1904704.46,
+      "mission_mean_kw": 132.27114305555554,
+      "terminal_window_h": 2400.0,
+      "terminal_mean_kw": 392.88458333333335,
+      "terminal_lanes": 25,
+      "one_lane_build_limit": 13,
+      "one_lane_terminal_ceiling": 5,
+      "single_supply_kwh": 360000.0,
+      "one_supply_build_limit": 19,
+      "one_supply_terminal_ceiling": 8,
+      "max_g6_from_one_supply_without_storage": 3
+    }
+  },
+  "three": {
+    "topology": "three",
+    "generations": [
+      {
+        "generation": 1,
+        "builds": 3,
+        "lanes": 1,
+        "new_lanes_total": 0,
+        "prior_slots": 0,
+        "prior_free_kg": 0.0,
+        "prior_free_kwh": 0.0,
+        "build_mean_kw": 17.056595833333333
+      },
+      {
+        "generation": 2,
+        "builds": 6,
+        "lanes": 3,
+        "new_lanes_total": 2,
+        "prior_slots": 3,
+        "prior_free_kg": 4.6,
+        "prior_free_kwh": 2279.62,
+        "build_mean_kw": 51.1697875
+      },
+      {
+        "generation": 3,
+        "builds": 8,
+        "lanes": 6,
+        "new_lanes_total": 5,
+        "prior_slots": 9,
+        "prior_free_kg": 18.4,
+        "prior_free_kwh": 8918.86,
+        "build_mean_kw": 68.22638333333333
+      },
+      {
+        "generation": 4,
+        "builds": 16,
+        "lanes": 8,
+        "new_lanes_total": 7,
+        "prior_slots": 17,
+        "prior_free_kg": 36.8,
+        "prior_free_kwh": 17771.18,
+        "build_mean_kw": 136.45276666666666
+      },
+      {
+        "generation": 5,
+        "builds": 32,
+        "lanes": 16,
+        "new_lanes_total": 15,
+        "prior_slots": 33,
+        "prior_free_kg": 73.6,
+        "prior_free_kwh": 35475.82,
+        "build_mean_kw": 272.9055333333333
+      },
+      {
+        "generation": 6,
+        "builds": 61,
+        "lanes": 32,
+        "new_lanes_total": 31,
+        "prior_slots": 65,
+        "prior_free_kg": 147.2,
+        "prior_free_kwh": 70885.1,
+        "build_mean_kw": 520.2261729166668
+      }
+    ],
+    "build_slots": 126,
+    "allocated_kg": 12312.5,
+    "one_slot_stock_example": {
+      "demand_kg": 12312.5,
+      "extracted_kg": 13569.444444444443,
+      "waste_kg": 1356.9444444444441,
+      "unused_kg": 0.0
+    },
+    "allocated_kwh": 2381615.96,
+    "fixed_parallel_lanes": 32,
+    "new_reusable_lanes": 31,
+    "new_dedicated_lanes": 65,
+    "max_kg_per_added_lane": 2.3,
+    "max_kwh_per_added_lane": 1139.81,
+    "target_floor": {
+      "successes": [
+        2,
+        4,
+        7,
+        13,
+        25,
+        50
+      ],
+      "builds": 101,
+      "hours_per_build": 1082.0,
+      "energy_per_build_kwh": 18858.46,
+      "build_kwh": 1904704.46,
+      "mission_mean_kw": 132.27114305555554,
+      "terminal_window_h": 2215.3846153846152,
+      "terminal_mean_kw": 425.6249652777778,
+      "terminal_lanes": 25,
+      "one_lane_build_limit": 13,
+      "one_lane_terminal_ceiling": 5,
+      "single_supply_kwh": 360000.0,
+      "one_supply_build_limit": 19,
+      "one_supply_terminal_ceiling": 8,
+      "max_g6_from_one_supply_without_storage": 2
+    }
+  }
+}
