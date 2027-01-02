@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 [V5](research/v5/DEVELOPMENT.md) studies when to spend scarce resources on prevention or repair. [V6](research/v6/phase17/README.md) adds shared faults, production capacity and recovery timing. All reliability figures are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 Phase 20 · Production confirmation
+## V6 Phase 21 · Generation-specific production stress
+
+[Results and replay](research/v6/phase21/README.md) · [Frozen protocol](research/v6/phase21/PROTOCOL.md) · [All 2,520 comparisons](research/v6/phase21/grid.csv) · [Draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
+
+Uniform delivery of 75% of the planned G1–G4 improvement passed all 210 cases at both tested G6 penalties. With the same average response but no added protection at G2, the worst upper bound fell below 95% at both penalties. Measuring G2 production separately is the first priority for physical review.
+
+### Phase 20 · Production confirmation
 
 [Results and replay](research/v6/phase20/README.md) · [Frozen protocol](research/v6/phase20/PROTOCOL.md) · [All 1,470 comparisons](research/v6/phase20/grid.csv) · [Draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
 
