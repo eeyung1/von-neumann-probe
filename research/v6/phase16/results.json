@@ -1,0 +1,812 @@
+{
+  "plan": {
+    "phase": 16,
+    "seed": 61601,
+    "n": 250000,
+    "block": 2500,
+    "alpha": 0.05,
+    "success": 0.92,
+    "wh": 4000,
+    "shared_loss": 0.001,
+    "rules": [
+      "control",
+      "founder",
+      "modules",
+      "immediate"
+    ]
+  },
+  "tail": 0.0003125,
+  "module_peak_kwh": 262.0,
+  "results": {
+    "nominal": {
+      "control": {
+        "peak_wh": 66000,
+        "attempts": 0,
+        "restored": 0,
+        "counts": {
+          "two": {
+            "ok": 238550,
+            "wins": 0,
+            "losses": 0
+          },
+          "one": {
+            "ok": 236583,
+            "wins": 0,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 238550,
+            "wins": 0,
+            "losses": 0
+          },
+          "island": {
+            "ok": 238550,
+            "wins": 0,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9541975733328873,
+          "lower": 0.9527505804544467,
+          "upper": 0.9556149544326545
+        },
+        "joint": {
+          "rate": 0.9494361179047506,
+          "lower": 0.947996345535236,
+          "upper": 0.9508464262586632,
+          "status": "inconclusive"
+        },
+        "gain_cap": 2.8359905193342527e-05
+      },
+      "founder": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 238565,
+            "wins": 16,
+            "losses": 1
+          },
+          "one": {
+            "ok": 236582,
+            "wins": 10,
+            "losses": 11
+          },
+          "mixed": {
+            "ok": 238565,
+            "wins": 16,
+            "losses": 1
+          },
+          "island": {
+            "ok": 238565,
+            "wins": 16,
+            "losses": 1
+          }
+        },
+        "conditional": {
+          "rate": 0.9542575535938563,
+          "lower": 0.9528114505423114,
+          "upper": 0.9556740409196552
+        },
+        "joint": {
+          "rate": 0.9494957988636178,
+          "lower": 0.9480569118807539,
+          "upper": 0.9509052179035031,
+          "status": "inconclusive"
+        },
+        "gain_cap": 0.00013184971551782887
+      },
+      "modules": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 238566,
+            "wins": 16,
+            "losses": 0
+          },
+          "one": {
+            "ok": 236599,
+            "wins": 16,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 238566,
+            "wins": 16,
+            "losses": 0
+          },
+          "island": {
+            "ok": 238566,
+            "wins": 16,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9542615733328873,
+          "lower": 0.9528155299117753,
+          "upper": 0.9556780007637296
+        },
+        "joint": {
+          "rate": 0.9494997985441108,
+          "lower": 0.9480609708941234,
+          "upper": 0.950909157987916,
+          "status": "inconclusive"
+        },
+        "gain_cap": 0.00013184971551782887
+      },
+      "immediate": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 238568,
+            "wins": 18,
+            "losses": 0
+          },
+          "one": {
+            "ok": 236601,
+            "wins": 18,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 238568,
+            "wins": 18,
+            "losses": 0
+          },
+          "island": {
+            "ok": 238568,
+            "wins": 18,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9542695733328873,
+          "lower": 0.9528236486479186,
+          "upper": 0.9556858815011302
+        },
+        "joint": {
+          "rate": 0.9495077586240309,
+          "lower": 0.9480690491176922,
+          "upper": 0.9509169994003582,
+          "status": "inconclusive"
+        },
+        "gain_cap": 0.00014280997588422828
+      }
+    },
+    "degraded": {
+      "control": {
+        "peak_wh": 66000,
+        "attempts": 0,
+        "restored": 0,
+        "counts": {
+          "two": {
+            "ok": 238400,
+            "wins": 0,
+            "losses": 0
+          },
+          "one": {
+            "ok": 236314,
+            "wins": 0,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 238400,
+            "wins": 0,
+            "losses": 0
+          },
+          "island": {
+            "ok": 238400,
+            "wins": 0,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9524502190452958,
+          "lower": 0.950995975813275,
+          "upper": 0.9538749258670114
+        },
+        "joint": {
+          "rate": 0.9476974829325189,
+          "lower": 0.946250496388761,
+          "upper": 0.9491150804529542,
+          "status": "below"
+        },
+        "gain_cap": 2.8359905193342527e-05
+      },
+      "founder": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 238416,
+            "wins": 17,
+            "losses": 1
+          },
+          "one": {
+            "ok": 236319,
+            "wins": 11,
+            "losses": 6
+          },
+          "mixed": {
+            "ok": 238416,
+            "wins": 17,
+            "losses": 1
+          },
+          "island": {
+            "ok": 238416,
+            "wins": 17,
+            "losses": 1
+          }
+        },
+        "conditional": {
+          "rate": 0.952514083013715,
+          "lower": 0.951060780097197,
+          "upper": 0.9539378453181511
+        },
+        "joint": {
+          "rate": 0.9477610282190974,
+          "lower": 0.9463149772986585,
+          "upper": 0.9491776859354037,
+          "status": "below"
+        },
+        "gain_cap": 0.0001373504084893895
+      },
+      "modules": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 238417,
+            "wins": 17,
+            "losses": 0
+          },
+          "one": {
+            "ok": 236329,
+            "wins": 15,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 238417,
+            "wins": 17,
+            "losses": 0
+          },
+          "island": {
+            "ok": 238417,
+            "wins": 17,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9525181270214468,
+          "lower": 0.9510648836012793,
+          "upper": 0.9539418295634713
+        },
+        "joint": {
+          "rate": 0.9477650520471902,
+          "lower": 0.9463190603262145,
+          "upper": 0.9491816502993,
+          "status": "below"
+        },
+        "gain_cap": 0.0001373504084893895
+      },
+      "immediate": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 238419,
+            "wins": 19,
+            "losses": 0
+          },
+          "one": {
+            "ok": 236331,
+            "wins": 17,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 238419,
+            "wins": 19,
+            "losses": 0
+          },
+          "island": {
+            "ok": 238419,
+            "wins": 19,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9525261174704897,
+          "lower": 0.951072991748132,
+          "upper": 0.9539497017889861
+        },
+        "joint": {
+          "rate": 0.9477730026238125,
+          "lower": 0.9463271280133333,
+          "upper": 0.9491894832423309,
+          "status": "below"
+        },
+        "gain_cap": 0.0001482316291189223
+      }
+    },
+    "severe": {
+      "control": {
+        "peak_wh": 66000,
+        "attempts": 0,
+        "restored": 0,
+        "counts": {
+          "two": {
+            "ok": 240760,
+            "wins": 0,
+            "losses": 0
+          },
+          "one": {
+            "ok": 238614,
+            "wins": 0,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 240760,
+            "wins": 0,
+            "losses": 0
+          },
+          "island": {
+            "ok": 240760,
+            "wins": 0,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9618562542992896,
+          "lower": 0.9605494933332375,
+          "upper": 0.9631328588284853
+        },
+        "joint": {
+          "rate": 0.9570565819765819,
+          "lower": 0.9557563417608115,
+          "upper": 0.9583268162364172,
+          "status": "pass"
+        },
+        "gain_cap": 2.8359905193342527e-05
+      },
+      "founder": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 240775,
+            "wins": 16,
+            "losses": 1
+          },
+          "one": {
+            "ok": 238619,
+            "wins": 10,
+            "losses": 5
+          },
+          "mixed": {
+            "ok": 240775,
+            "wins": 16,
+            "losses": 1
+          },
+          "island": {
+            "ok": 240775,
+            "wins": 16,
+            "losses": 1
+          }
+        },
+        "conditional": {
+          "rate": 0.9619160242259148,
+          "lower": 0.9606102650744426,
+          "upper": 0.9631916229914482
+        },
+        "joint": {
+          "rate": 0.9571160536506759,
+          "lower": 0.9558168102504205,
+          "upper": 0.9583852871656197,
+          "status": "pass"
+        },
+        "gain_cap": 0.00013184971551782887
+      },
+      "modules": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 240776,
+            "wins": 16,
+            "losses": 0
+          },
+          "one": {
+            "ok": 238627,
+            "wins": 13,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 240776,
+            "wins": 16,
+            "losses": 0
+          },
+          "island": {
+            "ok": 240776,
+            "wins": 16,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9619201303592736,
+          "lower": 0.9606144398359969,
+          "upper": 0.9631956602253399
+        },
+        "joint": {
+          "rate": 0.9571201392943882,
+          "lower": 0.9558209641798731,
+          "upper": 0.9583893042536739,
+          "status": "pass"
+        },
+        "gain_cap": 0.00013184971551782887
+      },
+      "immediate": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 240778,
+            "wins": 18,
+            "losses": 0
+          },
+          "one": {
+            "ok": 238629,
+            "wins": 15,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 240778,
+            "wins": 18,
+            "losses": 0
+          },
+          "island": {
+            "ok": 240778,
+            "wins": 18,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9619281208083165,
+          "lower": 0.9606225642520767,
+          "upper": 0.9632035161793991
+        },
+        "joint": {
+          "rate": 0.9571280898710105,
+          "lower": 0.9558290480550353,
+          "upper": 0.9583971210064438,
+          "status": "pass"
+        },
+        "gain_cap": 0.00014280997588422828
+      }
+    },
+    "common": {
+      "control": {
+        "peak_wh": 66000,
+        "attempts": 0,
+        "restored": 0,
+        "counts": {
+          "two": {
+            "ok": 240452,
+            "wins": 0,
+            "losses": 0
+          },
+          "one": {
+            "ok": 238357,
+            "wins": 0,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 240452,
+            "wins": 0,
+            "losses": 0
+          },
+          "island": {
+            "ok": 240452,
+            "wins": 0,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9606265331967885,
+          "lower": 0.9592993642473563,
+          "upper": 0.9619236269279792
+        },
+        "joint": {
+          "rate": 0.9558329971946734,
+          "lower": 0.9545124508315639,
+          "upper": 0.9571236184151809,
+          "status": "pass"
+        },
+        "gain_cap": 2.8359905193342527e-05
+      },
+      "founder": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 240466,
+            "wins": 15,
+            "losses": 1
+          },
+          "one": {
+            "ok": 238357,
+            "wins": 9,
+            "losses": 9
+          },
+          "mixed": {
+            "ok": 240466,
+            "wins": 15,
+            "losses": 1
+          },
+          "island": {
+            "ok": 240466,
+            "wins": 15,
+            "losses": 1
+          }
+        },
+        "conditional": {
+          "rate": 0.9606822445224141,
+          "lower": 0.9593559923850274,
+          "upper": 0.9619784177631946
+        },
+        "joint": {
+          "rate": 0.9558884305202273,
+          "lower": 0.9545687963942621,
+          "upper": 0.957178135843581,
+          "status": "pass"
+        },
+        "gain_cap": 0.00012630420399828424
+      },
+      "modules": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 240467,
+            "wins": 15,
+            "losses": 0
+          },
+          "one": {
+            "ok": 238368,
+            "wins": 11,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 240467,
+            "wins": 15,
+            "losses": 0
+          },
+          "island": {
+            "ok": 240467,
+            "wins": 15,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9606863981881316,
+          "lower": 0.9593602141267695,
+          "upper": 0.9619825030786768
+        },
+        "joint": {
+          "rate": 0.9558925634591113,
+          "lower": 0.9545729970694706,
+          "upper": 0.9571822007732982,
+          "status": "pass"
+        },
+        "gain_cap": 0.00012630420399828424
+      },
+      "immediate": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 240469,
+            "wins": 17,
+            "losses": 0
+          },
+          "one": {
+            "ok": 238370,
+            "wins": 13,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 240469,
+            "wins": 17,
+            "losses": 0
+          },
+          "island": {
+            "ok": 240469,
+            "wins": 17,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9606943886371743,
+          "lower": 0.9593683360843411,
+          "upper": 0.9619903614916153
+        },
+        "joint": {
+          "rate": 0.9559005140357334,
+          "lower": 0.9545810784983928,
+          "upper": 0.9571900199726775,
+          "status": "pass"
+        },
+        "gain_cap": 0.0001373504084893895
+      }
+    },
+    "expensive": {
+      "control": {
+        "peak_wh": 66000,
+        "attempts": 0,
+        "restored": 0,
+        "counts": {
+          "two": {
+            "ok": 238001,
+            "wins": 0,
+            "losses": 0
+          },
+          "one": {
+            "ok": 238001,
+            "wins": 0,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 238001,
+            "wins": 0,
+            "losses": 0
+          },
+          "island": {
+            "ok": 238001,
+            "wins": 0,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9508674313253375,
+          "lower": 0.9493901139249276,
+          "upper": 0.9523153164235596
+        },
+        "joint": {
+          "rate": 0.9461225933391031,
+          "lower": 0.9446526477672871,
+          "upper": 0.9475632534762135,
+          "status": "below"
+        },
+        "gain_cap": 2.8359905193342527e-05
+      },
+      "founder": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 238009,
+            "wins": 9,
+            "losses": 1
+          },
+          "one": {
+            "ok": 238009,
+            "wins": 9,
+            "losses": 1
+          },
+          "mixed": {
+            "ok": 238009,
+            "wins": 9,
+            "losses": 1
+          },
+          "island": {
+            "ok": 238009,
+            "wins": 9,
+            "losses": 1
+          }
+        },
+        "conditional": {
+          "rate": 0.9508993931215088,
+          "lower": 0.9494225370896006,
+          "upper": 0.9523468147494774
+        },
+        "joint": {
+          "rate": 0.9461543956455921,
+          "lower": 0.9446849091400442,
+          "upper": 0.9475945946251702,
+          "status": "below"
+        },
+        "gain_cap": 9.178636986195698e-05
+      },
+      "modules": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 238010,
+            "wins": 9,
+            "losses": 0
+          },
+          "one": {
+            "ok": 238010,
+            "wins": 9,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 238010,
+            "wins": 9,
+            "losses": 0
+          },
+          "island": {
+            "ok": 238010,
+            "wins": 9,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9509033883460303,
+          "lower": 0.9494265899977835,
+          "upper": 0.9523507520276169
+        },
+        "joint": {
+          "rate": 0.9461583709339033,
+          "lower": 0.9446889418241748,
+          "upper": 0.9475985122562524,
+          "status": "below"
+        },
+        "gain_cap": 9.178636986195698e-05
+      },
+      "immediate": {
+        "peak_wh": 66000,
+        "attempts": 12144,
+        "restored": 11134,
+        "counts": {
+          "two": {
+            "ok": 238012,
+            "wins": 11,
+            "losses": 0
+          },
+          "one": {
+            "ok": 238012,
+            "wins": 11,
+            "losses": 0
+          },
+          "mixed": {
+            "ok": 238012,
+            "wins": 11,
+            "losses": 0
+          },
+          "island": {
+            "ok": 238012,
+            "wins": 11,
+            "losses": 0
+          }
+        },
+        "conditional": {
+          "rate": 0.9509113787950733,
+          "lower": 0.9494346958225522,
+          "upper": 0.9523586265754916
+        },
+        "joint": {
+          "rate": 0.9461663215105257,
+          "lower": 0.944697007200797,
+          "upper": 0.9476063475100546,
+          "status": "below"
+        },
+        "gain_cap": 0.00010357618115441891
+      }
+    }
+  }
+}

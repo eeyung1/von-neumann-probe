@@ -1,0 +1,25 @@
+{
+  "id": "v6-phase-2",
+  "base": "d63311c4171b9d5ed80ab3caa7fc8e2318f86bb0",
+  "synthetic": true,
+  "seed": 60321,
+  "missions": 200000,
+  "block": 2000,
+  "environments": {
+    "fresh": ["all", 0],
+    "moderate": ["all", 0.5],
+    "strong": ["all", 0.9],
+    "locked": ["all", 1],
+    "reference_memory": ["references", 0.9]
+  },
+  "voters": 5,
+  "reserve": "none",
+  "g3_owners": [0, 1, 2, 3, 4, 5, 0, 1],
+  "setup_effort": [0, 3, 6, 9],
+  "transfer_scale": [0, 1, 1.5, 2],
+  "transfer_kg": 0.65,
+  "transfer_kwh": 300,
+  "transfer_kw": 20,
+  "handoff_max_h": 12,
+  "family_alpha": 0.05
+}

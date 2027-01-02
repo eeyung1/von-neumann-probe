@@ -1,0 +1,12 @@
+{
+  "id": "v6-phase-9",
+  "base": "8c975b578e9b252d3901b3755ccfff0be8b497eb",
+  "synthetic": true,
+  "stress_seed": 60901,
+  "n": 1000000,
+  "block": 2500,
+  "target": 0.95,
+  "alpha": 0.05,
+  "dependence_mix": [0, 0.05, 0.1, 0.25, 0.5, 1],
+  "extra_blackout": [0, 0.001, 0.0025, 0.005, 0.01, 0.02]
+}

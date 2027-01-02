@@ -1,0 +1,20 @@
+{
+  "id": "v6-phase-4",
+  "base": "fce361b883491d137b50f0308e4793bdfcfb3fb6",
+  "synthetic": true,
+  "screen_seed": 60401,
+  "check_seed": 60402,
+  "audit_seed": 60403,
+  "screen_n": 25000,
+  "check_n": 150000,
+  "audit_n": 300000,
+  "block": 2500,
+  "rho": 0.9,
+  "copy_probability": [0, 0.5, 1],
+  "transfer_scale": [1.5, 2.7],
+  "return_fraction": [0, 1],
+  "service_hours": [0, 2.5],
+  "return_kw": 10,
+  "service_kw": 5,
+  "alpha": 0.05
+}

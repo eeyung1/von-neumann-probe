@@ -1,0 +1,45 @@
+name: Phase 10 confirmation
+on:
+  push:
+    branches: [research/v6.0]
+    paths: ['.github/workflows/phase10-confirmation.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  confirm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Verify freeze run succeeded
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 60); do
+            state=$(gh api repos/${{ github.repository }}/actions/runs/53002450478 --jq '.status + ":" + (.conclusion // "")')
+            if [ "$state" = completed:success ]; then exit 0; fi
+            case "$state" in completed:*) exit 1;; esac
+            sleep 15
+          done
+          exit 1
+      - uses: actions/checkout@v4
+        with:
+          ref: 738705871f8e4d61dab9751cca7a87e4c1eadd90
+      - uses: actions/download-artifact@v4
+        with:
+          name: confirmation-lock
+          run-id: 53002450478
+          github-token: ${{ github.token }}
+          path: research/v6/phase10
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r research/v6/requirements.txt
+      - run: python -B research/v6/phase10/confirm.py --workers 4 > confirmation-results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase10-confirmation-results
+          path: |
+            confirmation-results.json
+            research/v6/phase10/confirmation-lock.json
+          if-no-files-found: error

@@ -1,0 +1,17 @@
+{
+  "phase": 11, "exploratory": true,
+  "seed": 61101, "n": 100000, "block": 2500, "alpha": 0.05, "target": 0.95,
+  "outage_design": [0.01, 0.01, 0.003],
+  "policies": {
+    "reference": {"initial": 32, "success": 0},
+    "ideal_1": {"initial": 1},
+    "independent_1": {"initial": 1, "success": 0.99},
+    "independent_2": {"initial": 2, "success": 0.99},
+    "batch_2": {"initial": 2, "success": 0.99, "batch": true},
+    "retention_2": {"initial": 2, "success": 0.99, "retain": 0.99},
+    "delay_2": {"initial": 2, "success": 0.99, "late": 0.10},
+    "combined_2": {"initial": 2, "success": 0.99, "retain": 0.99, "late": 0.10, "fatal": 0.001},
+    "combined_4": {"initial": 4, "success": 0.99, "retain": 0.99, "late": 0.10, "fatal": 0.001},
+    "combined_6": {"initial": 6, "success": 0.99, "retain": 0.99, "late": 0.10, "fatal": 0.001}
+  }
+}

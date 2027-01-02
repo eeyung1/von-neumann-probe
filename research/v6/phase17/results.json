@@ -1,0 +1,187 @@
+{
+  "plan": {
+    "phase": 17,
+    "seed": 61701,
+    "missions_per_scenario": 2000000,
+    "block": 2500,
+    "alpha": 0.05,
+    "target": 0.95,
+    "scenarios": [
+      "nominal",
+      "degraded",
+      "severe",
+      "common",
+      "expensive"
+    ],
+    "modes": [
+      "two",
+      "one",
+      "mixed",
+      "island"
+    ],
+    "design": [
+      0.01,
+      0.01,
+      0.003
+    ],
+    "stress": [
+      0.03,
+      0.05,
+      0.01
+    ],
+    "shock": 0.001,
+    "restart_success": 0.99,
+    "restart_hours": 1,
+    "restart_wh": 500,
+    "expensive_route": "both"
+  },
+  "manifest_sha256": "2f8bbb1b3c23ba3d83d69e49f86ffb44d90cc2126a7531887b4d9522278e09b6",
+  "tail": 0.00125,
+  "results": {
+    "nominal": {
+      "counts": {
+        "two": 1907476,
+        "one": 1891824,
+        "mixed": 1907476,
+        "island": 1907476
+      },
+      "shocks": {
+        "none": 1990181,
+        "restored": 9707,
+        "failed": 92,
+        "multiple": 20
+      },
+      "trace_sha256": "37b48c2689b51ba3d6b07ef0063db272f22d10204180cc0b2c1e2ed69d5ca08e",
+      "reserved_peak_wh": 66500,
+      "primary": {
+        "rate": 0.9537355862866262,
+        "lower": 0.9532848112864543,
+        "upper": 0.9541834427988721,
+        "status": "pass"
+      },
+      "stress": {
+        "rate": 0.953725583370138,
+        "lower": 0.9532747643019441,
+        "upper": 0.954173484014952,
+        "status": "pass"
+      },
+      "concentrated_lower": 0.9532350109866542
+    },
+    "degraded": {
+      "counts": {
+        "two": 1906212,
+        "one": 1889855,
+        "mixed": 1906212,
+        "island": 1906212
+      },
+      "shocks": {
+        "none": 1990181,
+        "restored": 9707,
+        "failed": 92,
+        "multiple": 20
+      },
+      "trace_sha256": "40651f71297ddddd4a87e668b9825e6695d48b9a1be7724b4054bfa12a38867c",
+      "reserved_peak_wh": 66500,
+      "primary": {
+        "rate": 0.9519570330841579,
+        "lower": 0.9515038569126917,
+        "upper": 0.9524072983829627,
+        "status": "pass"
+      },
+      "stress": {
+        "rate": 0.9505361716089553,
+        "lower": 0.9500835544462971,
+        "upper": 0.9509858823259452,
+        "status": "pass"
+      },
+      "concentrated_lower": 0.9514540566128916
+    },
+    "severe": {
+      "counts": {
+        "two": 1926235,
+        "one": 1909594,
+        "mixed": 1926235,
+        "island": 1926235
+      },
+      "shocks": {
+        "none": 1990181,
+        "restored": 9707,
+        "failed": 92,
+        "multiple": 20
+      },
+      "trace_sha256": "93e8db90e96984becf7633b50b934bdc5667731a7e388ee77ca17c26d533e8f0",
+      "reserved_peak_wh": 66500,
+      "primary": {
+        "rate": 0.9619347055057714,
+        "lower": 0.9615303619997222,
+        "upper": 0.9623360736788494,
+        "status": "pass"
+      },
+      "stress": {
+        "rate": 0.9604593333916109,
+        "lower": 0.9600552657295214,
+        "upper": 0.9608604305001455,
+        "status": "pass"
+      },
+      "concentrated_lower": 0.9614805616999221
+    },
+    "common": {
+      "counts": {
+        "two": 1923914,
+        "one": 1907397,
+        "mixed": 1923914,
+        "island": 1923914
+      },
+      "shocks": {
+        "none": 1990181,
+        "restored": 9707,
+        "failed": 92,
+        "multiple": 20
+      },
+      "trace_sha256": "4cc4e5c02bdafaf57127b3315f26cd35b7af8d5932f0a9f4c5038d0eabdaf5fe",
+      "reserved_peak_wh": 66500,
+      "primary": {
+        "rate": 0.9607758365753449,
+        "lower": 0.960365464546961,
+        "upper": 0.9611832407639075,
+        "status": "pass"
+      },
+      "stress": {
+        "rate": 0.9593026424400835,
+        "lower": 0.9588925623252819,
+        "upper": 0.9597097594803152,
+        "status": "pass"
+      },
+      "concentrated_lower": 0.960315664247161
+    },
+    "expensive": {
+      "counts": {
+        "two": 1914220,
+        "one": 1905272,
+        "mixed": 1914220,
+        "island": 1914220
+      },
+      "shocks": {
+        "none": 1990181,
+        "restored": 9707,
+        "failed": 92,
+        "multiple": 20
+      },
+      "trace_sha256": "bae6d7449741079e71e05158af7f9d8e033ebc22969467b9912a5bc7ab8adf18",
+      "reserved_peak_wh": 66500,
+      "primary": {
+        "rate": 0.9559496137791638,
+        "lower": 0.9555151861580898,
+        "upper": 0.9563811047471525,
+        "status": "pass"
+      },
+      "stress": {
+        "rate": 0.9545126657389479,
+        "lower": 0.9540787140010515,
+        "upper": 0.9549436853547363,
+        "status": "pass"
+      },
+      "concentrated_lower": 0.9554653858582898
+    }
+  }
+}

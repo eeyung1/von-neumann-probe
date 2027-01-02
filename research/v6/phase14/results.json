@@ -1,0 +1,988 @@
+{
+    "plan": {
+        "phase": 14,
+        "exploratory": true,
+        "seed": 61401,
+        "n": 50000,
+        "block": 2500,
+        "alpha": 0.05,
+        "fatal_per_boundary": 0.001,
+        "baseline": {
+            "cost": 2000,
+            "success": 0.99,
+            "late": 0.1,
+            "retain": 0.99,
+            "reserve_success": 1.0,
+            "reserve_late": 0.0
+        },
+        "arms": {
+            "baseline": {},
+            "reserve_only": {
+                "reserve_success": 0.995
+            },
+            "ordinary_only": {
+                "success": 0.995
+            },
+            "ordinary_instant": {
+                "success": 0.995,
+                "late": 0.0
+            },
+            "both_instant": {
+                "success": 0.995,
+                "late": 0.0,
+                "reserve_success": 0.995
+            },
+            "delayed_reserves": {
+                "success": 0.995,
+                "late": 0.0,
+                "reserve_success": 0.995,
+                "reserve_late": 1.0
+            },
+            "cheaper": {
+                "success": 0.995,
+                "late": 0.0,
+                "reserve_success": 0.995,
+                "cost": 1800
+            },
+            "perfect_starts": {
+                "success": 1.0,
+                "late": 0.0
+            },
+            "durable": {
+                "success": 0.995,
+                "late": 0.0,
+                "reserve_success": 0.995,
+                "retain": 1.0
+            }
+        }
+    },
+    "files": {
+        "research/v6/phase13/results.json": "a0918722e6ce87e3211e87570bba2b2b872eff57eb3faf2d97f8564fb2c055c9",
+        "research/v6/phase14/plan.json": "cee882e6c9b55cddef57313ff2c9d40e4e4f6445a7c66621f0b787be16561c9f",
+        "simulator/v6/phase14/__init__.py": "38a6d79a6702afc0ff5f673398cdce914e7012adccdd88cdc4f872c88ded1d47",
+        "simulator/v6/phase14/__main__.py": "f1497390731f6370f779c9f64ff99ca0eda6be4434289043df593269c3169e39",
+        "simulator/v6/phase14/engine.py": "0bf7a7ad4668be15c16169943700688797e5f09b2057644acd6808f5e7f73a72",
+        "simulator/v6/phase14/study.py": "528e758f28856393677f5ad243ef98302c081b51e1786d3a57abf5441d35d715"
+    },
+    "tail": 0.0001388888888888889,
+    "results": {
+        "baseline": {
+            "nominal": {
+                "counts": {
+                    "two": 47189,
+                    "one": 46813,
+                    "mixed": 47189,
+                    "island": 47189
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9437776806638678,
+                    "lower": 0.9399412082386793,
+                    "upper": 0.9474512497576444
+                },
+                "joint": {
+                    "rate": 0.9390682206042963,
+                    "lower": 0.935250892214855,
+                    "upper": 0.9427234585515776,
+                    "status": "below"
+                }
+            },
+            "degraded": {
+                "counts": {
+                    "two": 47161,
+                    "one": 46781,
+                    "mixed": 47161,
+                    "island": 47161
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9420836195985275,
+                    "lower": 0.9382341321834023,
+                    "upper": 0.9457706092652688
+                },
+                "joint": {
+                    "rate": 0.9373826129206041,
+                    "lower": 0.933552334486156,
+                    "upper": 0.9410512044720569,
+                    "status": "below"
+                }
+            },
+            "severe": {
+                "counts": {
+                    "two": 47654,
+                    "one": 47266,
+                    "mixed": 47654,
+                    "island": 47654
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9519114091295632,
+                    "lower": 0.9483832946790272,
+                    "upper": 0.9552733604408205
+                },
+                "joint": {
+                    "rate": 0.9471613616836512,
+                    "lower": 0.9436508525594869,
+                    "upper": 0.9505065368242626,
+                    "status": "inconclusive"
+                }
+            },
+            "common": {
+                "counts": {
+                    "two": 47590,
+                    "one": 47207,
+                    "mixed": 47590,
+                    "island": 47590
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.950633333385695,
+                    "lower": 0.9470613140296602,
+                    "upper": 0.9540396674150418
+                },
+                "joint": {
+                    "rate": 0.9458896635505193,
+                    "lower": 0.9423354686067734,
+                    "upper": 0.9492789999390133,
+                    "status": "below"
+                }
+            },
+            "expensive": {
+                "counts": {
+                    "two": 47175,
+                    "one": 47175,
+                    "mixed": 47175,
+                    "island": 47175
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9423735839927729,
+                    "lower": 0.938533069255462,
+                    "upper": 0.9460514930954859
+                },
+                "joint": {
+                    "rate": 0.9376711303896241,
+                    "lower": 0.9338497798592382,
+                    "upper": 0.9413306866891538,
+                    "status": "below"
+                }
+            }
+        },
+        "reserve_only": {
+            "nominal": {
+                "counts": {
+                    "two": 47158,
+                    "one": 46783,
+                    "mixed": 47158,
+                    "island": 47158
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.943157686832315,
+                    "lower": 0.939301980336173,
+                    "upper": 0.9468507206992403
+                },
+                "joint": {
+                    "rate": 0.9384513205481598,
+                    "lower": 0.9346148540659712,
+                    "upper": 0.9421259261391771,
+                    "status": "below"
+                }
+            },
+            "degraded": {
+                "counts": {
+                    "two": 47130,
+                    "one": 46751,
+                    "mixed": 47130,
+                    "island": 47130
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9414643868994891,
+                    "lower": 0.9375958039914496,
+                    "upper": 0.9451707024233843
+                },
+                "joint": {
+                    "rate": 0.9367664701989231,
+                    "lower": 0.9329171915582612,
+                    "upper": 0.9404542911713095,
+                    "status": "below"
+                }
+            },
+            "severe": {
+                "counts": {
+                    "two": 47620,
+                    "one": 47234,
+                    "mixed": 47620,
+                    "island": 47620
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9512323794021158,
+                    "lower": 0.9476808531523719,
+                    "upper": 0.9546179964189512
+                },
+                "joint": {
+                    "rate": 0.9464857203213307,
+                    "lower": 0.9429519162230705,
+                    "upper": 0.9498544430754128,
+                    "status": "below"
+                }
+            },
+            "common": {
+                "counts": {
+                    "two": 47555,
+                    "one": 47174,
+                    "mixed": 47555,
+                    "island": 47555
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9499343275356406,
+                    "lower": 0.9463385832431157,
+                    "upper": 0.95336464766382
+                },
+                "joint": {
+                    "rate": 0.9451941457466432,
+                    "lower": 0.9416163442540775,
+                    "upper": 0.9486073485430969,
+                    "status": "below"
+                }
+            },
+            "expensive": {
+                "counts": {
+                    "two": 47142,
+                    "one": 47142,
+                    "mixed": 47142,
+                    "island": 47142
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9417143719467367,
+                    "lower": 0.9378534709789954,
+                    "upper": 0.9454129125445098
+                },
+                "joint": {
+                    "rate": 0.9370152078182864,
+                    "lower": 0.9331735727849638,
+                    "upper": 0.9406952926615096,
+                    "status": "below"
+                }
+            }
+        },
+        "ordinary_only": {
+            "nominal": {
+                "counts": {
+                    "two": 47325,
+                    "one": 46945,
+                    "mixed": 47325,
+                    "island": 47325
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9464976559900792,
+                    "lower": 0.9427471020099297,
+                    "upper": 0.9500842937747909
+                },
+                "joint": {
+                    "rate": 0.9417746232264437,
+                    "lower": 0.9380427845481419,
+                    "upper": 0.9453433636527612,
+                    "status": "below"
+                }
+            },
+            "degraded": {
+                "counts": {
+                    "two": 47298,
+                    "one": 46912,
+                    "mixed": 47298,
+                    "island": 47298
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9448201857850071,
+                    "lower": 0.9410566202620841,
+                    "upper": 0.948420234773237
+                },
+                "joint": {
+                    "rate": 0.9401055236144613,
+                    "lower": 0.9363607383211144,
+                    "upper": 0.9436876083222574,
+                    "status": "below"
+                }
+            },
+            "severe": {
+                "counts": {
+                    "two": 47789,
+                    "one": 47394,
+                    "mixed": 47789,
+                    "island": 47789
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9546076311373435,
+                    "lower": 0.9511744740840334,
+                    "upper": 0.9578736156881483
+                },
+                "joint": {
+                    "rate": 0.949844129516664,
+                    "lower": 0.9464281039513643,
+                    "upper": 0.9530938167719167,
+                    "status": "inconclusive"
+                }
+            },
+            "common": {
+                "counts": {
+                    "two": 47724,
+                    "one": 47335,
+                    "mixed": 47724,
+                    "island": 47724
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9533096584914663,
+                    "lower": 0.9498303811564786,
+                    "upper": 0.956622249479679
+                },
+                "joint": {
+                    "rate": 0.948552633767263,
+                    "lower": 0.9450907180609521,
+                    "upper": 0.9518486948933351,
+                    "status": "inconclusive"
+                }
+            },
+            "expensive": {
+                "counts": {
+                    "two": 47302,
+                    "one": 47302,
+                    "mixed": 47302,
+                    "island": 47302
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9449105515638824,
+                    "lower": 0.9411498539021964,
+                    "upper": 0.948507699033647
+                },
+                "joint": {
+                    "rate": 0.9401954384671967,
+                    "lower": 0.9364535067244307,
+                    "upper": 0.9437746361351337,
+                    "status": "below"
+                }
+            }
+        },
+        "ordinary_instant": {
+            "nominal": {
+                "counts": {
+                    "two": 47717,
+                    "one": 47341,
+                    "mixed": 47717,
+                    "island": 47717
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9543376806638677,
+                    "lower": 0.9508502738490416,
+                    "upper": 0.9576582436461054
+                },
+                "joint": {
+                    "rate": 0.949575526098749,
+                    "lower": 0.9461055214787855,
+                    "upper": 0.9528795194385162,
+                    "status": "inconclusive"
+                }
+            },
+            "degraded": {
+                "counts": {
+                    "two": 47689,
+                    "one": 47292,
+                    "mixed": 47689,
+                    "island": 47689
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9526305516047877,
+                    "lower": 0.9491274165297743,
+                    "upper": 0.9559672545270788
+                },
+                "joint": {
+                    "rate": 0.9478769156307365,
+                    "lower": 0.9443912612347612,
+                    "upper": 0.951196968372095,
+                    "status": "inconclusive"
+                }
+            },
+            "severe": {
+                "counts": {
+                    "two": 48180,
+                    "one": 47766,
+                    "mixed": 48180,
+                    "island": 48180
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9624167898853803,
+                    "lower": 0.9592790513246676,
+                    "upper": 0.9653844192911526
+                },
+                "joint": {
+                    "rate": 0.9576143204844955,
+                    "lower": 0.9544922392705625,
+                    "upper": 0.9605671413898715,
+                    "status": "pass"
+                }
+            },
+            "common": {
+                "counts": {
+                    "two": 48117,
+                    "one": 47716,
+                    "mixed": 48117,
+                    "island": 48117
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9611593240289036,
+                    "lower": 0.9579717351269726,
+                    "upper": 0.9641772782390946
+                },
+                "joint": {
+                    "rate": 0.956363129395211,
+                    "lower": 0.9531914465937606,
+                    "upper": 0.9593660239837287,
+                    "status": "pass"
+                }
+            },
+            "expensive": {
+                "counts": {
+                    "two": 47649,
+                    "one": 47649,
+                    "mixed": 47649,
+                    "island": 47649
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9518422661085668,
+                    "lower": 0.9483117115208498,
+                    "upper": 0.9552066834425215
+                },
+                "joint": {
+                    "rate": 0.9470925636870207,
+                    "lower": 0.9435796266019842,
+                    "upper": 0.9504401925448516,
+                    "status": "inconclusive"
+                }
+            }
+        },
+        "both_instant": {
+            "nominal": {
+                "counts": {
+                    "two": 47716,
+                    "one": 47340,
+                    "mixed": 47716,
+                    "island": 47716
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9543176806638677,
+                    "lower": 0.9508295702375704,
+                    "upper": 0.9576389547443153
+                },
+                "joint": {
+                    "rate": 0.9495556258989488,
+                    "lower": 0.9460849211785425,
+                    "upper": 0.9528603267885388,
+                    "status": "inconclusive"
+                }
+            },
+            "degraded": {
+                "counts": {
+                    "two": 47688,
+                    "one": 47291,
+                    "mixed": 47688,
+                    "island": 47688
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9526105754821806,
+                    "lower": 0.9491067426503298,
+                    "upper": 0.9559479836361323
+                },
+                "joint": {
+                    "rate": 0.947857039189181,
+                    "lower": 0.9443706905181818,
+                    "upper": 0.951177793643087,
+                    "status": "inconclusive"
+                }
+            },
+            "severe": {
+                "counts": {
+                    "two": 48179,
+                    "one": 47765,
+                    "mixed": 48179,
+                    "island": 48179
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9623968137627731,
+                    "lower": 0.9592582758328347,
+                    "upper": 0.965365250080647
+                },
+                "joint": {
+                    "rate": 0.9575944440429397,
+                    "lower": 0.9544715674486415,
+                    "upper": 0.960548067833918,
+                    "status": "pass"
+                }
+            },
+            "common": {
+                "counts": {
+                    "two": 48116,
+                    "one": 47715,
+                    "mixed": 48116,
+                    "island": 48116
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9611393479062964,
+                    "lower": 0.9579509747825576,
+                    "upper": 0.9641580938699644
+                },
+                "joint": {
+                    "rate": 0.9563432529536553,
+                    "lower": 0.9531707898436718,
+                    "upper": 0.9593469353447922,
+                    "status": "pass"
+                }
+            },
+            "expensive": {
+                "counts": {
+                    "two": 47648,
+                    "one": 47648,
+                    "mixed": 47648,
+                    "island": 47648
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9518222899859596,
+                    "lower": 0.9482910444805822,
+                    "upper": 0.9551874057083976
+                },
+                "joint": {
+                    "rate": 0.947072687245465,
+                    "lower": 0.9435590626904542,
+                    "upper": 0.9504210110068135,
+                    "status": "inconclusive"
+                }
+            }
+        },
+        "delayed_reserves": {
+            "nominal": {
+                "counts": {
+                    "two": 47005,
+                    "one": 46634,
+                    "mixed": 47005,
+                    "island": 47005
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9400977115061037,
+                    "lower": 0.9361488816012417,
+                    "upper": 0.9438850065630108
+                },
+                "joint": {
+                    "rate": 0.9354066145294107,
+                    "lower": 0.9314774893252424,
+                    "upper": 0.9391750109461298,
+                    "status": "below"
+                }
+            },
+            "degraded": {
+                "counts": {
+                    "two": 46977,
+                    "one": 46585,
+                    "mixed": 46977,
+                    "island": 46977
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9384076878174077,
+                    "lower": 0.9344466252265622,
+                    "upper": 0.9422076193365735
+                },
+                "joint": {
+                    "rate": 0.933725024075813,
+                    "lower": 0.9297837272268867,
+                    "upper": 0.9375059938987179,
+                    "status": "below"
+                }
+            },
+            "severe": {
+                "counts": {
+                    "two": 47461,
+                    "one": 47050,
+                    "mixed": 47461,
+                    "island": 47461
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9480541953926263,
+                    "lower": 0.9443956164125296,
+                    "upper": 0.95154805212265
+                },
+                "joint": {
+                    "rate": 0.9433233954818144,
+                    "lower": 0.9396830728473959,
+                    "upper": 0.9467998178318343,
+                    "status": "below"
+                }
+            },
+            "common": {
+                "counts": {
+                    "two": 47399,
+                    "one": 47002,
+                    "mixed": 47399,
+                    "island": 47399
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.946816784879355,
+                    "lower": 0.9431175888815686,
+                    "upper": 0.9503517201954933
+                },
+                "joint": {
+                    "rate": 0.9420921596593722,
+                    "lower": 0.9384114226865884,
+                    "upper": 0.9456094556129514,
+                    "status": "below"
+                }
+            },
+            "expensive": {
+                "counts": {
+                    "two": 46935,
+                    "one": 46935,
+                    "mixed": 46935,
+                    "island": 46935
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9375793145670546,
+                    "lower": 0.9335936697961612,
+                    "upper": 0.9414041359923345
+                },
+                "joint": {
+                    "rate": 0.9329007844162588,
+                    "lower": 0.9289350280526087,
+                    "upper": 0.9367065199443975,
+                    "status": "below"
+                }
+            }
+        },
+        "cheaper": {
+            "nominal": {
+                "counts": {
+                    "two": 47716,
+                    "one": 47343,
+                    "mixed": 47716,
+                    "island": 47716
+                },
+                "peak_wh": 63000,
+                "conditional": {
+                    "rate": 0.9543176991692092,
+                    "lower": 0.9508295893384177,
+                    "upper": 0.9576389726472544
+                },
+                "joint": {
+                    "rate": 0.9495556443119485,
+                    "lower": 0.9460849401840763,
+                    "upper": 0.9528603446021421,
+                    "status": "inconclusive"
+                }
+            },
+            "degraded": {
+                "counts": {
+                    "two": 47688,
+                    "one": 47295,
+                    "mixed": 47688,
+                    "island": 47688
+                },
+                "peak_wh": 63000,
+                "conditional": {
+                    "rate": 0.9526106838893148,
+                    "lower": 0.9491068545087037,
+                    "upper": 0.9559480885516448
+                },
+                "joint": {
+                    "rate": 0.9478571470553624,
+                    "lower": 0.9443708018183813,
+                    "upper": 0.95117789803507,
+                    "status": "inconclusive"
+                }
+            },
+            "severe": {
+                "counts": {
+                    "two": 48179,
+                    "one": 47768,
+                    "mixed": 48179,
+                    "island": 48179
+                },
+                "peak_wh": 63000,
+                "conditional": {
+                    "rate": 0.9623970514245672,
+                    "lower": 0.9592585219636751,
+                    "upper": 0.965365479184364
+                },
+                "joint": {
+                    "rate": 0.9575946805187991,
+                    "lower": 0.9544718123512865,
+                    "upper": 0.9605482957944051,
+                    "status": "pass"
+                }
+            },
+            "common": {
+                "counts": {
+                    "two": 48116,
+                    "one": 47717,
+                    "mixed": 48116,
+                    "island": 48116
+                },
+                "peak_wh": 63000,
+                "conditional": {
+                    "rate": 0.9611395063474926,
+                    "lower": 0.957951138797246,
+                    "upper": 0.9641582466783581
+                },
+                "joint": {
+                    "rate": 0.9563434106042282,
+                    "lower": 0.9531709530399252,
+                    "upper": 0.9593470873906705,
+                    "status": "pass"
+                }
+            },
+            "expensive": {
+                "counts": {
+                    "two": 47648,
+                    "one": 47648,
+                    "mixed": 47648,
+                    "island": 47648
+                },
+                "peak_wh": 63000,
+                "conditional": {
+                    "rate": 0.9518222899859596,
+                    "lower": 0.9482910444805822,
+                    "upper": 0.9551874057083976
+                },
+                "joint": {
+                    "rate": 0.947072687245465,
+                    "lower": 0.9435590626904542,
+                    "upper": 0.9504210110068135,
+                    "status": "inconclusive"
+                }
+            }
+        },
+        "perfect_starts": {
+            "nominal": {
+                "counts": {
+                    "two": 47721,
+                    "one": 47345,
+                    "mixed": 47721,
+                    "island": 47721
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9544176806638679,
+                    "lower": 0.9509330900815386,
+                    "upper": 0.9577353974655856
+                },
+                "joint": {
+                    "rate": 0.9496551268979495,
+                    "lower": 0.9461879244574546,
+                    "upper": 0.952956288259666,
+                    "status": "inconclusive"
+                }
+            },
+            "degraded": {
+                "counts": {
+                    "two": 47693,
+                    "one": 47295,
+                    "mixed": 47693,
+                    "island": 47693
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.952710428993433,
+                    "lower": 0.9492100858358032,
+                    "upper": 0.9560443101080955
+                },
+                "joint": {
+                    "rate": 0.947956394430414,
+                    "lower": 0.9444735180201268,
+                    "upper": 0.9512736394449923,
+                    "status": "inconclusive"
+                }
+            },
+            "severe": {
+                "counts": {
+                    "two": 48183,
+                    "one": 47769,
+                    "mixed": 48183,
+                    "island": 48183
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9624767182532017,
+                    "lower": 0.9593413792808883,
+                    "upper": 0.9654419254408325
+                },
+                "joint": {
+                    "rate": 0.9576739498091624,
+                    "lower": 0.9545542562096586,
+                    "upper": 0.9606243605832898,
+                    "status": "pass"
+                }
+            },
+            "common": {
+                "counts": {
+                    "two": 48120,
+                    "one": 47719,
+                    "mixed": 48120,
+                    "island": 48120
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9612192523967251,
+                    "lower": 0.9580340175701163,
+                    "upper": 0.9642348299355615
+                },
+                "joint": {
+                    "rate": 0.956422758719878,
+                    "lower": 0.9532534182468905,
+                    "upper": 0.959423288496655,
+                    "status": "pass"
+                }
+            },
+            "expensive": {
+                "counts": {
+                    "two": 47651,
+                    "one": 47651,
+                    "mixed": 47651,
+                    "island": 47651
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9518822183537812,
+                    "lower": 0.9483530461145945,
+                    "upper": 0.9552452383972652
+                },
+                "joint": {
+                    "rate": 0.9471323165701321,
+                    "lower": 0.943620754935693,
+                    "upper": 0.9504785551099857,
+                    "status": "inconclusive"
+                }
+            }
+        },
+        "durable": {
+            "nominal": {
+                "counts": {
+                    "two": 47724,
+                    "one": 47349,
+                    "mixed": 47724,
+                    "island": 47724
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9544776868323149,
+                    "lower": 0.9509952105022482,
+                    "upper": 0.9577932669173262
+                },
+                "joint": {
+                    "rate": 0.9497148336350163,
+                    "lower": 0.946249734896644,
+                    "upper": 0.9530138689422641,
+                    "status": "inconclusive"
+                }
+            },
+            "degraded": {
+                "counts": {
+                    "two": 47696,
+                    "one": 47302,
+                    "mixed": 47696,
+                    "island": 47696
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9527704657683886,
+                    "lower": 0.9492722224962796,
+                    "upper": 0.9561022245308013
+                },
+                "joint": {
+                    "rate": 0.9480161316212626,
+                    "lower": 0.9445353446180463,
+                    "upper": 0.9513312648741499,
+                    "status": "inconclusive"
+                }
+            },
+            "severe": {
+                "counts": {
+                    "two": 48186,
+                    "one": 47774,
+                    "mixed": 48186,
+                    "island": 48186
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9625368050622193,
+                    "lower": 0.9594038735590389,
+                    "upper": 0.9654995820899369
+                },
+                "joint": {
+                    "rate": 0.9577337367844024,
+                    "lower": 0.9546164386407366,
+                    "upper": 0.9606817295251389,
+                    "status": "pass"
+                }
+            },
+            "common": {
+                "counts": {
+                    "two": 48123,
+                    "one": 47723,
+                    "mixed": 48123,
+                    "island": 48123
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9612792599851447,
+                    "lower": 0.9580963841438354,
+                    "upper": 0.964292455911448
+                },
+                "joint": {
+                    "rate": 0.9564824668698317,
+                    "lower": 0.9533154736107833,
+                    "upper": 0.9594806269183458,
+                    "status": "pass"
+                }
+            },
+            "expensive": {
+                "counts": {
+                    "two": 47652,
+                    "one": 47652,
+                    "mixed": 47652,
+                    "island": 47652
+                },
+                "peak_wh": 66000,
+                "conditional": {
+                    "rate": 0.9519021944763884,
+                    "lower": 0.9483737136682792,
+                    "upper": 0.9552645156176717
+                },
+                "joint": {
+                    "rate": 0.9471521930116878,
+                    "lower": 0.9436413193580783,
+                    "upper": 0.9504977361368697,
+                    "status": "inconclusive"
+                }
+            }
+        }
+    }
+}

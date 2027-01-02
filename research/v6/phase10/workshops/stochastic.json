@@ -1,0 +1,207 @@
+{
+  "measured": false,
+  "binary": {
+    "independent": {
+      "parameters": {
+        "success": 0.99
+      },
+      "initial_lines": 1,
+      "through_generation": [
+        1.0,
+        0.99,
+        0.9702989999999999,
+        0.9320653479069899,
+        0.8600583546412884,
+        0.7323033696543975
+      ],
+      "two_seed_probability": 0.9616104854047645,
+      "minimum_initial_lines_for_95": 2,
+      "probability_at_minimum": 0.9616104854047645
+    },
+    "shared_batch": {
+      "parameters": {
+        "success": 0.99,
+        "batch": true
+      },
+      "initial_lines": 1,
+      "through_generation": [
+        1.0,
+        0.99,
+        0.9801,
+        0.9702989999999999,
+        0.96059601,
+        0.9509900498999999
+      ],
+      "two_seed_probability": 0.96059601,
+      "minimum_initial_lines_for_95": 1,
+      "probability_at_minimum": 0.9509900498999999
+    },
+    "retention_loss": {
+      "parameters": {
+        "success": 0.99,
+        "retain": 0.99
+      },
+      "initial_lines": 1,
+      "through_generation": [
+        1.0,
+        0.9801,
+        0.9414801494009999,
+        0.8687458127689781,
+        0.7397003733882802,
+        0.5362682252071851
+      ],
+      "two_seed_probability": 0.8583758916312444,
+      "minimum_initial_lines_for_95": 3,
+      "probability_at_minimum": 0.9666901343206133
+    },
+    "occasional_delay": {
+      "parameters": {
+        "success": 0.99,
+        "late": 0.1
+      },
+      "initial_lines": 1,
+      "through_generation": [
+        1.0,
+        0.891,
+        0.707347971,
+        0.44580396650133486,
+        0.17707838830455608,
+        0.02793886924364437
+      ],
+      "two_seed_probability": 0.31377908630039164,
+      "minimum_initial_lines_for_95": 5,
+      "probability_at_minimum": 0.96432845679262
+    },
+    "combined": {
+      "parameters": {
+        "success": 0.99,
+        "retain": 0.99,
+        "late": 0.1,
+        "fatal": 0.001
+      },
+      "initial_lines": 1,
+      "through_generation": [
+        1.0,
+        0.88120791,
+        0.6849670371945312,
+        0.4142731199877456,
+        0.1516894694760417,
+        0.020357633843783016
+      ],
+      "two_seed_probability": 0.23767277500974454,
+      "minimum_initial_lines_for_95": 6,
+      "probability_at_minimum": 0.96422194177774
+    }
+  },
+  "flexible": {
+    "independent": {
+      "parameters": {
+        "success": 0.99
+      },
+      "initial_lines": 2,
+      "through_generation": [
+        1.0,
+        0.99,
+        0.9605960100000001,
+        0.9605921964338403,
+        0.9603984960161055,
+        0.957985953575162
+      ],
+      "two_seed_probability": 0.957985953575162,
+      "minimum_initial_lines_for_95": 2,
+      "probability_at_minimum": 0.957985953575162
+    },
+    "shared_batch": {
+      "parameters": {
+        "success": 0.99,
+        "batch": true
+      },
+      "initial_lines": 2,
+      "through_generation": [
+        1.0,
+        0.99,
+        0.9801,
+        0.9702989999999999,
+        0.96059601,
+        0.9509900498999999
+      ],
+      "two_seed_probability": 0.9509900498999999,
+      "minimum_initial_lines_for_95": 2,
+      "probability_at_minimum": 0.9509900498999999
+    },
+    "retention_loss": {
+      "parameters": {
+        "success": 0.99,
+        "retain": 0.99
+      },
+      "initial_lines": 2,
+      "through_generation": [
+        1.0,
+        0.9702989999999999,
+        0.9135172474836408,
+        0.9134132443508232,
+        0.9112201766117728,
+        0.8923569255921207
+      ],
+      "two_seed_probability": 0.8923569255921207,
+      "minimum_initial_lines_for_95": 3,
+      "probability_at_minimum": 0.9895212530850094
+    },
+    "occasional_delay": {
+      "parameters": {
+        "success": 0.99,
+        "late": 0.1
+      },
+      "initial_lines": 2,
+      "through_generation": [
+        1.0,
+        0.891,
+        0.6302470421610001,
+        0.6272491829142907,
+        0.5932678876712649,
+        0.4279577633330831
+      ],
+      "two_seed_probability": 0.4279577633330831,
+      "minimum_initial_lines_for_95": 4,
+      "probability_at_minimum": 0.9619827849111483
+    },
+    "combined": {
+      "parameters": {
+        "success": 0.99,
+        "retain": 0.99,
+        "late": 0.1,
+        "fatal": 0.001
+      },
+      "initial_lines": 2,
+      "through_generation": [
+        1.0,
+        0.8723958309,
+        0.5981605481005349,
+        0.5924644853437139,
+        0.5431124401138209,
+        0.3471211279584348
+      ],
+      "two_seed_probability": 0.3471211279584348,
+      "minimum_initial_lines_for_95": 5,
+      "probability_at_minimum": 0.9645622578199282
+    }
+  },
+  "unrestricted_examples": {
+    "permanent": {
+      "mean_offspring": 1.99,
+      "lineage_extinction": 0.0,
+      "active_growth_factor": 1.99
+    },
+    "lossy": {
+      "mean_offspring": 1.98,
+      "lineage_extinction": 0.00010203040506070828,
+      "active_growth_factor": 1.98
+    },
+    "delayed": {
+      "mean_offspring": 2.0,
+      "lineage_extinction": 0.0,
+      "active_growth_factor": 1.618033988749895
+    }
+  },
+  "binary_single_seed_required_on_time": 0.998346745733359
+}

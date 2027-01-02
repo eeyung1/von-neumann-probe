@@ -1,0 +1,22 @@
+# Phase 5 protocol · Observable decisions and robustness
+
+[Parameters](phase5-plan.json) · [Phase 4 definitions](PHASE4_PROTOCOL.md)
+
+Retain Phase 4 full returns, 50% defect inheritance, 126 reservations, the 14,400-hour deadline and slot caps. Joint success requires at least 50 conforming terminals and no defective release. Repeats count missions releasing defectives in multiple generations. No external evaluation draws or physical inputs are used.
+
+## Decisions
+
+- C either shares A or B for the mission, or is independent. Before each generation a binary diagnostic reports independent or shared. Its errors are conditionally independent given that hidden class. A controller updates log odds from a 50% prior using assumed accuracy 80%. Enable C at posterior independence of at least 50%, including ties. Neither true sharing nor the true accuracy is available to the controller. Hardware and prevention charges remain even when C is off. When off, bypass its inspection and save 3.5 hours. Keep its energy reserved. Charge 0.2 effort units for monitoring.
+- Two distributed stations serve one common queue at each of G4–G6, in readiness and then workshop order. The extra station costs 0.6 prevention units. Its availability is sampled anew each generation. Failure leaves a single station. The primary and backup both depend on generation power. Clearance consumes the same per-workshop energy as in Phase 4. Assume zero repositioning time and a common dispatcher.
+- At G1 use the two observed releases, installed capacity and round-trip quote to choose binary or three-child continuation as in Phase 4. Plan against the full installed inspection time. The first two slot thresholds are identical under either continuation. Each extra effort charge is spread evenly over the first nine slots on either path.
+- At G3 retain actual parent reassignment, the carrier queue and a conservative seven-shift limit using the full inspection time. At G6 the three-child schedule has three parents without second reservations. At hour 500 after G6 opens, offer second jobs that cannot finish or lack a parent to those spares, in slot order. Require a live spare with an on-time second shift and fund the complete round trip from the second slot. Dispatch before the second shift, on one carrier. Inspection outcomes are unknown. The assignment changes the source of inherited defects. No new reservations. Prepay 0.25 effort units for the option even if unused.
+
+## Comparators and checks
+
+Screen seven policies. The fixed three-child ABC schedule has one or two stations. The Phase 4 G1 switch with ABC uses one station. With two stations the switch uses AB, ABC, dynamic C, or dynamic C plus late G6 reassignment. The last is the target. The dynamic policy without late reassignment isolates the added G6 decision. Static and adaptive policies share potential draws.
+
+Screen 36 combinations on 15,000 paired missions each. Identify each policy's largest failures plus ten times repeats, breaking ties by sorted scenario name. Independently check the union of those scenarios, all three nominal sharing levels at 1.5× and 2.5 hours, and all three operating regimes at half sharing, 1.5× and 2.5 hours. Use one million paired draws in the prespecified nominal half-sharing case and 100,000 per other check. Reuse the same check draws across scenarios. Do not pool them. Compare both outcomes for target versus Phase 4, dynamic versus fixed AB and ABC under two stations, target versus dynamic, and two versus one station under fixed three-child ABC. Allocate 0.05 across four exact binomial tails per contrast over the entire check family. All other summaries are descriptive. A negative repeat difference favors the first policy.
+
+## Exploratory station sensitivity
+
+The degraded and severe regimes vary multiple inputs. After observing their results, isolate availability on a new seed with every other input fixed to the primary setting. Force each of the eight G4–G6 backup-outage histories on the same 100,000 new missions. Within each history compare the target with the Phase 4 policy. Give the eight paired differences their own simultaneous 95% family of exact intervals. Conditional on independent per-generation outage probability p, weight history i with k outages by p^k (1−p)^(3−k). This yields cubic polynomials for the mean difference and both bounds. Find their real roots in [0,1]. Report a threshold only if each curve falls through zero once. No policy or main comparison is changed based on this experiment.

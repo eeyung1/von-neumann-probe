@@ -1,0 +1,17 @@
+{
+  "id": "v6-phase-7",
+  "base": "937a5085b8cdcb9b3e18a8db944dd8b406d3f4fc",
+  "synthetic": true,
+  "policy": "hot1_cold0_risk0.05",
+  "baseline": "hot1_cold0_risk1",
+  "confirmation_seed": 60701,
+  "stress_seed": 60702,
+  "confirmation_n": 1000000,
+  "stress_n": 250000,
+  "block": 2500,
+  "target": 0.95,
+  "family_alpha": 0.05,
+  "bias": [-0.10, 0.10],
+  "primary_outage": [0, 0.02],
+  "coupling": [0, 1]
+}

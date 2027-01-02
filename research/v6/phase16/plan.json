@@ -1,0 +1,5 @@
+{
+  "phase": 16, "seed": 61601, "n": 250000, "block": 2500, "alpha": 0.05,
+  "success": 0.92, "wh": 4000, "shared_loss": 0.001,
+  "rules": ["control", "founder", "modules", "immediate"]
+}

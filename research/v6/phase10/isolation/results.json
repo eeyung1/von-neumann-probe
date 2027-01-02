@@ -1,0 +1,79 @@
+{
+  "resources": {
+    "total_isolation_g": 50.0,
+    "equal_path_ceiling_g": 25.0,
+    "unallocated_kwh": 66.54,
+    "pack_headroom_kwh": 40.0,
+    "parallel": {
+      "latest_ready_h": 6.0,
+      "startup_peak_kw": 20,
+      "max_path_kwh": 260.0,
+      "time_ok": true,
+      "pack_ok": true,
+      "startup_power_ok": true
+    },
+    "sequential": {
+      "latest_ready_h": 12.0,
+      "startup_peak_kw": 10,
+      "max_path_kwh": 260.0,
+      "time_ok": false,
+      "pack_ok": true,
+      "startup_power_ok": true
+    },
+    "full_retry": {
+      "latest_ready_h": 12.0,
+      "startup_peak_kw": 20,
+      "max_path_kwh": 320.0,
+      "time_ok": false,
+      "pack_ok": false,
+      "startup_power_ok": true
+    },
+    "measured_hardware": false
+  },
+  "any_failure": {
+    "minimum": 0.02300000000000002,
+    "independent": 0.04547100000000004,
+    "maximum": 0.04600000000000004
+  },
+  "scenarios": {
+    "nominal": {
+      "pair_lower": 0.9534552149078057,
+      "minimum_t": 0.0,
+      "split_lower": 0.9534247924142106,
+      "pilot_quality_lower": 0.9526887550195707
+    },
+    "degraded": {
+      "pair_lower": 0.951621793723694,
+      "minimum_t": 0.9349659701056181,
+      "split_lower": 0.951591196627725,
+      "pilot_quality_lower": 0.9508831992482988
+    },
+    "severe": {
+      "pair_lower": 0.9616289183463934,
+      "minimum_t": 0.6937510531603248,
+      "split_lower": 0.9616016120780772,
+      "pilot_quality_lower": 0.9610134500473837
+    },
+    "common": {
+      "pair_lower": 0.9603998190008839,
+      "minimum_t": 0.723237558421558,
+      "split_lower": 0.9603720834896243,
+      "pilot_quality_lower": 0.9597132098111699
+    },
+    "expensive": {
+      "pair_lower": 0.9508945194703425,
+      "minimum_t": 0.9531551930499926,
+      "split_lower": 0.9508636991905021,
+      "pilot_quality_lower": 0.9500449070538431
+    }
+  },
+  "prospective_only": {
+    "path_tests": 26,
+    "tail": 0.0009615384615384616,
+    "zero_failure_n": 299,
+    "paired_trials_per_state": 4000,
+    "total_paired_trials": 52000,
+    "max_failures_per_path_state": 63,
+    "joint_pass_floor_if_t_099": 0.9930808148482925
+  }
+}

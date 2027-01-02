@@ -1,0 +1,148 @@
+{
+  "protocol": {
+    "seed": 61402,
+    "n": 500000,
+    "block": 2500,
+    "alpha": 0.05,
+    "arm": "both_instant",
+    "fatal_per_boundary": 0.001,
+    "scenarios": [
+      "nominal",
+      "degraded",
+      "severe",
+      "common",
+      "expensive"
+    ],
+    "criterion": "Lower bound at least 0.95 in all five scenarios. Any upper bound below 0.95 rules out satisfying that criterion in the model.",
+    "stopping": "Fixed 500000 new missions per scenario with one selected arm. No interim decisions."
+  },
+  "files": {
+    "target.py": "d628d3321fc7626d69bf5eae33b580fe462173b6d48ea00c25fbbe67dcc9ad5f",
+    "target.json": "d54b5c71fc1f59ebb26b7f07770f1e2e6ced74602464e7b0a65ecb4435730648",
+    "results.json": "7d1639e2cf94b52d813d7415ccf7bc8d19bc2ddc76780aa87c5c356e54222c9e"
+  },
+  "tail": 0.00125,
+  "peak_wh": 66000,
+  "results": {
+    "nominal": {
+      "counts": {
+        "two": 476716,
+        "one": 472813,
+        "mixed": 476716,
+        "island": 476716
+      },
+      "conditional": {
+        "rate": 0.9534295924550734,
+        "lower": 0.9525217983870925,
+        "upper": 0.9543257113667529
+      },
+      "joint": {
+        "rate": 0.9486719692591928,
+        "lower": 0.9477687050926846,
+        "upper": 0.9495636165285464,
+        "status": "below"
+      },
+      "fatal_limit": {
+        "rate": 0.0007204596563565868,
+        "lower": 0.0005300609860465766,
+        "upper": 0.0009081963620809486
+      }
+    },
+    "degraded": {
+      "counts": {
+        "two": 476390,
+        "one": 472259,
+        "mixed": 476390,
+        "island": 476390
+      },
+      "conditional": {
+        "rate": 0.9516313091357148,
+        "lower": 0.950718563614939,
+        "upper": 0.9525324105546721
+      },
+      "joint": {
+        "rate": 0.9468826593915717,
+        "lower": 0.9459744684800675,
+        "upper": 0.9477792643054419,
+        "status": "below"
+      },
+      "fatal_limit": {
+        "rate": 0.0003430801075079426,
+        "lower": 0.00015120793478717864,
+        "upper": 0.0005322880157273557
+      }
+    },
+    "severe": {
+      "counts": {
+        "two": 481456,
+        "one": 477258,
+        "mixed": 481456,
+        "island": 481456
+      },
+      "conditional": {
+        "rate": 0.9617291517882254,
+        "lower": 0.9609148266930835,
+        "upper": 0.9625315705195155
+      },
+      "joint": {
+        "rate": 0.9569301137083183,
+        "lower": 0.9561198521035403,
+        "upper": 0.9577285283621192,
+        "status": "pass"
+      },
+      "fatal_limit": {
+        "rate": 0.0024511668587511304,
+        "lower": 0.0022821500420128205,
+        "upper": 0.0026175445542594433
+      }
+    },
+    "common": {
+      "counts": {
+        "two": 480825,
+        "one": 476659,
+        "mixed": 480825,
+        "island": 480825
+      },
+      "conditional": {
+        "rate": 0.9604689119576273,
+        "lower": 0.9596415337291441,
+        "upper": 0.9612844166073129
+      },
+      "joint": {
+        "rate": 0.955676162487071,
+        "lower": 0.9548529128842176,
+        "upper": 0.9564875977604037,
+        "status": "pass"
+      },
+      "fatal_limit": {
+        "rate": 0.0021895255982550266,
+        "lower": 0.002017527603601854,
+        "upper": 0.002358881375806643
+      }
+    },
+    "expensive": {
+      "counts": {
+        "two": 475998,
+        "one": 475998,
+        "mixed": 475998,
+        "island": 475998
+      },
+      "conditional": {
+        "rate": 0.9508594408762945,
+        "lower": 0.9499396899591187,
+        "upper": 0.9517675677050483
+      },
+      "joint": {
+        "rate": 0.9461146427624807,
+        "lower": 0.9451994814115746,
+        "upper": 0.9470182380292823,
+        "status": "below"
+      },
+      "fatal_limit": {
+        "rate": 0.00018083677409763688,
+        "lower": null,
+        "upper": 0.0003717046640187016
+      }
+    }
+  }
+}

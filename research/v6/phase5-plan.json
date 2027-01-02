@@ -1,0 +1,30 @@
+{
+  "id": "v6-phase-5",
+  "base": "0f363d10a958a8e01fd1199201961c48ad237135",
+  "synthetic": true,
+  "screen_seed": 60501,
+  "check_seed": 60502,
+  "outage_seed": 60503,
+  "outage_n": 100000,
+  "screen_n": 15000,
+  "check_n": 100000,
+  "primary_n": 1000000,
+  "block": 2500,
+  "copy": [0, 0.5, 1],
+  "scale": [1.5, 2.7],
+  "service": [0, 2.5],
+  "regimes": {
+    "nominal": {"rho": 0.9, "signal": 0.8, "backup_outage": 0},
+    "degraded": {"rho": 0.9, "signal": 0.6, "backup_outage": 0.15},
+    "severe": {"rho": 1, "signal": 0.5, "backup_outage": 0.4}
+  },
+  "primary": "nominal_q0.5_x1.5_h2.5",
+  "assumed_signal": 0.8,
+  "independence_prior": 0.5,
+  "enable_threshold": 0.5,
+  "backup_effort": 0.6,
+  "monitor_effort": 0.2,
+  "reroute_effort": 0.25,
+  "decision_hour": 500,
+  "alpha": 0.05
+}

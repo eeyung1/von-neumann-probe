@@ -1,17 +1,23 @@
 # Research roadmap
 
-**31 December 2026 · Synthetic development benchmark available for review**
+**V6 simulation evidence is available for independent review.**
 
 Can a fleet recover from an early failure more reliably than it can prevent that failure using the same resources? A mission needs at least 50 conforming generation-six probes by day 600, zero defective releases at any generation and compliance with every hard limit. The target probability is 95%. No physical reliability claim has been established.
 
 | Available now | What to use |
 |---|---|
+| V6 · Phase 22 | [One replacement at G2 or G3](v6/phase22/README.md), [protocol](v6/phase22/PROTOCOL.md) and [paired counts](v6/phase22/counts.json) |
+| V6 · Phase 21 | [Uneven early gains and G6 penalties](v6/phase21/README.md), [protocol](v6/phase21/PROTOCOL.md) and [stress grid](v6/phase21/grid.csv) |
+| V6 · Phase 20 | [Production confirmation and response sensitivity](v6/phase20/README.md), [frozen protocol](v6/phase20/PROTOCOL.md) and [restart stress](v6/phase20/recovery.csv) |
+| V6 · Phase 19 | [Early protection and local clearance](v6/phase19/README.md), [assumptions](v6/phase19/METHOD.md) and [stress comparisons](v6/phase19/grid.csv) |
+| V6 · Phase 18 | [Wider stress results](v6/phase18/README.md) and [external physical review questions](v6/phase18/PHYSICAL-REVIEW.md) |
+| V6 · Phase 17 | [Review and replay](v6/phase17/README.md), [protocol](v6/phase17/PROTOCOL.md), [confirmation counts](v6/phase17/results.json) and [early restoration comparison](v6/phase16/README.md) |
 | V4 executable baseline, `961d159` | [Blueprint](../BLUEPRINT_V4.md), [tests](../tests/) and [reference benchmarks](../benchmarks/README.md) |
 | V5.0 design freeze, `9ee832f` | [Mathematics](../BLUEPRINT_V5.md), [experiment protocol](v5/PROTOCOL.md) and [numerical anchors](v5/study.json) |
 | V5.1 to V5.4 development | [Integrated event runs, 584 timing cases and 21 paired results](v5/DEVELOPMENT.md). The frozen V5.0 study remains unchanged. |
 | V5.5 review preparation | [Exact audit and reserve cost sensitivity](v5/RESERVE_COST.md) and [calibration intake](v5/intake/README.md) are available. Independent review, physical calibration and held-out evaluation are open. |
 
-[Start a contribution](../CONTRIBUTING.md). Branch from `research/v5.0-protocol`. Pick one ID below. The first six questions can be explored independently. Keep the frozen study intact and put proposed amendments in new files.
+[Start a contribution](../CONTRIBUTING.md). For V6, use [PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2). For the V5 questions below, branch from `research/v5.0-protocol` and pick one ID. The first six questions can be explored independently. Keep the frozen study intact and put proposed amendments in new files.
 
 ## V5.0.1 · Proposed engineering amendments
 

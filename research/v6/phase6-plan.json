@@ -1,0 +1,25 @@
+{
+  "id": "v6-phase-6",
+  "base": "3e51024b1cafc42c7162ae4699d277fbb60278eb",
+  "synthetic": true,
+  "selection_seed": 60601,
+  "validation_seed": 60602,
+  "mechanism_seed": 60603,
+  "mechanism_n": 100000,
+  "selection_n": 30000,
+  "validation_n": 1000000,
+  "block": 2500,
+  "target": 0.95,
+  "alpha": 0.05,
+  "history": 40,
+  "risk_cutoffs": [0.05, 0.2, 1.0],
+  "hot": {"kg": 0.95, "kwh": 440, "effort": 0.6},
+  "standby": {"kg": 0.65, "kwh": 300, "effort": 0.4, "start_h": 6, "start_kw": 10, "failure": 0.10},
+  "scenarios": {
+    "nominal": {"regime": "nominal", "copy": 0.5, "scale": 1.5, "common_fraction": 0.25},
+    "degraded": {"regime": "degraded", "copy": 0.5, "scale": 1.5, "common_fraction": 0.25},
+    "severe": {"regime": "severe", "copy": 0.5, "scale": 1.5, "common_fraction": 0.25},
+    "common": {"regime": "severe", "copy": 1, "scale": 1.5, "common_fraction": 0.75},
+    "expensive": {"regime": "severe", "copy": 1, "scale": 2.7, "common_fraction": 0.25}
+  }
+}

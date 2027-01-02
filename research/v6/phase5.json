@@ -1,0 +1,3060 @@
+{
+  "check": {
+    "degraded_q0.5_x1.5_h2.5": {
+      "n": 100000,
+      "paired": {
+        "dynamic_vs_two_ABC_joint": {
+          "difference": 0.02094,
+          "losses": 50,
+          "lower": 0.019018886494417415,
+          "upper": 0.022855475666556286,
+          "wins": 2144
+        },
+        "dynamic_vs_two_ABC_repeated": {
+          "difference": 0.00017,
+          "losses": 0,
+          "lower": -2.8218805187945026e-05,
+          "upper": 0.0003739416854836586,
+          "wins": 17
+        },
+        "dynamic_vs_two_AB_joint": {
+          "difference": -0.03567,
+          "losses": 3702,
+          "lower": -0.038248441404425945,
+          "upper": -0.03308397959827388,
+          "wins": 135
+        },
+        "dynamic_vs_two_AB_repeated": {
+          "difference": -0.00033,
+          "losses": 33,
+          "lower": -0.0005909292774181063,
+          "upper": -7.399626588255512e-05,
+          "wins": 0
+        },
+        "fixed_two_vs_fixed_one_joint": {
+          "difference": 0.82082,
+          "losses": 0,
+          "lower": 0.8163269705532077,
+          "upper": 0.8251675785161693,
+          "wins": 82082
+        },
+        "fixed_two_vs_fixed_one_repeated": {
+          "difference": 4e-05,
+          "losses": 0,
+          "lower": -8.503021975046014e-05,
+          "upper": 0.00017212946623812453,
+          "wins": 4
+        },
+        "target_vs_dynamic_joint": {
+          "difference": 0.03135,
+          "losses": 3,
+          "lower": 0.02927609681051575,
+          "upper": 0.03341381886361882,
+          "wins": 3138
+        },
+        "target_vs_dynamic_repeated": {
+          "difference": 1e-05,
+          "losses": 0,
+          "lower": -8.763512975213437e-05,
+          "upper": 0.00011270739095770033,
+          "wins": 1
+        },
+        "target_vs_phase4_joint": {
+          "difference": -0.07209,
+          "losses": 10113,
+          "lower": -0.07744455382015164,
+          "upper": -0.06672231097052898,
+          "wins": 2904
+        },
+        "target_vs_phase4_repeated": {
+          "difference": 0.00019,
+          "losses": 2,
+          "lower": -5.101024852602653e-05,
+          "upper": 0.00042982066885762415,
+          "wins": 21
+        }
+      },
+      "scores": {
+        "dynamic": {
+          "bad": 303,
+          "binary": 0,
+          "joint": 84176,
+          "late_moves": 0,
+          "loss": 16554,
+          "missed": 179897,
+          "moved": 9383,
+          "repeated": 73,
+          "third_builds": 7137599
+        },
+        "fixed_one": {
+          "bad": 220,
+          "binary": 0,
+          "joint": 0,
+          "late_moves": 0,
+          "loss": 100520,
+          "missed": 1288214,
+          "moved": 9435,
+          "repeated": 52,
+          "third_builds": 10825660
+        },
+        "fixed_two": {
+          "bad": 245,
+          "binary": 0,
+          "joint": 82082,
+          "late_moves": 0,
+          "loss": 18478,
+          "missed": 195680,
+          "moved": 9618,
+          "repeated": 56,
+          "third_builds": 11911828
+        },
+        "phase4": {
+          "bad": 242,
+          "binary": 98449,
+          "joint": 94520,
+          "late_moves": 0,
+          "loss": 6030,
+          "missed": 11668,
+          "moved": 2693,
+          "repeated": 55,
+          "third_builds": 12025191
+        },
+        "target": {
+          "bad": 305,
+          "binary": 0,
+          "joint": 87311,
+          "late_moves": 86935,
+          "loss": 13429,
+          "missed": 156363,
+          "moved": 9480,
+          "repeated": 74,
+          "third_builds": 7193022
+        },
+        "two_AB": {
+          "bad": 469,
+          "binary": 0,
+          "joint": 87743,
+          "late_moves": 0,
+          "loss": 13317,
+          "missed": 152379,
+          "moved": 8652,
+          "repeated": 106,
+          "third_builds": 0
+        },
+        "two_ABC": {
+          "bad": 245,
+          "binary": 0,
+          "joint": 82082,
+          "late_moves": 0,
+          "loss": 18478,
+          "missed": 195680,
+          "moved": 9618,
+          "repeated": 56,
+          "third_builds": 11911828
+        }
+      }
+    },
+    "degraded_q1_x1.5_h2.5": {
+      "n": 100000,
+      "paired": {
+        "dynamic_vs_two_ABC_joint": {
+          "difference": 0.03153,
+          "losses": 2,
+          "lower": 0.02946046390773641,
+          "upper": 0.03358982889055414,
+          "wins": 3155
+        },
+        "dynamic_vs_two_ABC_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "dynamic_vs_two_AB_joint": {
+          "difference": -0.02691,
+          "losses": 2691,
+          "lower": -0.02880252607012601,
+          "upper": -0.025015280020413037,
+          "wins": 0
+        },
+        "dynamic_vs_two_AB_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "fixed_two_vs_fixed_one_joint": {
+          "difference": 0.81899,
+          "losses": 0,
+          "lower": 0.8144797705227946,
+          "upper": 0.82335510869686,
+          "wins": 81899
+        },
+        "fixed_two_vs_fixed_one_repeated": {
+          "difference": 7e-05,
+          "losses": 0,
+          "lower": -7.65475845873087e-05,
+          "upper": 0.0002233024864261024,
+          "wins": 7
+        },
+        "target_vs_dynamic_joint": {
+          "difference": 0.04253,
+          "losses": 4,
+          "lower": 0.04013271706189889,
+          "upper": 0.04491509936949809,
+          "wins": 4257
+        },
+        "target_vs_dynamic_repeated": {
+          "difference": 1e-05,
+          "losses": 0,
+          "lower": -8.763512975213437e-05,
+          "upper": 0.00011270739095770033,
+          "wins": 1
+        },
+        "target_vs_phase4_joint": {
+          "difference": -0.05002,
+          "losses": 7973,
+          "lower": -0.05504876322758015,
+          "upper": -0.044982101750663084,
+          "wins": 2971
+        },
+        "target_vs_phase4_repeated": {
+          "difference": 2e-05,
+          "losses": 6,
+          "lower": -0.00019195265962325061,
+          "upper": 0.00023168295179983874,
+          "wins": 8
+        }
+      },
+      "scores": {
+        "dynamic": {
+          "bad": 469,
+          "binary": 0,
+          "joint": 85052,
+          "late_moves": 0,
+          "loss": 16008,
+          "missed": 172372,
+          "moved": 9274,
+          "repeated": 106,
+          "third_builds": 5115882
+        },
+        "fixed_one": {
+          "bad": 419,
+          "binary": 0,
+          "joint": 0,
+          "late_moves": 0,
+          "loss": 100990,
+          "missed": 1288400,
+          "moved": 9426,
+          "repeated": 99,
+          "third_builds": 10826022
+        },
+        "fixed_two": {
+          "bad": 469,
+          "binary": 0,
+          "joint": 81899,
+          "late_moves": 0,
+          "loss": 19161,
+          "missed": 195715,
+          "moved": 9609,
+          "repeated": 106,
+          "third_builds": 11912342
+        },
+        "phase4": {
+          "bad": 466,
+          "binary": 98451,
+          "joint": 94307,
+          "late_moves": 0,
+          "loss": 6743,
+          "missed": 11648,
+          "moved": 2688,
+          "repeated": 105,
+          "third_builds": 12025897
+        },
+        "target": {
+          "bad": 472,
+          "binary": 0,
+          "joint": 89305,
+          "late_moves": 86486,
+          "loss": 11765,
+          "missed": 148933,
+          "moved": 9371,
+          "repeated": 107,
+          "third_builds": 5155122
+        },
+        "two_AB": {
+          "bad": 469,
+          "binary": 0,
+          "joint": 87743,
+          "late_moves": 0,
+          "loss": 13317,
+          "missed": 152379,
+          "moved": 8652,
+          "repeated": 106,
+          "third_builds": 0
+        },
+        "two_ABC": {
+          "bad": 469,
+          "binary": 0,
+          "joint": 81899,
+          "late_moves": 0,
+          "loss": 19161,
+          "missed": 195715,
+          "moved": 9609,
+          "repeated": 106,
+          "third_builds": 11912342
+        }
+      }
+    },
+    "nominal_q0.5_x1.5_h2.5": {
+      "n": 1000000,
+      "paired": {
+        "dynamic_vs_two_ABC_joint": {
+          "difference": 0.000821,
+          "losses": 100,
+          "lower": 0.0006743493178957549,
+          "upper": 0.0009675284879124382,
+          "wins": 921
+        },
+        "dynamic_vs_two_ABC_repeated": {
+          "difference": 2.1e-05,
+          "losses": 0,
+          "lower": -4.544377276844903e-07,
+          "upper": 4.30041078945953e-05,
+          "wins": 21
+        },
+        "dynamic_vs_two_AB_joint": {
+          "difference": 0.001028,
+          "losses": 1170,
+          "lower": 0.0007348682445006464,
+          "upper": 0.0013210995622334198,
+          "wins": 2198
+        },
+        "dynamic_vs_two_AB_repeated": {
+          "difference": -0.000517,
+          "losses": 517,
+          "lower": -0.0006040385386910652,
+          "upper": -0.0004302604412983503,
+          "wins": 0
+        },
+        "fixed_two_vs_fixed_one_joint": {
+          "difference": 0.96745,
+          "losses": 0,
+          "lower": 0.9667968446596847,
+          "upper": 0.9680859715789141,
+          "wins": 967450
+        },
+        "fixed_two_vs_fixed_one_repeated": {
+          "difference": 4.8e-05,
+          "losses": 0,
+          "lower": 1.8157205891554615e-05,
+          "upper": 7.830200010483512e-05,
+          "wins": 48
+        },
+        "target_vs_dynamic_joint": {
+          "difference": 0.008356,
+          "losses": 21,
+          "lower": 0.008009373513877214,
+          "upper": 0.008702177285052085,
+          "wins": 8377
+        },
+        "target_vs_dynamic_repeated": {
+          "difference": 1e-06,
+          "losses": 0,
+          "lower": -8.763858602950808e-06,
+          "upper": 1.1271260047962528e-05,
+          "wins": 1
+        },
+        "target_vs_phase4_joint": {
+          "difference": 0.032244,
+          "losses": 643,
+          "lower": 0.03150837238642724,
+          "upper": 0.03297898815063313,
+          "wins": 32887
+        },
+        "target_vs_phase4_repeated": {
+          "difference": 4.6e-05,
+          "losses": 54,
+          "lower": -1.7914399390316505e-05,
+          "upper": 0.00010986179328953034,
+          "wins": 100
+        }
+      },
+      "scores": {
+        "dynamic": {
+          "bad": 2607,
+          "binary": 0,
+          "joint": 968271,
+          "late_moves": 0,
+          "loss": 37439,
+          "missed": 432,
+          "moved": 94021,
+          "repeated": 571,
+          "third_builds": 65028857
+        },
+        "fixed_one": {
+          "bad": 2271,
+          "binary": 0,
+          "joint": 0,
+          "late_moves": 0,
+          "loss": 1005020,
+          "missed": 12881031,
+          "moved": 94907,
+          "repeated": 502,
+          "third_builds": 108249318
+        },
+        "fixed_two": {
+          "bad": 2511,
+          "binary": 0,
+          "joint": 967450,
+          "late_moves": 0,
+          "loss": 38050,
+          "missed": 873,
+          "moved": 96662,
+          "repeated": 550,
+          "third_builds": 121054862
+        },
+        "phase4": {
+          "bad": 2492,
+          "binary": 984191,
+          "joint": 944383,
+          "late_moves": 0,
+          "loss": 60877,
+          "missed": 117453,
+          "moved": 26849,
+          "repeated": 526,
+          "third_builds": 120240700
+        },
+        "target": {
+          "bad": 2619,
+          "binary": 0,
+          "joint": 976627,
+          "late_moves": 673487,
+          "loss": 29093,
+          "missed": 78,
+          "moved": 94834,
+          "repeated": 572,
+          "third_builds": 65398873
+        },
+        "two_AB": {
+          "bad": 4894,
+          "binary": 0,
+          "joint": 967243,
+          "late_moves": 0,
+          "loss": 43637,
+          "missed": 333,
+          "moved": 86866,
+          "repeated": 1088,
+          "third_builds": 0
+        },
+        "two_ABC": {
+          "bad": 2511,
+          "binary": 0,
+          "joint": 967450,
+          "late_moves": 0,
+          "loss": 38050,
+          "missed": 873,
+          "moved": 96662,
+          "repeated": 550,
+          "third_builds": 121054862
+        }
+      }
+    },
+    "nominal_q0_x1.5_h2.5": {
+      "n": 100000,
+      "paired": {
+        "dynamic_vs_two_ABC_joint": {
+          "difference": -0.00019,
+          "losses": 26,
+          "lower": -0.0004870540936762236,
+          "upper": 0.00010860515650039274,
+          "wins": 7
+        },
+        "dynamic_vs_two_ABC_repeated": {
+          "difference": 6e-05,
+          "losses": 0,
+          "lower": -7.988065965266474e-05,
+          "upper": 0.00020677106363942155,
+          "wins": 6
+        },
+        "dynamic_vs_two_AB_joint": {
+          "difference": 0.00216,
+          "losses": 186,
+          "lower": 0.0009353784263069417,
+          "upper": 0.0033838520253825412,
+          "wins": 402
+        },
+        "dynamic_vs_two_AB_repeated": {
+          "difference": -0.001,
+          "losses": 100,
+          "lower": -0.001412487234677684,
+          "upper": -0.000591301468077293,
+          "wins": 0
+        },
+        "fixed_two_vs_fixed_one_joint": {
+          "difference": 0.96967,
+          "losses": 0,
+          "lower": 0.9675799107518889,
+          "upper": 0.971587645532555,
+          "wins": 96967
+        },
+        "fixed_two_vs_fixed_one_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "target_vs_dynamic_joint": {
+          "difference": 0.00938,
+          "losses": 1,
+          "lower": 0.008216875950519975,
+          "upper": 0.010539246374141005,
+          "wins": 939
+        },
+        "target_vs_dynamic_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "target_vs_phase4_joint": {
+          "difference": 0.03179,
+          "losses": 79,
+          "lower": 0.029430533229191577,
+          "upper": 0.034142209413634134,
+          "wins": 3258
+        },
+        "target_vs_phase4_repeated": {
+          "difference": 7e-05,
+          "losses": 0,
+          "lower": -7.65475845873087e-05,
+          "upper": 0.0002233024864261024,
+          "wins": 7
+        }
+      },
+      "scores": {
+        "dynamic": {
+          "bad": 51,
+          "binary": 0,
+          "joint": 96948,
+          "late_moves": 0,
+          "loss": 3122,
+          "missed": 88,
+          "moved": 9644,
+          "repeated": 7,
+          "third_builds": 11628479
+        },
+        "fixed_one": {
+          "bad": 26,
+          "binary": 0,
+          "joint": 0,
+          "late_moves": 0,
+          "loss": 100010,
+          "missed": 1288127,
+          "moved": 9476,
+          "repeated": 1,
+          "third_builds": 10825426
+        },
+        "fixed_two": {
+          "bad": 27,
+          "binary": 0,
+          "joint": 96967,
+          "late_moves": 0,
+          "loss": 3043,
+          "missed": 96,
+          "moved": 9659,
+          "repeated": 1,
+          "third_builds": 12105993
+        },
+        "phase4": {
+          "bad": 25,
+          "binary": 98440,
+          "joint": 94707,
+          "late_moves": 0,
+          "loss": 5293,
+          "missed": 11767,
+          "moved": 2713,
+          "repeated": 0,
+          "third_builds": 12024619
+        },
+        "target": {
+          "bad": 51,
+          "binary": 0,
+          "joint": 97886,
+          "late_moves": 69012,
+          "loss": 2184,
+          "missed": 16,
+          "moved": 9741,
+          "repeated": 7,
+          "third_builds": 11695788
+        },
+        "two_AB": {
+          "bad": 472,
+          "binary": 0,
+          "joint": 96732,
+          "late_moves": 0,
+          "loss": 4338,
+          "missed": 28,
+          "moved": 8652,
+          "repeated": 107,
+          "third_builds": 0
+        },
+        "two_ABC": {
+          "bad": 27,
+          "binary": 0,
+          "joint": 96967,
+          "late_moves": 0,
+          "loss": 3043,
+          "missed": 96,
+          "moved": 9659,
+          "repeated": 1,
+          "third_builds": 12105993
+        }
+      }
+    },
+    "nominal_q1_x1.5_h2.5": {
+      "n": 100000,
+      "paired": {
+        "dynamic_vs_two_ABC_joint": {
+          "difference": 0.0016,
+          "losses": 3,
+          "lower": 0.001055800126067812,
+          "upper": 0.002140482846082921,
+          "wins": 163
+        },
+        "dynamic_vs_two_ABC_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "dynamic_vs_two_AB_joint": {
+          "difference": -0.0003,
+          "losses": 30,
+          "lower": -0.0005514809268428733,
+          "upper": -5.355448099209127e-05,
+          "wins": 0
+        },
+        "dynamic_vs_two_AB_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "fixed_two_vs_fixed_one_joint": {
+          "difference": 0.96542,
+          "losses": 0,
+          "lower": 0.9632024317316719,
+          "upper": 0.9674659104110649,
+          "wins": 96542
+        },
+        "fixed_two_vs_fixed_one_repeated": {
+          "difference": 8e-05,
+          "losses": 0,
+          "lower": -7.281828835804462e-05,
+          "upper": 0.00023943898452138956,
+          "wins": 8
+        },
+        "target_vs_dynamic_joint": {
+          "difference": 0.00834,
+          "losses": 4,
+          "lower": 0.007207808152929907,
+          "upper": 0.009466501906347215,
+          "wins": 838
+        },
+        "target_vs_dynamic_repeated": {
+          "difference": 1e-05,
+          "losses": 0,
+          "lower": -8.763512975213437e-05,
+          "upper": 0.00011270739095770033,
+          "wins": 1
+        },
+        "target_vs_phase4_joint": {
+          "difference": 0.03229,
+          "losses": 63,
+          "lower": 0.029954255593412516,
+          "upper": 0.03461820229369723,
+          "wins": 3292
+        },
+        "target_vs_phase4_repeated": {
+          "difference": 3e-05,
+          "losses": 6,
+          "lower": -0.0001878868543265143,
+          "upper": 0.0002474888998459047,
+          "wins": 9
+        }
+      },
+      "scores": {
+        "dynamic": {
+          "bad": 472,
+          "binary": 0,
+          "joint": 96702,
+          "late_moves": 0,
+          "loss": 4368,
+          "missed": 7,
+          "moved": 9056,
+          "repeated": 107,
+          "third_builds": 1374161
+        },
+        "fixed_one": {
+          "bad": 419,
+          "binary": 0,
+          "joint": 0,
+          "late_moves": 0,
+          "loss": 100990,
+          "missed": 1288400,
+          "moved": 9426,
+          "repeated": 99,
+          "third_builds": 10826022
+        },
+        "fixed_two": {
+          "bad": 471,
+          "binary": 0,
+          "joint": 96542,
+          "late_moves": 0,
+          "loss": 4528,
+          "missed": 96,
+          "moved": 9609,
+          "repeated": 107,
+          "third_builds": 12106863
+        },
+        "phase4": {
+          "bad": 466,
+          "binary": 98451,
+          "joint": 94307,
+          "late_moves": 0,
+          "loss": 6743,
+          "missed": 11648,
+          "moved": 2688,
+          "repeated": 105,
+          "third_builds": 12025897
+        },
+        "target": {
+          "bad": 475,
+          "binary": 0,
+          "joint": 97536,
+          "late_moves": 65810,
+          "loss": 3544,
+          "missed": 1,
+          "moved": 9153,
+          "repeated": 108,
+          "third_builds": 1380693
+        },
+        "two_AB": {
+          "bad": 472,
+          "binary": 0,
+          "joint": 96732,
+          "late_moves": 0,
+          "loss": 4338,
+          "missed": 28,
+          "moved": 8652,
+          "repeated": 107,
+          "third_builds": 0
+        },
+        "two_ABC": {
+          "bad": 471,
+          "binary": 0,
+          "joint": 96542,
+          "late_moves": 0,
+          "loss": 4528,
+          "missed": 96,
+          "moved": 9609,
+          "repeated": 107,
+          "third_builds": 12106863
+        }
+      }
+    },
+    "severe_q0.5_x1.5_h2.5": {
+      "n": 100000,
+      "paired": {
+        "dynamic_vs_two_ABC_joint": {
+          "difference": 0.05156,
+          "losses": 56,
+          "lower": 0.048738989546874834,
+          "upper": 0.05436982758153454,
+          "wins": 5212
+        },
+        "dynamic_vs_two_ABC_repeated": {
+          "difference": 0.00031,
+          "losses": 0,
+          "lower": 6.0318350826279364e-05,
+          "upper": 0.0005646790431999005,
+          "wins": 31
+        },
+        "dynamic_vs_two_AB_joint": {
+          "difference": -0.10053,
+          "losses": 10127,
+          "lower": -0.10428071888268092,
+          "upper": -0.09675945597657981,
+          "wins": 74
+        },
+        "dynamic_vs_two_AB_repeated": {
+          "difference": -0.00061,
+          "losses": 61,
+          "lower": -0.0009443115889500309,
+          "upper": -0.0002799538893758547,
+          "wins": 0
+        },
+        "fixed_two_vs_fixed_one_joint": {
+          "difference": 0.58294,
+          "losses": 0,
+          "lower": 0.5772194999382237,
+          "upper": 0.5885579223554251,
+          "wins": 58294
+        },
+        "fixed_two_vs_fixed_one_repeated": {
+          "difference": 4e-05,
+          "losses": 0,
+          "lower": -8.503021975046014e-05,
+          "upper": 0.00017212946623812453,
+          "wins": 4
+        },
+        "target_vs_dynamic_joint": {
+          "difference": 0.06525,
+          "losses": 1,
+          "lower": 0.06236605735834939,
+          "upper": 0.06811964740345194,
+          "wins": 6526
+        },
+        "target_vs_dynamic_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "target_vs_phase4_joint": {
+          "difference": -0.25539,
+          "losses": 27859,
+          "lower": -0.2622032203954111,
+          "upper": -0.24853053282294496,
+          "wins": 2320
+        },
+        "target_vs_phase4_repeated": {
+          "difference": 0.00028,
+          "losses": 11,
+          "lower": -8.232736093614364e-05,
+          "upper": 0.0006408061222648736,
+          "wins": 39
+        }
+      },
+      "scores": {
+        "dynamic": {
+          "bad": 336,
+          "binary": 0,
+          "joint": 63450,
+          "late_moves": 0,
+          "loss": 37900,
+          "missed": 486552,
+          "moved": 9493,
+          "repeated": 135,
+          "third_builds": 7126070
+        },
+        "fixed_one": {
+          "bad": 227,
+          "binary": 0,
+          "joint": 0,
+          "late_moves": 0,
+          "loss": 101000,
+          "missed": 1302473,
+          "moved": 9506,
+          "repeated": 100,
+          "third_builds": 10919745
+        },
+        "fixed_two": {
+          "bad": 242,
+          "binary": 0,
+          "joint": 58294,
+          "late_moves": 0,
+          "loss": 42746,
+          "missed": 526190,
+          "moved": 9708,
+          "repeated": 104,
+          "third_builds": 11691261
+        },
+        "phase4": {
+          "bad": 246,
+          "binary": 98449,
+          "joint": 95514,
+          "late_moves": 0,
+          "loss": 5556,
+          "missed": 11763,
+          "moved": 2695,
+          "repeated": 107,
+          "third_builds": 12135088
+        },
+        "target": {
+          "bad": 339,
+          "binary": 0,
+          "joint": 69975,
+          "late_moves": 119676,
+          "loss": 31375,
+          "missed": 423406,
+          "moved": 9579,
+          "repeated": 135,
+          "third_builds": 7204216
+        },
+        "two_AB": {
+          "bad": 464,
+          "binary": 0,
+          "joint": 73503,
+          "late_moves": 0,
+          "loss": 28457,
+          "missed": 409730,
+          "moved": 8715,
+          "repeated": 196,
+          "third_builds": 0
+        },
+        "two_ABC": {
+          "bad": 242,
+          "binary": 0,
+          "joint": 58294,
+          "late_moves": 0,
+          "loss": 42746,
+          "missed": 526190,
+          "moved": 9708,
+          "repeated": 104,
+          "third_builds": 11691261
+        }
+      }
+    },
+    "severe_q1_x1.5_h2.5": {
+      "n": 100000,
+      "paired": {
+        "dynamic_vs_two_ABC_joint": {
+          "difference": 0.05256,
+          "losses": 1,
+          "lower": 0.04994859752501022,
+          "upper": 0.05515941767477423,
+          "wins": 5257
+        },
+        "dynamic_vs_two_ABC_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "dynamic_vs_two_AB_joint": {
+          "difference": -0.10082,
+          "losses": 10082,
+          "lower": -0.10429312078460262,
+          "upper": -0.09733120982379725,
+          "wins": 0
+        },
+        "dynamic_vs_two_AB_repeated": {
+          "difference": -2e-05,
+          "losses": 2,
+          "lower": -0.00013411039174260342,
+          "upper": 8.745886462054506e-05,
+          "wins": 0
+        },
+        "fixed_two_vs_fixed_one_joint": {
+          "difference": 0.58165,
+          "losses": 0,
+          "lower": 0.5759271625677685,
+          "upper": 0.5872704921177601,
+          "wins": 58165
+        },
+        "fixed_two_vs_fixed_one_repeated": {
+          "difference": 0.0001,
+          "losses": 0,
+          "lower": -6.439707350397423e-05,
+          "upper": 0.00027076885628429803,
+          "wins": 10
+        },
+        "target_vs_dynamic_joint": {
+          "difference": 0.06547,
+          "losses": 1,
+          "lower": 0.06258162824417515,
+          "upper": 0.06834403652925186,
+          "wins": 6548
+        },
+        "target_vs_dynamic_repeated": {
+          "difference": 1e-05,
+          "losses": 0,
+          "lower": -8.763512975213437e-05,
+          "upper": 0.00011270739095770033,
+          "wins": 1
+        },
+        "target_vs_phase4_joint": {
+          "difference": -0.25324,
+          "losses": 27650,
+          "lower": -0.260043743935055,
+          "upper": -0.24639039723791034,
+          "wins": 2326
+        },
+        "target_vs_phase4_repeated": {
+          "difference": -8e-05,
+          "losses": 20,
+          "lower": -0.0003834537231326695,
+          "upper": 0.000224085706876755,
+          "wins": 12
+        }
+      },
+      "scores": {
+        "dynamic": {
+          "bad": 460,
+          "binary": 0,
+          "joint": 63421,
+          "late_moves": 0,
+          "loss": 38519,
+          "missed": 486392,
+          "moved": 9456,
+          "repeated": 194,
+          "third_builds": 7120751
+        },
+        "fixed_one": {
+          "bad": 435,
+          "binary": 0,
+          "joint": 0,
+          "late_moves": 0,
+          "loss": 101840,
+          "missed": 1302684,
+          "moved": 9488,
+          "repeated": 184,
+          "third_builds": 10920124
+        },
+        "fixed_two": {
+          "bad": 458,
+          "binary": 0,
+          "joint": 58165,
+          "late_moves": 0,
+          "loss": 43775,
+          "missed": 526315,
+          "moved": 9690,
+          "repeated": 194,
+          "third_builds": 11691724
+        },
+        "phase4": {
+          "bad": 477,
+          "binary": 98451,
+          "joint": 95292,
+          "late_moves": 0,
+          "loss": 6738,
+          "missed": 11740,
+          "moved": 2690,
+          "repeated": 203,
+          "third_builds": 12135913
+        },
+        "target": {
+          "bad": 465,
+          "binary": 0,
+          "joint": 69968,
+          "late_moves": 119564,
+          "loss": 31982,
+          "missed": 423251,
+          "moved": 9542,
+          "repeated": 195,
+          "third_builds": 7198412
+        },
+        "two_AB": {
+          "bad": 464,
+          "binary": 0,
+          "joint": 73503,
+          "late_moves": 0,
+          "loss": 28457,
+          "missed": 409730,
+          "moved": 8715,
+          "repeated": 196,
+          "third_builds": 0
+        },
+        "two_ABC": {
+          "bad": 458,
+          "binary": 0,
+          "joint": 58165,
+          "late_moves": 0,
+          "loss": 43775,
+          "missed": 526315,
+          "moved": 9690,
+          "repeated": 194,
+          "third_builds": 11691724
+        }
+      }
+    },
+    "severe_q1_x2.7_h2.5": {
+      "n": 100000,
+      "paired": {
+        "dynamic_vs_two_ABC_joint": {
+          "difference": 0.00109,
+          "losses": 20,
+          "lower": 0.0005040113864299986,
+          "upper": 0.001674021969144614,
+          "wins": 129
+        },
+        "dynamic_vs_two_ABC_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "dynamic_vs_two_AB_joint": {
+          "difference": -0.0033,
+          "losses": 330,
+          "lower": -0.004004693241236756,
+          "upper": -0.0025979752058746244,
+          "wins": 0
+        },
+        "dynamic_vs_two_AB_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "fixed_two_vs_fixed_one_joint": {
+          "difference": 0.56276,
+          "losses": 0,
+          "lower": 0.5570074353049952,
+          "upper": 0.5684136223491207,
+          "wins": 56276
+        },
+        "fixed_two_vs_fixed_one_repeated": {
+          "difference": 0.0001,
+          "losses": 0,
+          "lower": -6.439707350397423e-05,
+          "upper": 0.00027076885628429803,
+          "wins": 10
+        },
+        "target_vs_dynamic_joint": {
+          "difference": -0.00025,
+          "losses": 25,
+          "lower": -0.0004846576160264515,
+          "upper": -2.0593063248316182e-05,
+          "wins": 0
+        },
+        "target_vs_dynamic_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        },
+        "target_vs_phase4_joint": {
+          "difference": 0.00034,
+          "losses": 95,
+          "lower": -0.00043329461287652717,
+          "upper": 0.001113013313703981,
+          "wins": 129
+        },
+        "target_vs_phase4_repeated": {
+          "difference": 0.0,
+          "losses": 0,
+          "lower": -8.763669237421556e-05,
+          "upper": 8.763669237421556e-05,
+          "wins": 0
+        }
+      },
+      "scores": {
+        "dynamic": {
+          "bad": 476,
+          "binary": 98482,
+          "joint": 95351,
+          "late_moves": 0,
+          "loss": 6679,
+          "missed": 1119,
+          "moved": 0,
+          "repeated": 203,
+          "third_builds": 7396942
+        },
+        "fixed_one": {
+          "bad": 432,
+          "binary": 0,
+          "joint": 0,
+          "late_moves": 0,
+          "loss": 101830,
+          "missed": 1269772,
+          "moved": 0,
+          "repeated": 183,
+          "third_builds": 10818192
+        },
+        "fixed_two": {
+          "bad": 455,
+          "binary": 0,
+          "joint": 56276,
+          "late_moves": 0,
+          "loss": 45654,
+          "missed": 512499,
+          "moved": 0,
+          "repeated": 193,
+          "third_builds": 11567943
+        },
+        "phase4": {
+          "bad": 476,
+          "binary": 98451,
+          "joint": 95292,
+          "late_moves": 0,
+          "loss": 6738,
+          "missed": 3279,
+          "moved": 0,
+          "repeated": 203,
+          "third_builds": 12106028
+        },
+        "target": {
+          "bad": 476,
+          "binary": 98474,
+          "joint": 95326,
+          "late_moves": 0,
+          "loss": 6704,
+          "missed": 1126,
+          "moved": 0,
+          "repeated": 203,
+          "third_builds": 7395874
+        },
+        "two_AB": {
+          "bad": 476,
+          "binary": 98553,
+          "joint": 95681,
+          "late_moves": 0,
+          "loss": 6349,
+          "missed": 651,
+          "moved": 0,
+          "repeated": 203,
+          "third_builds": 0
+        },
+        "two_ABC": {
+          "bad": 476,
+          "binary": 98435,
+          "joint": 95242,
+          "late_moves": 0,
+          "loss": 6788,
+          "missed": 1373,
+          "moved": 0,
+          "repeated": 203,
+          "third_builds": 12105247
+        }
+      }
+    }
+  },
+  "lineage": {
+    "alpha": 0.05,
+    "bank_seed": 60334,
+    "base": "0f37c1ed2d768107dc91c774b23c348811eeedee",
+    "block": 3000,
+    "check_n": 200000,
+    "check_seed": 60332,
+    "crossing_n": 300000,
+    "crossing_seed": 60333,
+    "id": "v6-phase-3",
+    "inheritance": 0.5,
+    "persistence": [
+      0,
+      0.9,
+      1
+    ],
+    "repeat_penalty": 10,
+    "routing_effort": 3,
+    "scales": [
+      1,
+      1.5
+    ],
+    "synthetic": true,
+    "third_bank": {
+      "effort": 0.65,
+      "hours": 3.5,
+      "kg": 0.1,
+      "kwh": 35
+    },
+    "train_n": 30000,
+    "train_seed": 60331
+  },
+  "logistics": {
+    "alpha": 0.05,
+    "audit_n": 300000,
+    "audit_seed": 60403,
+    "base": "fce361b883491d137b50f0308e4793bdfcfb3fb6",
+    "block": 2500,
+    "check_n": 150000,
+    "check_seed": 60402,
+    "copy_probability": [
+      0,
+      0.5,
+      1
+    ],
+    "id": "v6-phase-4",
+    "return_fraction": [
+      0,
+      1
+    ],
+    "return_kw": 10,
+    "rho": 0.9,
+    "screen_n": 25000,
+    "screen_seed": 60401,
+    "service_hours": [
+      0,
+      2.5
+    ],
+    "service_kw": 5,
+    "synthetic": true,
+    "transfer_scale": [
+      1.5,
+      2.7
+    ]
+  },
+  "pilot": {
+    "base": "fbbe379519d596fb2b1be50355caf73e71c7c841",
+    "block": 2000,
+    "candidate_defect": 0.003,
+    "check_n": 100000,
+    "check_seed": 60312,
+    "delivery_hours": [
+      2,
+      12
+    ],
+    "depot_loss": 0.08,
+    "detection_hours": [
+      0,
+      24
+    ],
+    "dispatch_kw": 1,
+    "extra_voter_effort": 0.125,
+    "functional_recovery": 0.9,
+    "hardware": "C",
+    "id": "v6-pilot-1",
+    "latent_order": [
+      "power",
+      "depot",
+      "yield_loss",
+      "lineage_A",
+      "lineage_B"
+    ],
+    "max_damaged_kg": 2.0,
+    "permissive_reference": 0.05,
+    "power_loss": 0.005,
+    "regimes": [
+      "independent",
+      "shared"
+    ],
+    "reserve_unit_effort": 0.5,
+    "reserve_unit_kg": 0.65,
+    "reserve_unit_kwh": 300,
+    "rework_kwh_per_kg": 200,
+    "salvage_fraction": [
+      0,
+      1
+    ],
+    "second_lineage_effort": 0.4,
+    "second_lineage_hours": 2,
+    "second_lineage_kg": 0.1,
+    "second_lineage_kwh": 20,
+    "shared_correlation": [
+      [
+        1,
+        0.48,
+        0.4,
+        0.24,
+        0.24
+      ],
+      [
+        0.48,
+        1,
+        0.3,
+        0.18,
+        0.18
+      ],
+      [
+        0.4,
+        0.3,
+        1,
+        0.15,
+        0.15
+      ],
+      [
+        0.24,
+        0.18,
+        0.15,
+        1,
+        0.6
+      ],
+      [
+        0.24,
+        0.18,
+        0.15,
+        0.6,
+        1
+      ]
+    ],
+    "synthetic": true,
+    "training_n": 20000,
+    "training_seed": 60311,
+    "vote_error": 0.04,
+    "yield_loss_multiplier": [
+      0.5,
+      1.5
+    ]
+  },
+  "plan": {
+    "alpha": 0.05,
+    "assumed_signal": 0.8,
+    "backup_effort": 0.6,
+    "base": "0f363d10a958a8e01fd1199201961c48ad237135",
+    "block": 2500,
+    "check_n": 100000,
+    "check_seed": 60502,
+    "copy": [
+      0,
+      0.5,
+      1
+    ],
+    "decision_hour": 500,
+    "enable_threshold": 0.5,
+    "id": "v6-phase-5",
+    "independence_prior": 0.5,
+    "monitor_effort": 0.2,
+    "outage_n": 100000,
+    "outage_seed": 60503,
+    "primary": "nominal_q0.5_x1.5_h2.5",
+    "primary_n": 1000000,
+    "regimes": {
+      "degraded": {
+        "backup_outage": 0.15,
+        "rho": 0.9,
+        "signal": 0.6
+      },
+      "nominal": {
+        "backup_outage": 0,
+        "rho": 0.9,
+        "signal": 0.8
+      },
+      "severe": {
+        "backup_outage": 0.4,
+        "rho": 1,
+        "signal": 0.5
+      }
+    },
+    "reroute_effort": 0.25,
+    "scale": [
+      1.5,
+      2.7
+    ],
+    "screen_n": 15000,
+    "screen_seed": 60501,
+    "service": [
+      0,
+      2.5
+    ],
+    "synthetic": true
+  },
+  "routing": {
+    "base": "d63311c4171b9d5ed80ab3caa7fc8e2318f86bb0",
+    "block": 2000,
+    "environments": {
+      "fresh": [
+        "all",
+        0
+      ],
+      "locked": [
+        "all",
+        1
+      ],
+      "moderate": [
+        "all",
+        0.5
+      ],
+      "reference_memory": [
+        "references",
+        0.9
+      ],
+      "strong": [
+        "all",
+        0.9
+      ]
+    },
+    "family_alpha": 0.05,
+    "g3_owners": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      0,
+      1
+    ],
+    "handoff_max_h": 12,
+    "id": "v6-phase-2",
+    "missions": 200000,
+    "reserve": "none",
+    "seed": 60321,
+    "setup_effort": [
+      0,
+      3,
+      6,
+      9
+    ],
+    "synthetic": true,
+    "transfer_kg": 0.65,
+    "transfer_kw": 20,
+    "transfer_kwh": 300,
+    "transfer_scale": [
+      0,
+      1,
+      1.5,
+      2
+    ],
+    "voters": 5
+  },
+  "screen": {
+    "degraded_q0.5_x1.5_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14505,
+          "loss": 635,
+          "repeated": 14
+        },
+        "fixed_one": {
+          "joint": 14506,
+          "loss": 614,
+          "repeated": 12
+        },
+        "fixed_two": {
+          "joint": 14506,
+          "loss": 614,
+          "repeated": 12
+        },
+        "phase4": {
+          "joint": 14506,
+          "loss": 614,
+          "repeated": 12
+        },
+        "target": {
+          "joint": 14622,
+          "loss": 518,
+          "repeated": 14
+        },
+        "two_AB": {
+          "joint": 14495,
+          "loss": 705,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 14506,
+          "loss": 614,
+          "repeated": 12
+        }
+      }
+    },
+    "degraded_q0.5_x1.5_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 12749,
+          "loss": 2391,
+          "repeated": 14
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15120,
+          "repeated": 12
+        },
+        "fixed_two": {
+          "joint": 12448,
+          "loss": 2672,
+          "repeated": 12
+        },
+        "phase4": {
+          "joint": 14137,
+          "loss": 973,
+          "repeated": 11
+        },
+        "target": {
+          "joint": 13159,
+          "loss": 1981,
+          "repeated": 14
+        },
+        "two_AB": {
+          "joint": 13253,
+          "loss": 1947,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 12448,
+          "loss": 2672,
+          "repeated": 12
+        }
+      }
+    },
+    "degraded_q0.5_x2.7_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14145,
+          "loss": 975,
+          "repeated": 12
+        },
+        "fixed_one": {
+          "joint": 14030,
+          "loss": 1090,
+          "repeated": 12
+        },
+        "fixed_two": {
+          "joint": 14023,
+          "loss": 1097,
+          "repeated": 12
+        },
+        "phase4": {
+          "joint": 14137,
+          "loss": 973,
+          "repeated": 11
+        },
+        "target": {
+          "joint": 14142,
+          "loss": 978,
+          "repeated": 12
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14130,
+          "loss": 980,
+          "repeated": 11
+        }
+      }
+    },
+    "degraded_q0.5_x2.7_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14145,
+          "loss": 975,
+          "repeated": 12
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15120,
+          "repeated": 12
+        },
+        "fixed_two": {
+          "joint": 12040,
+          "loss": 3080,
+          "repeated": 12
+        },
+        "phase4": {
+          "joint": 14137,
+          "loss": 973,
+          "repeated": 11
+        },
+        "target": {
+          "joint": 14142,
+          "loss": 978,
+          "repeated": 12
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14130,
+          "loss": 980,
+          "repeated": 11
+        }
+      }
+    },
+    "degraded_q0_x1.5_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14529,
+          "loss": 561,
+          "repeated": 9
+        },
+        "fixed_one": {
+          "joint": 14541,
+          "loss": 479,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 14541,
+          "loss": 479,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14541,
+          "loss": 479,
+          "repeated": 2
+        },
+        "target": {
+          "joint": 14646,
+          "loss": 444,
+          "repeated": 9
+        },
+        "two_AB": {
+          "joint": 14495,
+          "loss": 705,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 14541,
+          "loss": 479,
+          "repeated": 2
+        }
+      }
+    },
+    "degraded_q0_x1.5_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 12624,
+          "loss": 2466,
+          "repeated": 9
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15020,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 12477,
+          "loss": 2543,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14167,
+          "loss": 853,
+          "repeated": 2
+        },
+        "target": {
+          "joint": 12880,
+          "loss": 2210,
+          "repeated": 9
+        },
+        "two_AB": {
+          "joint": 13253,
+          "loss": 1947,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 12477,
+          "loss": 2543,
+          "repeated": 2
+        }
+      }
+    },
+    "degraded_q0_x2.7_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14159,
+          "loss": 911,
+          "repeated": 7
+        },
+        "fixed_one": {
+          "joint": 14059,
+          "loss": 961,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 14052,
+          "loss": 968,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14167,
+          "loss": 853,
+          "repeated": 2
+        },
+        "target": {
+          "joint": 14156,
+          "loss": 914,
+          "repeated": 7
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14160,
+          "loss": 860,
+          "repeated": 2
+        }
+      }
+    },
+    "degraded_q0_x2.7_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14159,
+          "loss": 911,
+          "repeated": 7
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15020,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 12063,
+          "loss": 2957,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14167,
+          "loss": 853,
+          "repeated": 2
+        },
+        "target": {
+          "joint": 14156,
+          "loss": 914,
+          "repeated": 7
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14160,
+          "loss": 860,
+          "repeated": 2
+        }
+      }
+    },
+    "degraded_q1_x1.5_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14483,
+          "loss": 717,
+          "repeated": 20
+        },
+        "fixed_one": {
+          "joint": 14467,
+          "loss": 733,
+          "repeated": 20
+        },
+        "fixed_two": {
+          "joint": 14467,
+          "loss": 733,
+          "repeated": 20
+        },
+        "phase4": {
+          "joint": 14467,
+          "loss": 733,
+          "repeated": 20
+        },
+        "target": {
+          "joint": 14593,
+          "loss": 607,
+          "repeated": 20
+        },
+        "two_AB": {
+          "joint": 14495,
+          "loss": 705,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 14467,
+          "loss": 733,
+          "repeated": 20
+        }
+      }
+    },
+    "degraded_q1_x1.5_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 12851,
+          "loss": 2349,
+          "repeated": 20
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15190,
+          "repeated": 19
+        },
+        "fixed_two": {
+          "joint": 12416,
+          "loss": 2784,
+          "repeated": 20
+        },
+        "phase4": {
+          "joint": 14102,
+          "loss": 1088,
+          "repeated": 19
+        },
+        "target": {
+          "joint": 13432,
+          "loss": 1778,
+          "repeated": 21
+        },
+        "two_AB": {
+          "joint": 13253,
+          "loss": 1947,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 12416,
+          "loss": 2784,
+          "repeated": 20
+        }
+      }
+    },
+    "degraded_q1_x2.7_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14121,
+          "loss": 1069,
+          "repeated": 19
+        },
+        "fixed_one": {
+          "joint": 13990,
+          "loss": 1210,
+          "repeated": 20
+        },
+        "fixed_two": {
+          "joint": 13983,
+          "loss": 1217,
+          "repeated": 20
+        },
+        "phase4": {
+          "joint": 14102,
+          "loss": 1088,
+          "repeated": 19
+        },
+        "target": {
+          "joint": 14118,
+          "loss": 1072,
+          "repeated": 19
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14095,
+          "loss": 1095,
+          "repeated": 19
+        }
+      }
+    },
+    "degraded_q1_x2.7_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14121,
+          "loss": 1069,
+          "repeated": 19
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15190,
+          "repeated": 19
+        },
+        "fixed_two": {
+          "joint": 12008,
+          "loss": 3192,
+          "repeated": 20
+        },
+        "phase4": {
+          "joint": 14102,
+          "loss": 1088,
+          "repeated": 19
+        },
+        "target": {
+          "joint": 14118,
+          "loss": 1072,
+          "repeated": 19
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14095,
+          "loss": 1095,
+          "repeated": 19
+        }
+      }
+    },
+    "nominal_q0.5_x1.5_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14516,
+          "loss": 604,
+          "repeated": 12
+        },
+        "fixed_one": {
+          "joint": 14506,
+          "loss": 614,
+          "repeated": 12
+        },
+        "fixed_two": {
+          "joint": 14506,
+          "loss": 614,
+          "repeated": 12
+        },
+        "phase4": {
+          "joint": 14506,
+          "loss": 614,
+          "repeated": 12
+        },
+        "target": {
+          "joint": 14632,
+          "loss": 488,
+          "repeated": 12
+        },
+        "two_AB": {
+          "joint": 14495,
+          "loss": 705,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 14506,
+          "loss": 614,
+          "repeated": 12
+        }
+      }
+    },
+    "nominal_q0.5_x1.5_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14516,
+          "loss": 604,
+          "repeated": 12
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15120,
+          "repeated": 12
+        },
+        "fixed_two": {
+          "joint": 14506,
+          "loss": 614,
+          "repeated": 12
+        },
+        "phase4": {
+          "joint": 14137,
+          "loss": 973,
+          "repeated": 11
+        },
+        "target": {
+          "joint": 14632,
+          "loss": 488,
+          "repeated": 12
+        },
+        "two_AB": {
+          "joint": 14495,
+          "loss": 705,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 14506,
+          "loss": 614,
+          "repeated": 12
+        }
+      }
+    },
+    "nominal_q0.5_x2.7_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14157,
+          "loss": 953,
+          "repeated": 11
+        },
+        "fixed_one": {
+          "joint": 14030,
+          "loss": 1090,
+          "repeated": 12
+        },
+        "fixed_two": {
+          "joint": 14023,
+          "loss": 1097,
+          "repeated": 12
+        },
+        "phase4": {
+          "joint": 14137,
+          "loss": 973,
+          "repeated": 11
+        },
+        "target": {
+          "joint": 14154,
+          "loss": 956,
+          "repeated": 11
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14130,
+          "loss": 980,
+          "repeated": 11
+        }
+      }
+    },
+    "nominal_q0.5_x2.7_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14157,
+          "loss": 953,
+          "repeated": 11
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15120,
+          "repeated": 12
+        },
+        "fixed_two": {
+          "joint": 14023,
+          "loss": 1097,
+          "repeated": 12
+        },
+        "phase4": {
+          "joint": 14137,
+          "loss": 973,
+          "repeated": 11
+        },
+        "target": {
+          "joint": 14154,
+          "loss": 956,
+          "repeated": 11
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14130,
+          "loss": 980,
+          "repeated": 11
+        }
+      }
+    },
+    "nominal_q0_x1.5_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14543,
+          "loss": 487,
+          "repeated": 3
+        },
+        "fixed_one": {
+          "joint": 14541,
+          "loss": 479,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 14541,
+          "loss": 479,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14541,
+          "loss": 479,
+          "repeated": 2
+        },
+        "target": {
+          "joint": 14660,
+          "loss": 370,
+          "repeated": 3
+        },
+        "two_AB": {
+          "joint": 14495,
+          "loss": 705,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 14541,
+          "loss": 479,
+          "repeated": 2
+        }
+      }
+    },
+    "nominal_q0_x1.5_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14543,
+          "loss": 487,
+          "repeated": 3
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15020,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 14541,
+          "loss": 479,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14167,
+          "loss": 853,
+          "repeated": 2
+        },
+        "target": {
+          "joint": 14660,
+          "loss": 370,
+          "repeated": 3
+        },
+        "two_AB": {
+          "joint": 14495,
+          "loss": 705,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 14541,
+          "loss": 479,
+          "repeated": 2
+        }
+      }
+    },
+    "nominal_q0_x2.7_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14162,
+          "loss": 868,
+          "repeated": 3
+        },
+        "fixed_one": {
+          "joint": 14059,
+          "loss": 961,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 14052,
+          "loss": 968,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14167,
+          "loss": 853,
+          "repeated": 2
+        },
+        "target": {
+          "joint": 14159,
+          "loss": 871,
+          "repeated": 3
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14160,
+          "loss": 860,
+          "repeated": 2
+        }
+      }
+    },
+    "nominal_q0_x2.7_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14162,
+          "loss": 868,
+          "repeated": 3
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15020,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 14052,
+          "loss": 968,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14167,
+          "loss": 853,
+          "repeated": 2
+        },
+        "target": {
+          "joint": 14159,
+          "loss": 871,
+          "repeated": 3
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14160,
+          "loss": 860,
+          "repeated": 2
+        }
+      }
+    },
+    "nominal_q1_x1.5_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14488,
+          "loss": 712,
+          "repeated": 20
+        },
+        "fixed_one": {
+          "joint": 14467,
+          "loss": 733,
+          "repeated": 20
+        },
+        "fixed_two": {
+          "joint": 14467,
+          "loss": 733,
+          "repeated": 20
+        },
+        "phase4": {
+          "joint": 14467,
+          "loss": 733,
+          "repeated": 20
+        },
+        "target": {
+          "joint": 14595,
+          "loss": 605,
+          "repeated": 20
+        },
+        "two_AB": {
+          "joint": 14495,
+          "loss": 705,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 14467,
+          "loss": 733,
+          "repeated": 20
+        }
+      }
+    },
+    "nominal_q1_x1.5_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14488,
+          "loss": 712,
+          "repeated": 20
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15190,
+          "repeated": 19
+        },
+        "fixed_two": {
+          "joint": 14467,
+          "loss": 733,
+          "repeated": 20
+        },
+        "phase4": {
+          "joint": 14102,
+          "loss": 1088,
+          "repeated": 19
+        },
+        "target": {
+          "joint": 14595,
+          "loss": 605,
+          "repeated": 20
+        },
+        "two_AB": {
+          "joint": 14495,
+          "loss": 705,
+          "repeated": 20
+        },
+        "two_ABC": {
+          "joint": 14467,
+          "loss": 733,
+          "repeated": 20
+        }
+      }
+    },
+    "nominal_q1_x2.7_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14137,
+          "loss": 1053,
+          "repeated": 19
+        },
+        "fixed_one": {
+          "joint": 13990,
+          "loss": 1210,
+          "repeated": 20
+        },
+        "fixed_two": {
+          "joint": 13983,
+          "loss": 1217,
+          "repeated": 20
+        },
+        "phase4": {
+          "joint": 14102,
+          "loss": 1088,
+          "repeated": 19
+        },
+        "target": {
+          "joint": 14134,
+          "loss": 1056,
+          "repeated": 19
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14095,
+          "loss": 1095,
+          "repeated": 19
+        }
+      }
+    },
+    "nominal_q1_x2.7_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14137,
+          "loss": 1053,
+          "repeated": 19
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15190,
+          "repeated": 19
+        },
+        "fixed_two": {
+          "joint": 13983,
+          "loss": 1217,
+          "repeated": 20
+        },
+        "phase4": {
+          "joint": 14102,
+          "loss": 1088,
+          "repeated": 19
+        },
+        "target": {
+          "joint": 14134,
+          "loss": 1056,
+          "repeated": 19
+        },
+        "two_AB": {
+          "joint": 14167,
+          "loss": 1023,
+          "repeated": 19
+        },
+        "two_ABC": {
+          "joint": 14095,
+          "loss": 1095,
+          "repeated": 19
+        }
+      }
+    },
+    "severe_q0.5_x1.5_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14676,
+          "loss": 524,
+          "repeated": 20
+        },
+        "fixed_one": {
+          "joint": 14674,
+          "loss": 516,
+          "repeated": 19
+        },
+        "fixed_two": {
+          "joint": 14673,
+          "loss": 517,
+          "repeated": 19
+        },
+        "phase4": {
+          "joint": 14674,
+          "loss": 516,
+          "repeated": 19
+        },
+        "target": {
+          "joint": 14788,
+          "loss": 422,
+          "repeated": 21
+        },
+        "two_AB": {
+          "joint": 14678,
+          "loss": 592,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 14673,
+          "loss": 517,
+          "repeated": 19
+        }
+      }
+    },
+    "severe_q0.5_x1.5_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 9618,
+          "loss": 5582,
+          "repeated": 20
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15160,
+          "repeated": 16
+        },
+        "fixed_two": {
+          "joint": 8832,
+          "loss": 6358,
+          "repeated": 19
+        },
+        "phase4": {
+          "joint": 14300,
+          "loss": 890,
+          "repeated": 19
+        },
+        "target": {
+          "joint": 10574,
+          "loss": 4636,
+          "repeated": 21
+        },
+        "two_AB": {
+          "joint": 11145,
+          "loss": 4125,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 8832,
+          "loss": 6358,
+          "repeated": 19
+        }
+      }
+    },
+    "severe_q0.5_x2.7_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14314,
+          "loss": 886,
+          "repeated": 20
+        },
+        "fixed_one": {
+          "joint": 14186,
+          "loss": 1004,
+          "repeated": 19
+        },
+        "fixed_two": {
+          "joint": 14180,
+          "loss": 1010,
+          "repeated": 19
+        },
+        "phase4": {
+          "joint": 14300,
+          "loss": 890,
+          "repeated": 19
+        },
+        "target": {
+          "joint": 14309,
+          "loss": 891,
+          "repeated": 20
+        },
+        "two_AB": {
+          "joint": 14342,
+          "loss": 928,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 14297,
+          "loss": 893,
+          "repeated": 19
+        }
+      }
+    },
+    "severe_q0.5_x2.7_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14314,
+          "loss": 886,
+          "repeated": 20
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15160,
+          "repeated": 16
+        },
+        "fixed_two": {
+          "joint": 8546,
+          "loss": 6644,
+          "repeated": 19
+        },
+        "phase4": {
+          "joint": 14300,
+          "loss": 890,
+          "repeated": 19
+        },
+        "target": {
+          "joint": 14309,
+          "loss": 891,
+          "repeated": 20
+        },
+        "two_AB": {
+          "joint": 14342,
+          "loss": 928,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 14297,
+          "loss": 893,
+          "repeated": 19
+        }
+      }
+    },
+    "severe_q0_x1.5_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14692,
+          "loss": 408,
+          "repeated": 10
+        },
+        "fixed_one": {
+          "joint": 14707,
+          "loss": 313,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 14706,
+          "loss": 314,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14707,
+          "loss": 313,
+          "repeated": 2
+        },
+        "target": {
+          "joint": 14804,
+          "loss": 306,
+          "repeated": 11
+        },
+        "two_AB": {
+          "joint": 14678,
+          "loss": 592,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 14706,
+          "loss": 314,
+          "repeated": 2
+        }
+      }
+    },
+    "severe_q0_x1.5_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 9633,
+          "loss": 5467,
+          "repeated": 10
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15020,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 8854,
+          "loss": 6166,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14334,
+          "loss": 676,
+          "repeated": 1
+        },
+        "target": {
+          "joint": 10571,
+          "loss": 4539,
+          "repeated": 11
+        },
+        "two_AB": {
+          "joint": 11145,
+          "loss": 4125,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 8854,
+          "loss": 6166,
+          "repeated": 2
+        }
+      }
+    },
+    "severe_q0_x2.7_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14328,
+          "loss": 762,
+          "repeated": 9
+        },
+        "fixed_one": {
+          "joint": 14217,
+          "loss": 803,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 14211,
+          "loss": 809,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14334,
+          "loss": 676,
+          "repeated": 1
+        },
+        "target": {
+          "joint": 14323,
+          "loss": 767,
+          "repeated": 9
+        },
+        "two_AB": {
+          "joint": 14342,
+          "loss": 928,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 14331,
+          "loss": 679,
+          "repeated": 1
+        }
+      }
+    },
+    "severe_q0_x2.7_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14328,
+          "loss": 762,
+          "repeated": 9
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15020,
+          "repeated": 2
+        },
+        "fixed_two": {
+          "joint": 8566,
+          "loss": 6454,
+          "repeated": 2
+        },
+        "phase4": {
+          "joint": 14334,
+          "loss": 676,
+          "repeated": 1
+        },
+        "target": {
+          "joint": 14323,
+          "loss": 767,
+          "repeated": 9
+        },
+        "two_AB": {
+          "joint": 14342,
+          "loss": 928,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 14331,
+          "loss": 679,
+          "repeated": 1
+        }
+      }
+    },
+    "severe_q1_x1.5_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14664,
+          "loss": 606,
+          "repeated": 27
+        },
+        "fixed_one": {
+          "joint": 14648,
+          "loss": 622,
+          "repeated": 27
+        },
+        "fixed_two": {
+          "joint": 14647,
+          "loss": 623,
+          "repeated": 27
+        },
+        "phase4": {
+          "joint": 14648,
+          "loss": 622,
+          "repeated": 27
+        },
+        "target": {
+          "joint": 14774,
+          "loss": 506,
+          "repeated": 28
+        },
+        "two_AB": {
+          "joint": 14678,
+          "loss": 592,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 14647,
+          "loss": 623,
+          "repeated": 27
+        }
+      }
+    },
+    "severe_q1_x1.5_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 9594,
+          "loss": 5676,
+          "repeated": 27
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15240,
+          "repeated": 24
+        },
+        "fixed_two": {
+          "joint": 8815,
+          "loss": 6455,
+          "repeated": 27
+        },
+        "phase4": {
+          "joint": 14279,
+          "loss": 991,
+          "repeated": 27
+        },
+        "target": {
+          "joint": 10550,
+          "loss": 4730,
+          "repeated": 28
+        },
+        "two_AB": {
+          "joint": 11145,
+          "loss": 4125,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 8815,
+          "loss": 6455,
+          "repeated": 27
+        }
+      }
+    },
+    "severe_q1_x2.7_h0": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14299,
+          "loss": 971,
+          "repeated": 27
+        },
+        "fixed_one": {
+          "joint": 14162,
+          "loss": 1108,
+          "repeated": 27
+        },
+        "fixed_two": {
+          "joint": 14156,
+          "loss": 1114,
+          "repeated": 27
+        },
+        "phase4": {
+          "joint": 14279,
+          "loss": 991,
+          "repeated": 27
+        },
+        "target": {
+          "joint": 14294,
+          "loss": 976,
+          "repeated": 27
+        },
+        "two_AB": {
+          "joint": 14342,
+          "loss": 928,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 14276,
+          "loss": 994,
+          "repeated": 27
+        }
+      }
+    },
+    "severe_q1_x2.7_h2.5": {
+      "n": 15000,
+      "scores": {
+        "dynamic": {
+          "joint": 14299,
+          "loss": 971,
+          "repeated": 27
+        },
+        "fixed_one": {
+          "joint": 0,
+          "loss": 15240,
+          "repeated": 24
+        },
+        "fixed_two": {
+          "joint": 8531,
+          "loss": 6739,
+          "repeated": 27
+        },
+        "phase4": {
+          "joint": 14279,
+          "loss": 991,
+          "repeated": 27
+        },
+        "target": {
+          "joint": 14294,
+          "loss": 976,
+          "repeated": 27
+        },
+        "two_AB": {
+          "joint": 14342,
+          "loss": 928,
+          "repeated": 27
+        },
+        "two_ABC": {
+          "joint": 14276,
+          "loss": 994,
+          "repeated": 27
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "curves": {
+      "difference": {
+        "coefficients": [
+          0.03203,
+          -0.60787
+        ],
+        "roots": [
+          0.05269218747429549
+        ]
+      },
+      "lower": {
+        "coefficients": [
+          0.030122654668340024,
+          -0.611510803065633
+        ],
+        "roots": [
+          0.04925939904467556
+        ]
+      },
+      "upper": {
+        "coefficients": [
+          0.03393188893790908,
+          -0.6041524030850892
+        ],
+        "roots": [
+          0.056164452486883655
+        ]
+      }
+    },
+    "histories": {
+      "000": {
+        "difference": 0.03203,
+        "losses": 62,
+        "lower": 0.030122654668340024,
+        "phase4": 94458,
+        "target": 97661,
+        "upper": 0.03393188893790908,
+        "wins": 3265
+      },
+      "001": {
+        "difference": -0.57584,
+        "losses": 58678,
+        "lower": -0.581388148397293,
+        "phase4": 94458,
+        "target": 36874,
+        "upper": -0.5702205141471802,
+        "wins": 1094
+      },
+      "010": {
+        "difference": 0.03203,
+        "losses": 62,
+        "lower": 0.030122654668340024,
+        "phase4": 94458,
+        "target": 97661,
+        "upper": 0.03393188893790908,
+        "wins": 3265
+      },
+      "011": {
+        "difference": -0.57584,
+        "losses": 58678,
+        "lower": -0.581388148397293,
+        "phase4": 94458,
+        "target": 36874,
+        "upper": -0.5702205141471802,
+        "wins": 1094
+      },
+      "100": {
+        "difference": 0.03203,
+        "losses": 62,
+        "lower": 0.030122654668340024,
+        "phase4": 94458,
+        "target": 97661,
+        "upper": 0.03393188893790908,
+        "wins": 3265
+      },
+      "101": {
+        "difference": -0.57584,
+        "losses": 58678,
+        "lower": -0.581388148397293,
+        "phase4": 94458,
+        "target": 36874,
+        "upper": -0.5702205141471802,
+        "wins": 1094
+      },
+      "110": {
+        "difference": 0.03203,
+        "losses": 62,
+        "lower": 0.030122654668340024,
+        "phase4": 94458,
+        "target": 97661,
+        "upper": 0.03393188893790908,
+        "wins": 3265
+      },
+      "111": {
+        "difference": -0.57584,
+        "losses": 58678,
+        "lower": -0.581388148397293,
+        "phase4": 94458,
+        "target": 36874,
+        "upper": -0.5702205141471802,
+        "wins": 1094
+      }
+    }
+  },
+  "worst": {
+    "dynamic": "severe_q1_x1.5_h2.5",
+    "fixed_one": "severe_q1_x1.5_h2.5",
+    "fixed_two": "severe_q1_x2.7_h2.5",
+    "phase4": "degraded_q1_x1.5_h2.5",
+    "target": "severe_q1_x1.5_h2.5",
+    "two_AB": "severe_q0.5_x1.5_h2.5",
+    "two_ABC": "severe_q1_x1.5_h2.5"
+  }
+}

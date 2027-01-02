@@ -1,0 +1,1151 @@
+{
+  "plan": {
+    "alpha": 0.05,
+    "base": "8c975b578e9b252d3901b3755ccfff0be8b497eb",
+    "block": 2500,
+    "dependence_mix": [
+      0,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1
+    ],
+    "extra_blackout": [
+      0,
+      0.001,
+      0.0025,
+      0.005,
+      0.01,
+      0.02
+    ],
+    "id": "v6-phase-9",
+    "n": 1000000,
+    "stress_seed": 60901,
+    "synthetic": true,
+    "target": 0.95
+  },
+  "scenarios": {
+    "common": {
+      "baseline": {
+        "lower": 0.9594040666731517,
+        "rate": 0.959986895146,
+        "status": "pass",
+        "upper": 0.9605637924025577
+      },
+      "blackout": [
+        {
+          "lower": 0.9594040666731517,
+          "probability": 0,
+          "rate": 0.959986895146,
+          "status": "pass",
+          "upper": 0.9605637924025577
+        },
+        {
+          "lower": 0.9584446626064785,
+          "probability": 0.001,
+          "rate": 0.959026908250854,
+          "status": "pass",
+          "upper": 0.9596032286101551
+        },
+        {
+          "lower": 0.9570055565064689,
+          "probability": 0.0025,
+          "rate": 0.957586927908135,
+          "status": "pass",
+          "upper": 0.9581623829215514
+        },
+        {
+          "lower": 0.954607046339786,
+          "probability": 0.005,
+          "rate": 0.95518696067027,
+          "status": "pass",
+          "upper": 0.9557609734405449
+        },
+        {
+          "lower": 0.9498100260064202,
+          "probability": 0.01,
+          "rate": 0.95038702619454,
+          "status": "inconclusive",
+          "upper": 0.9509581544785322
+        },
+        {
+          "lower": 0.9402159853396886,
+          "probability": 0.02,
+          "rate": 0.9407871572430799,
+          "status": "below",
+          "upper": 0.9413525165545066
+        }
+      ],
+      "blackout_limit": {
+        "lower": 0.009801987504348908,
+        "rate": 0.010403157789441675,
+        "upper": 0.01099749177109377
+      },
+      "conditional": {
+        "island": {
+          "lower": 0.961248240876825,
+          "rate": 0.961831,
+          "successes": 961831,
+          "upper": 0.9624078154378984
+        },
+        "mixed": {
+          "lower": 0.961248240876825,
+          "rate": 0.961831,
+          "successes": 961831,
+          "upper": 0.9624078154378984
+        },
+        "one": {
+          "lower": 0.9529072750402969,
+          "rate": 0.953547,
+          "successes": 953547,
+          "upper": 0.9541808885262504
+        },
+        "two": {
+          "lower": 0.961248240876825,
+          "rate": 0.961831,
+          "successes": 961831,
+          "upper": 0.9624078154378984
+        }
+      },
+      "dependence": [
+        {
+          "lower": 0.9594040666731517,
+          "rate": 0.959986895146,
+          "status": "pass",
+          "upper": 0.9605637924025577,
+          "weight": 0
+        },
+        {
+          "lower": 0.9585224573069429,
+          "rate": 0.9591047854007,
+          "status": "pass",
+          "upper": 0.959681187760031,
+          "weight": 0.05
+        },
+        {
+          "lower": 0.9576408479407341,
+          "rate": 0.9582226756554,
+          "status": "pass",
+          "upper": 0.9587985831175043,
+          "weight": 0.1
+        },
+        {
+          "lower": 0.9549960198421077,
+          "rate": 0.9555763464195,
+          "status": "pass",
+          "upper": 0.9561507691899241,
+          "weight": 0.25
+        },
+        {
+          "lower": 0.9505879730110637,
+          "rate": 0.951165797693,
+          "status": "pass",
+          "upper": 0.9517377459772906,
+          "weight": 0.5
+        },
+        {
+          "lower": 0.9417718793489757,
+          "rate": 0.94234470024,
+          "status": "below",
+          "upper": 0.9429116995520235,
+          "weight": 1
+        }
+      ],
+      "dependence_limit": {
+        "lower": 0.5333465723936313,
+        "rate": 0.5660800823940315,
+        "upper": 0.5984441897062662
+      },
+      "vertices": {
+        "lower": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9610801537332873,
+            "loss": 0.0002501288835058047,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9610801537332873,
+            "loss": 0.0002501288835058047,
+            "primary": 0
+          },
+          {
+            "both": 0.008,
+            "coupling": 0,
+            "independent": 0.960404676294927,
+            "loss": 0.007197949682103798,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.9594040666731517,
+            "loss": 0.01763218732417608,
+            "primary": 0.02
+          }
+        ],
+        "rate": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.961664060832,
+            "loss": 0.0002484205919999988,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.961664060832,
+            "loss": 0.0002484205919999988,
+            "primary": 0
+          },
+          {
+            "both": 0.008,
+            "coupling": 0,
+            "independent": 0.9609881863825599,
+            "loss": 0.007200961905759999,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.959986895146,
+            "loss": 0.017642194905999997,
+            "primary": 0.02
+          }
+        ],
+        "upper": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9622420264067749,
+            "loss": 0.000246709084226502,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9622420264067749,
+            "loss": 0.000246709084226502,
+            "primary": 0
+          },
+          {
+            "both": 0.008,
+            "coupling": 0,
+            "independent": 0.9615657591341543,
+            "loss": 0.007203928409065095,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.9605637924025577,
+            "loss": 0.01765209285053431,
+            "primary": 0.02
+          }
+        ]
+      }
+    },
+    "degraded": {
+      "baseline": {
+        "lower": 0.950659675709097,
+        "rate": 0.9513019867392,
+        "status": "pass",
+        "upper": 0.951938478987577
+      },
+      "blackout": [
+        {
+          "lower": 0.950659675709097,
+          "probability": 0,
+          "rate": 0.9513019867392,
+          "status": "pass",
+          "upper": 0.951938478987577
+        },
+        {
+          "lower": 0.949709016033388,
+          "probability": 0.001,
+          "rate": 0.9503506847524608,
+          "status": "inconclusive",
+          "upper": 0.9509865405085894
+        },
+        {
+          "lower": 0.9482830265198243,
+          "probability": 0.0025,
+          "rate": 0.948923731772352,
+          "status": "below",
+          "upper": 0.9495586327901081
+        },
+        {
+          "lower": 0.9459063773305516,
+          "probability": 0.005,
+          "rate": 0.9465454768055039,
+          "status": "below",
+          "upper": 0.9471787865926391
+        },
+        {
+          "lower": 0.9411530789520061,
+          "probability": 0.01,
+          "rate": 0.9417889668718079,
+          "status": "below",
+          "upper": 0.9424190941977012
+        },
+        {
+          "lower": 0.9316464821949151,
+          "probability": 0.02,
+          "rate": 0.932275947004416,
+          "status": "below",
+          "upper": 0.9328997094078254
+        }
+      ],
+      "blackout_limit": {
+        "lower": 0.0006939136327677176,
+        "rate": 0.0013686366236476122,
+        "upper": 0.0020363490187292888
+      },
+      "conditional": {
+        "island": {
+          "lower": 0.9523818884755981,
+          "rate": 0.953025,
+          "successes": 953025,
+          "upper": 0.9536622818425913
+        },
+        "mixed": {
+          "lower": 0.9523818884755981,
+          "rate": 0.953025,
+          "successes": 953025,
+          "upper": 0.9536622818425913
+        },
+        "one": {
+          "lower": 0.944250037445525,
+          "rate": 0.944943,
+          "successes": 944943,
+          "upper": 0.9456302373326605
+        },
+        "two": {
+          "lower": 0.9523818884755981,
+          "rate": 0.953025,
+          "successes": 953025,
+          "upper": 0.9536622818425913
+        }
+      },
+      "dependence": [
+        {
+          "lower": 0.950659675709097,
+          "rate": 0.9513019867392,
+          "status": "pass",
+          "upper": 0.951938478987577,
+          "weight": 0
+        },
+        {
+          "lower": 0.9497811904186994,
+          "rate": 0.95042297323824,
+          "status": "inconclusive",
+          "upper": 0.9510589427176313,
+          "weight": 0.05
+        },
+        {
+          "lower": 0.9489027051283017,
+          "rate": 0.94954395973728,
+          "status": "inconclusive",
+          "upper": 0.9501794064476854,
+          "weight": 0.1
+        },
+        {
+          "lower": 0.9462672492571085,
+          "rate": 0.9469069192344,
+          "status": "below",
+          "upper": 0.947540797637848,
+          "weight": 0.25
+        },
+        {
+          "lower": 0.9418748228051199,
+          "rate": 0.9425118517296,
+          "status": "below",
+          "upper": 0.9431431162881191,
+          "weight": 0.5
+        },
+        {
+          "lower": 0.9330899699011427,
+          "rate": 0.9337217167199999,
+          "status": "below",
+          "upper": 0.9343477535886612,
+          "weight": 1
+        }
+      ],
+      "dependence_limit": {
+        "lower": 0.03754620118900506,
+        "rate": 0.07405954162126455,
+        "upper": 0.11019892264912018
+      },
+      "vertices": {
+        "lower": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9523204360773638,
+            "loss": 0.0003454654273105946,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9523204360773638,
+            "loss": 0.0003454654273105946,
+            "primary": 0
+          },
+          {
+            "both": 0.003,
+            "coupling": 0,
+            "independent": 0.9520643574169906,
+            "loss": 0.0029221921758609474,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.950659675709097,
+            "loss": 0.017569705807954358,
+            "primary": 0.02
+          }
+        ],
+        "rate": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.952963924326,
+            "loss": 0.0003433476060000015,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.952963924326,
+            "loss": 0.0003433476060000015,
+            "primary": 0
+          },
+          {
+            "both": 0.003,
+            "coupling": 0,
+            "independent": 0.95270771177826,
+            "loss": 0.0029220190158600013,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.9513019867392,
+            "loss": 0.0175802700192,
+            "primary": 0.02
+          }
+        ],
+        "upper": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9536015836822298,
+            "loss": 0.00034122534691538933,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9536015836822298,
+            "loss": 0.00034122534691538933,
+            "primary": 0
+          },
+          {
+            "both": 0.003,
+            "coupling": 0,
+            "independent": 0.9533452388531908,
+            "loss": 0.00292182584777715,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.951938478987577,
+            "loss": 0.01759072539891585,
+            "primary": 0.02
+          }
+        ]
+      }
+    },
+    "expensive": {
+      "baseline": {
+        "lower": 0.9498177754133731,
+        "rate": 0.9504654803784001,
+        "status": "inconclusive",
+        "upper": 0.9511073773802066
+      },
+      "blackout": [
+        {
+          "lower": 0.9498177754133731,
+          "probability": 0,
+          "rate": 0.9504654803784001,
+          "status": "inconclusive",
+          "upper": 0.9511073773802066
+        },
+        {
+          "lower": 0.9488679576379597,
+          "probability": 0.001,
+          "rate": 0.9495150148980217,
+          "status": "inconclusive",
+          "upper": 0.9501562700028263
+        },
+        {
+          "lower": 0.9474432309748397,
+          "probability": 0.0025,
+          "rate": 0.9480893166774541,
+          "status": "below",
+          "upper": 0.9487296089367561
+        },
+        {
+          "lower": 0.9450686865363063,
+          "probability": 0.005,
+          "rate": 0.945713152976508,
+          "status": "below",
+          "upper": 0.9463518404933056
+        },
+        {
+          "lower": 0.9403195976592393,
+          "probability": 0.01,
+          "rate": 0.940960825574616,
+          "status": "below",
+          "upper": 0.9415963036064045
+        },
+        {
+          "lower": 0.9308214199051056,
+          "probability": 0.02,
+          "rate": 0.9314561707708321,
+          "status": "below",
+          "upper": 0.9320852298326024
+        }
+      ],
+      "blackout_limit": {
+        "lower": null,
+        "rate": 0.0004897393835016084,
+        "upper": 0.0011643032180623791
+      },
+      "conditional": {
+        "island": {
+          "lower": 0.9514851580042597,
+          "rate": 0.952134,
+          "successes": 952134,
+          "upper": 0.9527770238367782
+        },
+        "mixed": {
+          "lower": 0.9514851580042597,
+          "rate": 0.952134,
+          "successes": 952134,
+          "upper": 0.9527770238367782
+        },
+        "one": {
+          "lower": 0.9514851580042597,
+          "rate": 0.952134,
+          "successes": 952134,
+          "upper": 0.9527770238367782
+        },
+        "two": {
+          "lower": 0.9514851580042597,
+          "rate": 0.952134,
+          "successes": 952134,
+          "upper": 0.9527770238367782
+        }
+      },
+      "dependence": [
+        {
+          "lower": 0.9498177754133731,
+          "rate": 0.9504654803784001,
+          "status": "inconclusive",
+          "upper": 0.9511073773802066,
+          "weight": 0
+        },
+        {
+          "lower": 0.9489496593849132,
+          "rate": 0.94959677235948,
+          "status": "inconclusive",
+          "upper": 0.9502380826791984,
+          "weight": 0.05
+        },
+        {
+          "lower": 0.9480815433564532,
+          "rate": 0.9487280643405601,
+          "status": "below",
+          "upper": 0.9493687879781901,
+          "weight": 0.1
+        },
+        {
+          "lower": 0.9454771952710734,
+          "rate": 0.9461219402838,
+          "status": "below",
+          "upper": 0.9467609038751655,
+          "weight": 0.25
+        },
+        {
+          "lower": 0.9411366151287738,
+          "rate": 0.9417784001892001,
+          "status": "below",
+          "upper": 0.9424144303701246,
+          "weight": 0.5
+        },
+        {
+          "lower": 0.9324554548441746,
+          "rate": 0.9330913200000001,
+          "status": "below",
+          "upper": 0.9337214833600426,
+          "weight": 1
+        }
+      ],
+      "dependence_limit": {
+        "lower": null,
+        "rate": 0.02679153226758539,
+        "upper": 0.0636940141773718
+      },
+      "vertices": {
+        "lower": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9514851580042597,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9514851580042597,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0.008,
+            "coupling": 0,
+            "independent": 0.950818204967905,
+            "loss": 0.006944928227679411,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.9498177754133731,
+            "loss": 0.017362320569198526,
+            "primary": 0.02
+          }
+        ],
+        "rate": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.952134,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.952134,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0.008,
+            "coupling": 0,
+            "independent": 0.95146659215136,
+            "loss": 0.0069496641513599995,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.9504654803784001,
+            "loss": 0.0173741603784,
+            "primary": 0.02
+          }
+        ],
+        "upper": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9527770238367782,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9527770238367782,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0.008,
+            "coupling": 0,
+            "independent": 0.9521091652541495,
+            "loss": 0.0069543576080655966,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.9511073773802066,
+            "loss": 0.01738589402016399,
+            "primary": 0.02
+          }
+        ]
+      }
+    },
+    "nominal": {
+      "baseline": {
+        "lower": 0.952994051001358,
+        "rate": 0.9536332122596,
+        "status": "pass",
+        "upper": 0.9542665359691741
+      },
+      "blackout": [
+        {
+          "lower": 0.952994051001358,
+          "probability": 0,
+          "rate": 0.9536332122596,
+          "status": "pass",
+          "upper": 0.9542665359691741
+        },
+        {
+          "lower": 0.9520410569503567,
+          "probability": 0.001,
+          "rate": 0.9526795790473404,
+          "status": "pass",
+          "upper": 0.9533122694332049
+        },
+        {
+          "lower": 0.9506115658738546,
+          "probability": 0.0025,
+          "rate": 0.951249129228951,
+          "status": "pass",
+          "upper": 0.9518808696292512
+        },
+        {
+          "lower": 0.9482290807463513,
+          "probability": 0.005,
+          "rate": 0.9488650461983019,
+          "status": "below",
+          "upper": 0.9494952032893282
+        },
+        {
+          "lower": 0.9434641104913445,
+          "probability": 0.01,
+          "rate": 0.944096880137004,
+          "status": "below",
+          "upper": 0.9447238706094824
+        },
+        {
+          "lower": 0.9339341699813308,
+          "probability": 0.02,
+          "rate": 0.9345605480144079,
+          "status": "below",
+          "upper": 0.9351812052497906
+        }
+      ],
+      "blackout_limit": {
+        "lower": 0.0031417310509043173,
+        "rate": 0.003809863386564749,
+        "upper": 0.004471010779856122
+      },
+      "conditional": {
+        "island": {
+          "lower": 0.9530018872184675,
+          "rate": 0.953641,
+          "successes": 953641,
+          "upper": 0.9542742751321956
+        },
+        "mixed": {
+          "lower": 0.9530018872184675,
+          "rate": 0.953641,
+          "successes": 953641,
+          "upper": 0.9542742751321956
+        },
+        "one": {
+          "lower": 0.9452247761531319,
+          "rate": 0.945912,
+          "successes": 945912,
+          "upper": 0.9465934861071854
+        },
+        "two": {
+          "lower": 0.9530018872184675,
+          "rate": 0.953641,
+          "successes": 953641,
+          "upper": 0.9542742751321956
+        }
+      },
+      "dependence": [
+        {
+          "lower": 0.952994051001358,
+          "rate": 0.9536332122596,
+          "status": "pass",
+          "upper": 0.9542665359691741,
+          "weight": 0
+        },
+        {
+          "lower": 0.9529866657011482,
+          "rate": 0.9536258726466199,
+          "status": "pass",
+          "upper": 0.9542592421383002,
+          "weight": 0.05
+        },
+        {
+          "lower": 0.9529792804009383,
+          "rate": 0.95361853303364,
+          "status": "pass",
+          "upper": 0.9542519483074262,
+          "weight": 0.1
+        },
+        {
+          "lower": 0.9529571245003087,
+          "rate": 0.9535965141946999,
+          "status": "pass",
+          "upper": 0.9542300668148045,
+          "weight": 0.25
+        },
+        {
+          "lower": 0.9529201979992594,
+          "rate": 0.9535598161298,
+          "status": "pass",
+          "upper": 0.9541935976604348,
+          "weight": 0.5
+        },
+        {
+          "lower": 0.9528463449971608,
+          "rate": 0.95348642,
+          "status": "pass",
+          "upper": 0.9541206593516955,
+          "weight": 1
+        }
+      ],
+      "dependence_limit": {
+        "lower": 1.0,
+        "rate": 1.0,
+        "upper": 1.0
+      },
+      "vertices": {
+        "lower": [
+          {
+            "both": 0,
+            "coupling": 0,
+            "independent": 0.9530018872184675,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0,
+            "coupling": 1,
+            "independent": 0.9530018872184675,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.952994051001358,
+            "loss": 0.0001477060041972783,
+            "primary": 0.02
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.952994051001358,
+            "loss": 0.0001477060041972783,
+            "primary": 0.02
+          }
+        ],
+        "rate": [
+          {
+            "both": 0,
+            "coupling": 0,
+            "independent": 0.953641,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0,
+            "coupling": 1,
+            "independent": 0.953641,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9536332122596,
+            "loss": 0.00014679225959999973,
+            "primary": 0.02
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9536332122596,
+            "loss": 0.00014679225959999973,
+            "primary": 0.02
+          }
+        ],
+        "upper": [
+          {
+            "both": 0,
+            "coupling": 0,
+            "independent": 0.9542742751321956,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0,
+            "coupling": 1,
+            "independent": 0.9542742751321956,
+            "loss": 0.0,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9542665359691741,
+            "loss": 0.00014587661747860443,
+            "primary": 0.02
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9542665359691741,
+            "loss": 0.00014587661747860443,
+            "primary": 0.02
+          }
+        ]
+      }
+    },
+    "severe": {
+      "baseline": {
+        "lower": 0.9606991453244487,
+        "rate": 0.9612725423327999,
+        "status": "pass",
+        "upper": 0.9618399914587863
+      },
+      "blackout": [
+        {
+          "lower": 0.9606991453244487,
+          "probability": 0,
+          "rate": 0.9612725423327999,
+          "status": "pass",
+          "upper": 0.9618399914587863
+        },
+        {
+          "lower": 0.9597384461791242,
+          "probability": 0.001,
+          "rate": 0.9603112697904671,
+          "status": "pass",
+          "upper": 0.9608781514673275
+        },
+        {
+          "lower": 0.9582973974611376,
+          "probability": 0.0025,
+          "rate": 0.958869360976968,
+          "status": "pass",
+          "upper": 0.9594353914801393
+        },
+        {
+          "lower": 0.9558956495978265,
+          "probability": 0.005,
+          "rate": 0.9564661796211359,
+          "status": "pass",
+          "upper": 0.9570307915014924
+        },
+        {
+          "lower": 0.9510921538712042,
+          "probability": 0.01,
+          "rate": 0.9516598169094719,
+          "status": "pass",
+          "upper": 0.9522215915441984
+        },
+        {
+          "lower": 0.9414851624179597,
+          "probability": 0.02,
+          "rate": 0.9420470914861439,
+          "status": "below",
+          "upper": 0.9426031916296106
+        }
+      ],
+      "blackout_limit": {
+        "lower": 0.011136832354353143,
+        "rate": 0.0117266871114865,
+        "upper": 0.012309730894874749
+      },
+      "conditional": {
+        "island": {
+          "lower": 0.9625457090320516,
+          "rate": 0.963119,
+          "successes": 963119,
+          "upper": 0.963686330585427
+        },
+        "mixed": {
+          "lower": 0.9625457090320516,
+          "rate": 0.963119,
+          "successes": 963119,
+          "upper": 0.963686330585427
+        },
+        "one": {
+          "lower": 0.9541986933462572,
+          "rate": 0.95483,
+          "successes": 954830,
+          "upper": 0.95545545362283
+        },
+        "two": {
+          "lower": 0.9625457090320516,
+          "rate": 0.963119,
+          "successes": 963119,
+          "upper": 0.963686330585427
+        }
+      },
+      "dependence": [
+        {
+          "lower": 0.9606991453244487,
+          "rate": 0.9612725423327999,
+          "status": "pass",
+          "upper": 0.9618399914587863,
+          "weight": 0
+        },
+        {
+          "lower": 0.9598163488481583,
+          "rate": 0.9603892546931599,
+          "status": "pass",
+          "upper": 0.9609562181529503,
+          "weight": 0.05
+        },
+        {
+          "lower": 0.9589335523718678,
+          "rate": 0.9595059670535199,
+          "status": "pass",
+          "upper": 0.9600724448471142,
+          "weight": 0.1
+        },
+        {
+          "lower": 0.9562851629429967,
+          "rate": 0.9568561041345999,
+          "status": "pass",
+          "upper": 0.9574211249296062,
+          "weight": 0.25
+        },
+        {
+          "lower": 0.9518711805615446,
+          "rate": 0.9524396659364,
+          "status": "pass",
+          "upper": 0.953002258400426,
+          "weight": 0.5
+        },
+        {
+          "lower": 0.9430432157986407,
+          "rate": 0.9436067895399999,
+          "status": "below",
+          "upper": 0.9441645253420657,
+          "weight": 1
+        }
+      ],
+      "dependence_limit": {
+        "lower": 0.6059802917093422,
+        "rate": 0.6381014420961603,
+        "upper": 0.669854553232177
+      },
+      "vertices": {
+        "lower": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9623774999719514,
+            "loss": 0.00025031030638560353,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9623774999719514,
+            "loss": 0.00025031030638560353,
+            "primary": 0
+          },
+          {
+            "both": 0.008,
+            "coupling": 0,
+            "independent": 0.9617011118411474,
+            "loss": 0.007207551788026844,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.9606991453244487,
+            "loss": 0.017655929525807985,
+            "primary": 0.02
+          }
+        ],
+        "rate": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9629519600719999,
+            "loss": 0.0002485705319999997,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9629519600719999,
+            "loss": 0.0002485705319999997,
+            "primary": 0
+          },
+          {
+            "both": 0.008,
+            "coupling": 0,
+            "independent": 0.9622751817784798,
+            "loss": 0.007210472025679999,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.9612725423327999,
+            "loss": 0.0176657527928,
+            "primary": 0.02
+          }
+        ],
+        "upper": [
+          {
+            "both": 0.0,
+            "coupling": 0,
+            "independent": 0.9635204619528767,
+            "loss": 0.00024682753835435716,
+            "primary": 0
+          },
+          {
+            "both": 0.0,
+            "coupling": 1,
+            "independent": 0.9635204619528767,
+            "loss": 0.00024682753835435716,
+            "primary": 0
+          },
+          {
+            "both": 0.008,
+            "coupling": 0,
+            "independent": 0.962843297696264,
+            "loss": 0.007213346418933754,
+            "primary": 0.02
+          },
+          {
+            "both": 0.02,
+            "coupling": 1,
+            "independent": 0.9618399914587863,
+            "loss": 0.017675466116720565,
+            "primary": 0.02
+          }
+        ]
+      }
+    }
+  },
+  "tail": 0.00125
+}

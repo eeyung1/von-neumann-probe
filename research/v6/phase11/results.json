@@ -1,0 +1,3653 @@
+{
+  "plan": {
+    "phase": 11,
+    "exploratory": true,
+    "seed": 61101,
+    "n": 100000,
+    "block": 2500,
+    "alpha": 0.05,
+    "target": 0.95,
+    "outage_design": [
+      0.01,
+      0.01,
+      0.003
+    ],
+    "policies": {
+      "reference": {
+        "initial": 32,
+        "success": 0
+      },
+      "ideal_1": {
+        "initial": 1
+      },
+      "independent_1": {
+        "initial": 1,
+        "success": 0.99
+      },
+      "independent_2": {
+        "initial": 2,
+        "success": 0.99
+      },
+      "batch_2": {
+        "initial": 2,
+        "success": 0.99,
+        "batch": true
+      },
+      "retention_2": {
+        "initial": 2,
+        "success": 0.99,
+        "retain": 0.99
+      },
+      "delay_2": {
+        "initial": 2,
+        "success": 0.99,
+        "late": 0.1
+      },
+      "combined_2": {
+        "initial": 2,
+        "success": 0.99,
+        "retain": 0.99,
+        "late": 0.1,
+        "fatal": 0.001
+      },
+      "combined_4": {
+        "initial": 4,
+        "success": 0.99,
+        "retain": 0.99,
+        "late": 0.1,
+        "fatal": 0.001
+      },
+      "combined_6": {
+        "initial": 6,
+        "success": 0.99,
+        "retain": 0.99,
+        "late": 0.1,
+        "fatal": 0.001
+      }
+    }
+  },
+  "files": {
+    "research/v6/phase10/audit/polytope.py": "2ca697455086a77a50b0a9bc4da95bbc4b8f563c715982daad7ebeb44345b388",
+    "research/v6/phase10/evidence/confirmation-lock.json": "63d9b13ea5f199c17fd82d8896c126f022514197e233872bf90c37b1d2597859",
+    "research/v6/phase10/verify_evidence.py": "d11f8c7b21c436c48e587094cff1d3033f7a887bbb859ccecfdab51519f09abf",
+    "research/v6/phase11/plan.json": "a4fbb921d3258ff6ae7a79d547d76df74d2611c8cc1f3206ef59d631f50a188a",
+    "simulator/v6/phase11/__init__.py": "a624892b156e5babd29bea4e652499b17ebe0b6af8bb6b9fd1229f930d965258",
+    "simulator/v6/phase11/__main__.py": "af286ee3f5e995fd429c97415da7dce682ea6d606bc4321884cedd5a389524e3",
+    "simulator/v6/phase11/mission.py": "9083de14713a4ddaeb8ee2c847ee7d7f5e59aa01753e5b4a7549213c0505d270",
+    "simulator/v6/phase11/study.py": "8e3f4c31cb03d46a994767ded7cd8f8c89f8e4bb547934c2b0f4f82a3effb423",
+    "simulator/v6/phase11/workshops.py": "ed82bd584d2bc4a92641d7028cad544e9a41d7186d3f3ebd27cd53892efc2f5d"
+  },
+  "tail": 0.000125,
+  "policies": {
+    "reference": {
+      "nominal": {
+        "fleet": {
+          "binary": 98412,
+          "blocked": 0,
+          "blocked_parents": 0,
+          "attempts": 2964773,
+          "commissioned": 0,
+          "active_g6": 3200000,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95400,
+            "short": 4337,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6021985,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.954,
+            "lower": 0.9515265989676303,
+            "upper": 0.9563889416444964
+          },
+          "one": {
+            "successes": 94611,
+            "short": 5126,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6011972,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.94611,
+            "lower": 0.9434484184586422,
+            "upper": 0.9486886073435192
+          },
+          "mixed": {
+            "successes": 95400,
+            "short": 4337,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6021985,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.954,
+            "lower": 0.9515265989676303,
+            "upper": 0.9563889416444964
+          },
+          "island": {
+            "successes": 95400,
+            "short": 4337,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6021985,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.954,
+            "lower": 0.9515265989676303,
+            "upper": 0.9563889416444964
+          }
+        },
+        "mission": {
+          "rate": 0.9539975665475954,
+          "lower": 0.9515241074761492,
+          "upper": 0.9563865666892338,
+          "status": "pass"
+        }
+      },
+      "degraded": {
+        "fleet": {
+          "binary": 98415,
+          "blocked": 0,
+          "blocked_parents": 0,
+          "attempts": 2964549,
+          "commissioned": 0,
+          "active_g6": 3200000,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95348,
+            "short": 4347,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6021067,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95348,
+            "lower": 0.9509936409497681,
+            "upper": 0.9558819977031311
+          },
+          "one": {
+            "successes": 94521,
+            "short": 5174,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6010800,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.94521,
+            "lower": 0.9425280143942737,
+            "upper": 0.947809180536949
+          },
+          "mixed": {
+            "successes": 95348,
+            "short": 4347,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6021067,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95348,
+            "lower": 0.9509936409497681,
+            "upper": 0.9558819977031311
+          },
+          "island": {
+            "successes": 95348,
+            "short": 4347,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6021067,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95348,
+            "lower": 0.9509936409497681,
+            "upper": 0.9558819977031311
+          }
+        },
+        "mission": {
+          "rate": 0.9523304625862521,
+          "lower": 0.9498468068331813,
+          "upper": 0.9547298598175692,
+          "status": "inconclusive"
+        }
+      },
+      "severe": {
+        "fleet": {
+          "binary": 98420,
+          "blocked": 0,
+          "blocked_parents": 0,
+          "attempts": 2985209,
+          "commissioned": 0,
+          "active_g6": 3200000,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 96323,
+            "short": 3325,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6085925,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.96323,
+            "lower": 0.9610022299231112,
+            "upper": 0.9653715654080494
+          },
+          "one": {
+            "successes": 95472,
+            "short": 4176,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6075548,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95472,
+            "lower": 0.9522646816623181,
+            "upper": 0.9570907231586768
+          },
+          "mixed": {
+            "successes": 96323,
+            "short": 3325,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6085925,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.96323,
+            "lower": 0.9610022299231112,
+            "upper": 0.9653715654080494
+          },
+          "island": {
+            "successes": 96323,
+            "short": 3325,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6085925,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.96323,
+            "lower": 0.9610022299231112,
+            "upper": 0.9653715654080494
+          }
+        },
+        "mission": {
+          "rate": 0.9620463205802703,
+          "lower": 0.9598203088449805,
+          "upper": 0.9641862369390951,
+          "status": "pass"
+        }
+      },
+      "common": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 0,
+          "blocked_parents": 0,
+          "attempts": 2985356,
+          "commissioned": 0,
+          "active_g6": 3200000,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 96195,
+            "short": 3320,
+            "bad": 488,
+            "overlap": 3,
+            "conforming": 6086270,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.96195,
+            "lower": 0.9596862200033084,
+            "upper": 0.9641278180350351
+          },
+          "one": {
+            "successes": 95355,
+            "short": 4161,
+            "bad": 488,
+            "overlap": 4,
+            "conforming": 6075902,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95355,
+            "lower": 0.9510653803895438,
+            "upper": 0.9559502450670231
+          },
+          "mixed": {
+            "successes": 96195,
+            "short": 3320,
+            "bad": 488,
+            "overlap": 3,
+            "conforming": 6086270,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.96195,
+            "lower": 0.9596862200033084,
+            "upper": 0.9641278180350351
+          },
+          "island": {
+            "successes": 96195,
+            "short": 3320,
+            "bad": 488,
+            "overlap": 3,
+            "conforming": 6086270,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.96195,
+            "lower": 0.9596862200033084,
+            "upper": 0.9641278180350351
+          }
+        },
+        "mission": {
+          "rate": 0.9607682844467013,
+          "lower": 0.9585063323559102,
+          "upper": 0.9629443834910233,
+          "status": "pass"
+        }
+      },
+      "expensive": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 0,
+          "blocked_parents": 0,
+          "attempts": 2976668,
+          "commissioned": 0,
+          "active_g6": 3200000,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95223,
+            "short": 4294,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6065225,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95223,
+            "lower": 0.9497128320680903,
+            "upper": 0.9546630421592593
+          },
+          "one": {
+            "successes": 95223,
+            "short": 4294,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6062399,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95223,
+            "lower": 0.9497128320680903,
+            "upper": 0.9546630421592593
+          },
+          "mixed": {
+            "successes": 95223,
+            "short": 4294,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6065225,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95223,
+            "lower": 0.9497128320680903,
+            "upper": 0.9546630421592593
+          },
+          "island": {
+            "successes": 95223,
+            "short": 4294,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6065225,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95223,
+            "lower": 0.9497128320680903,
+            "upper": 0.9546630421592593
+          }
+        },
+        "mission": {
+          "rate": 0.9510931615107984,
+          "lower": 0.9485789987492664,
+          "upper": 0.953523298934886,
+          "status": "inconclusive"
+        }
+      }
+    },
+    "ideal_1": {
+      "nominal": {
+        "fleet": {
+          "binary": 98412,
+          "blocked": 1012,
+          "blocked_parents": 1012,
+          "attempts": 2961912,
+          "commissioned": 2961912,
+          "active_g6": 3061912,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 94916,
+            "short": 4821,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6015321,
+            "wins": 0,
+            "losses": 484,
+            "passed_with_block": 474,
+            "rate": 0.94916,
+            "lower": 0.946569109499075,
+            "upper": 0.951667342744393
+          },
+          "one": {
+            "successes": 94432,
+            "short": 5305,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6008011,
+            "wins": 0,
+            "losses": 179,
+            "passed_with_block": 0,
+            "rate": 0.94432,
+            "lower": 0.9416180326821807,
+            "upper": 0.9469393294499051
+          },
+          "mixed": {
+            "successes": 94916,
+            "short": 4821,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6015321,
+            "wins": 0,
+            "losses": 484,
+            "passed_with_block": 474,
+            "rate": 0.94916,
+            "lower": 0.946569109499075,
+            "upper": 0.951667342744393
+          },
+          "island": {
+            "successes": 94916,
+            "short": 4821,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6015321,
+            "wins": 0,
+            "losses": 484,
+            "passed_with_block": 474,
+            "rate": 0.94916,
+            "lower": 0.946569109499075,
+            "upper": 0.951667342744393
+          }
+        },
+        "mission": {
+          "rate": 0.9491585072357873,
+          "lower": 0.9465675824762886,
+          "upper": 0.951665884519384,
+          "status": "inconclusive"
+        }
+      },
+      "degraded": {
+        "fleet": {
+          "binary": 98415,
+          "blocked": 1011,
+          "blocked_parents": 1011,
+          "attempts": 2961691,
+          "commissioned": 2961691,
+          "active_g6": 3061691,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 94863,
+            "short": 4832,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6014405,
+            "wins": 0,
+            "losses": 485,
+            "passed_with_block": 473,
+            "rate": 0.94863,
+            "lower": 0.9460266490131266,
+            "upper": 0.9511499029445677
+          },
+          "one": {
+            "successes": 94380,
+            "short": 5315,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6006848,
+            "wins": 0,
+            "losses": 141,
+            "passed_with_block": 0,
+            "rate": 0.9438,
+            "lower": 0.9410864462547959,
+            "upper": 0.9464310135458996
+          },
+          "mixed": {
+            "successes": 94863,
+            "short": 4832,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6014405,
+            "wins": 0,
+            "losses": 485,
+            "passed_with_block": 473,
+            "rate": 0.94863,
+            "lower": 0.9460266490131266,
+            "upper": 0.9511499029445677
+          },
+          "island": {
+            "successes": 94863,
+            "short": 4832,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6014405,
+            "wins": 0,
+            "losses": 485,
+            "passed_with_block": 473,
+            "rate": 0.94863,
+            "lower": 0.9460266490131266,
+            "upper": 0.9511499029445677
+          }
+        },
+        "mission": {
+          "rate": 0.9474909143607846,
+          "lower": 0.9448905221010568,
+          "upper": 0.9500079594344992,
+          "status": "inconclusive"
+        }
+      },
+      "severe": {
+        "fleet": {
+          "binary": 98420,
+          "blocked": 1016,
+          "blocked_parents": 1016,
+          "attempts": 2982342,
+          "commissioned": 2982342,
+          "active_g6": 3082342,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95836,
+            "short": 3812,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6079231,
+            "wins": 0,
+            "losses": 487,
+            "passed_with_block": 477,
+            "rate": 0.95836,
+            "lower": 0.955998737397095,
+            "upper": 0.9606359800996073
+          },
+          "one": {
+            "successes": 95350,
+            "short": 4299,
+            "bad": 356,
+            "overlap": 5,
+            "conforming": 6071566,
+            "wins": 0,
+            "losses": 122,
+            "passed_with_block": 0,
+            "rate": 0.9535,
+            "lower": 0.9510141377775247,
+            "upper": 0.9559014971050405
+          },
+          "mixed": {
+            "successes": 95836,
+            "short": 3812,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6079231,
+            "wins": 0,
+            "losses": 487,
+            "passed_with_block": 477,
+            "rate": 0.95836,
+            "lower": 0.955998737397095,
+            "upper": 0.9606359800996073
+          },
+          "island": {
+            "successes": 95836,
+            "short": 3812,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6079231,
+            "wins": 0,
+            "losses": 487,
+            "passed_with_block": 477,
+            "rate": 0.95836,
+            "lower": 0.955998737397095,
+            "upper": 0.9606359800996073
+          }
+        },
+        "mission": {
+          "rate": 0.9571965924845691,
+          "lower": 0.9548376553785837,
+          "upper": 0.9594703525372414,
+          "status": "pass"
+        }
+      },
+      "common": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 1012,
+          "blocked_parents": 1012,
+          "attempts": 2982502,
+          "commissioned": 2982502,
+          "active_g6": 3082502,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95710,
+            "short": 3806,
+            "bad": 487,
+            "overlap": 3,
+            "conforming": 6079607,
+            "wins": 0,
+            "losses": 485,
+            "passed_with_block": 477,
+            "rate": 0.9571,
+            "lower": 0.9547056642773438,
+            "upper": 0.9594092913043398
+          },
+          "one": {
+            "successes": 95223,
+            "short": 4294,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6071931,
+            "wins": 0,
+            "losses": 132,
+            "passed_with_block": 0,
+            "rate": 0.95223,
+            "lower": 0.9497128320680903,
+            "upper": 0.9546630421592593
+          },
+          "mixed": {
+            "successes": 95710,
+            "short": 3806,
+            "bad": 487,
+            "overlap": 3,
+            "conforming": 6079607,
+            "wins": 0,
+            "losses": 485,
+            "passed_with_block": 477,
+            "rate": 0.9571,
+            "lower": 0.9547056642773438,
+            "upper": 0.9594092913043398
+          },
+          "island": {
+            "successes": 95710,
+            "short": 3806,
+            "bad": 487,
+            "overlap": 3,
+            "conforming": 6079607,
+            "wins": 0,
+            "losses": 485,
+            "passed_with_block": 477,
+            "rate": 0.9571,
+            "lower": 0.9547056642773438,
+            "upper": 0.9594092913043398
+          }
+        },
+        "mission": {
+          "rate": 0.955938057150019,
+          "lower": 0.9535460934100412,
+          "upper": 0.9582450816424128,
+          "status": "pass"
+        }
+      },
+      "expensive": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 0,
+          "blocked_parents": 0,
+          "attempts": 2976668,
+          "commissioned": 2976668,
+          "active_g6": 3076668,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95223,
+            "short": 4294,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6065225,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95223,
+            "lower": 0.9497128320680903,
+            "upper": 0.9546630421592593
+          },
+          "one": {
+            "successes": 95223,
+            "short": 4294,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6062399,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95223,
+            "lower": 0.9497128320680903,
+            "upper": 0.9546630421592593
+          },
+          "mixed": {
+            "successes": 95223,
+            "short": 4294,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6065225,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95223,
+            "lower": 0.9497128320680903,
+            "upper": 0.9546630421592593
+          },
+          "island": {
+            "successes": 95223,
+            "short": 4294,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6065225,
+            "wins": 0,
+            "losses": 0,
+            "passed_with_block": 0,
+            "rate": 0.95223,
+            "lower": 0.9497128320680903,
+            "upper": 0.9546630421592593
+          }
+        },
+        "mission": {
+          "rate": 0.9510931615107984,
+          "lower": 0.9485789987492664,
+          "upper": 0.953523298934886,
+          "status": "inconclusive"
+        }
+      }
+    },
+    "independent_1": {
+      "nominal": {
+        "fleet": {
+          "binary": 98412,
+          "blocked": 25235,
+          "blocked_parents": 28635,
+          "attempts": 2915464,
+          "commissioned": 2886201,
+          "active_g6": 2986201,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 91599,
+            "short": 8150,
+            "bad": 272,
+            "overlap": 21,
+            "conforming": 5869558,
+            "wins": 0,
+            "losses": 3801,
+            "passed_with_block": 20851,
+            "rate": 0.91599,
+            "lower": 0.9127337009832887,
+            "upper": 0.9191689658248668
+          },
+          "one": {
+            "successes": 91144,
+            "short": 8605,
+            "bad": 272,
+            "overlap": 21,
+            "conforming": 5862574,
+            "wins": 0,
+            "losses": 3467,
+            "passed_with_block": 20405,
+            "rate": 0.91144,
+            "lower": 0.9081064855741253,
+            "upper": 0.9146970310628859
+          },
+          "mixed": {
+            "successes": 91599,
+            "short": 8150,
+            "bad": 272,
+            "overlap": 21,
+            "conforming": 5869558,
+            "wins": 0,
+            "losses": 3801,
+            "passed_with_block": 20851,
+            "rate": 0.91599,
+            "lower": 0.9127337009832887,
+            "upper": 0.9191689658248668
+          },
+          "island": {
+            "successes": 91599,
+            "short": 8150,
+            "bad": 272,
+            "overlap": 21,
+            "conforming": 5869558,
+            "wins": 0,
+            "losses": 3801,
+            "passed_with_block": 20851,
+            "rate": 0.91599,
+            "lower": 0.9127337009832887,
+            "upper": 0.9191689658248668
+          }
+        },
+        "mission": {
+          "rate": 0.915988596678271,
+          "lower": 0.9127322738466013,
+          "upper": 0.9191675865802027,
+          "status": "below"
+        }
+      },
+      "degraded": {
+        "fleet": {
+          "binary": 98415,
+          "blocked": 25225,
+          "blocked_parents": 28627,
+          "attempts": 2915242,
+          "commissioned": 2885975,
+          "active_g6": 2985975,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 91549,
+            "short": 8159,
+            "bad": 314,
+            "overlap": 22,
+            "conforming": 5868647,
+            "wins": 0,
+            "losses": 3799,
+            "passed_with_block": 20833,
+            "rate": 0.91549,
+            "lower": 0.9122250821092823,
+            "upper": 0.9186776781073803
+          },
+          "one": {
+            "successes": 91095,
+            "short": 8613,
+            "bad": 314,
+            "overlap": 22,
+            "conforming": 5861420,
+            "wins": 0,
+            "losses": 3426,
+            "passed_with_block": 20388,
+            "rate": 0.91095,
+            "lower": 0.9076083292584565,
+            "upper": 0.9142152788743774
+          },
+          "mixed": {
+            "successes": 91549,
+            "short": 8159,
+            "bad": 314,
+            "overlap": 22,
+            "conforming": 5868647,
+            "wins": 0,
+            "losses": 3799,
+            "passed_with_block": 20833,
+            "rate": 0.91549,
+            "lower": 0.9122250821092823,
+            "upper": 0.9186776781073803
+          },
+          "island": {
+            "successes": 91549,
+            "short": 8159,
+            "bad": 314,
+            "overlap": 22,
+            "conforming": 5868647,
+            "wins": 0,
+            "losses": 3799,
+            "passed_with_block": 20833,
+            "rate": 0.91549,
+            "lower": 0.9122250821092823,
+            "upper": 0.9186776781073803
+          }
+        },
+        "mission": {
+          "rate": 0.9143908721765819,
+          "lower": 0.91112974816526,
+          "upper": 0.9175748497678008,
+          "status": "below"
+        }
+      },
+      "severe": {
+        "fleet": {
+          "binary": 98420,
+          "blocked": 25431,
+          "blocked_parents": 28876,
+          "attempts": 2935519,
+          "commissioned": 2906048,
+          "active_g6": 3006048,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 92474,
+            "short": 7187,
+            "bad": 351,
+            "overlap": 12,
+            "conforming": 5931952,
+            "wins": 4,
+            "losses": 3853,
+            "passed_with_block": 21027,
+            "rate": 0.92474,
+            "lower": 0.9216402803388897,
+            "upper": 0.9277607508743626
+          },
+          "one": {
+            "successes": 92018,
+            "short": 7644,
+            "bad": 351,
+            "overlap": 13,
+            "conforming": 5924617,
+            "wins": 4,
+            "losses": 3458,
+            "passed_with_block": 20579,
+            "rate": 0.92018,
+            "lower": 0.9169972868696269,
+            "upper": 0.9232845969562865
+          },
+          "mixed": {
+            "successes": 92474,
+            "short": 7187,
+            "bad": 351,
+            "overlap": 12,
+            "conforming": 5931952,
+            "wins": 4,
+            "losses": 3853,
+            "passed_with_block": 21027,
+            "rate": 0.92474,
+            "lower": 0.9216402803388897,
+            "upper": 0.9277607508743626
+          },
+          "island": {
+            "successes": 92474,
+            "short": 7187,
+            "bad": 351,
+            "overlap": 12,
+            "conforming": 5931952,
+            "wins": 4,
+            "losses": 3853,
+            "passed_with_block": 21027,
+            "rate": 0.92474,
+            "lower": 0.9216402803388897,
+            "upper": 0.9277607508743626
+          }
+        },
+        "mission": {
+          "rate": 0.9236179186909038,
+          "lower": 0.9205215709513821,
+          "upper": 0.9266353952993391,
+          "status": "below"
+        }
+      },
+      "common": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 25439,
+          "blocked_parents": 28884,
+          "attempts": 2935673,
+          "commissioned": 2906210,
+          "active_g6": 3006210,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 92359,
+            "short": 7179,
+            "bad": 477,
+            "overlap": 15,
+            "conforming": 5932284,
+            "wins": 7,
+            "losses": 3843,
+            "passed_with_block": 21008,
+            "rate": 0.92359,
+            "lower": 0.9204690512245541,
+            "upper": 0.9266321950635639
+          },
+          "one": {
+            "successes": 91903,
+            "short": 7636,
+            "bad": 477,
+            "overlap": 16,
+            "conforming": 5924935,
+            "wins": 7,
+            "losses": 3459,
+            "passed_with_block": 20561,
+            "rate": 0.91903,
+            "lower": 0.915826843596698,
+            "upper": 0.9221552551692214
+          },
+          "mixed": {
+            "successes": 92359,
+            "short": 7179,
+            "bad": 477,
+            "overlap": 15,
+            "conforming": 5932284,
+            "wins": 7,
+            "losses": 3843,
+            "passed_with_block": 21008,
+            "rate": 0.92359,
+            "lower": 0.9204690512245541,
+            "upper": 0.9266321950635639
+          },
+          "island": {
+            "successes": 92359,
+            "short": 7179,
+            "bad": 477,
+            "overlap": 15,
+            "conforming": 5932284,
+            "wins": 7,
+            "losses": 3843,
+            "passed_with_block": 21008,
+            "rate": 0.92359,
+            "lower": 0.9204690512245541,
+            "upper": 0.9266321950635639
+          }
+        },
+        "mission": {
+          "rate": 0.9224692916409922,
+          "lower": 0.9193517432446714,
+          "upper": 0.9255081837237867,
+          "status": "below"
+        }
+      },
+      "expensive": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 24461,
+          "blocked_parents": 27824,
+          "attempts": 2930010,
+          "commissioned": 2900619,
+          "active_g6": 3000619,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 91903,
+            "short": 7636,
+            "bad": 477,
+            "overlap": 16,
+            "conforming": 5918399,
+            "wins": 7,
+            "losses": 3327,
+            "passed_with_block": 20561,
+            "rate": 0.91903,
+            "lower": 0.915826843596698,
+            "upper": 0.9221552551692214
+          },
+          "one": {
+            "successes": 91903,
+            "short": 7636,
+            "bad": 477,
+            "overlap": 16,
+            "conforming": 5915642,
+            "wins": 7,
+            "losses": 3327,
+            "passed_with_block": 20561,
+            "rate": 0.91903,
+            "lower": 0.915826843596698,
+            "upper": 0.9221552551692214
+          },
+          "mixed": {
+            "successes": 91903,
+            "short": 7636,
+            "bad": 477,
+            "overlap": 16,
+            "conforming": 5918399,
+            "wins": 7,
+            "losses": 3327,
+            "passed_with_block": 20561,
+            "rate": 0.91903,
+            "lower": 0.915826843596698,
+            "upper": 0.9221552551692214
+          },
+          "island": {
+            "successes": 91903,
+            "short": 7636,
+            "bad": 477,
+            "overlap": 16,
+            "conforming": 5918399,
+            "wins": 7,
+            "losses": 3327,
+            "passed_with_block": 20561,
+            "rate": 0.91903,
+            "lower": 0.915826843596698,
+            "upper": 0.9221552551692214
+          }
+        },
+        "mission": {
+          "rate": 0.9179327979829127,
+          "lower": 0.9147334657307993,
+          "upper": 0.921054322004864,
+          "status": "below"
+        }
+      }
+    },
+    "independent_2": {
+      "nominal": {
+        "fleet": {
+          "binary": 98412,
+          "blocked": 3525,
+          "blocked_parents": 3856,
+          "attempts": 2963127,
+          "commissioned": 2933375,
+          "active_g6": 3133375,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95319,
+            "short": 4418,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6011212,
+            "wins": 0,
+            "losses": 81,
+            "passed_with_block": 3378,
+            "rate": 0.95319,
+            "lower": 0.9506964508339621,
+            "upper": 0.9555992424846739
+          },
+          "one": {
+            "successes": 94542,
+            "short": 5195,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6001432,
+            "wins": 0,
+            "losses": 69,
+            "passed_with_block": 3288,
+            "rate": 0.94542,
+            "lower": 0.9427427573795598,
+            "upper": 0.9480143980927443
+          },
+          "mixed": {
+            "successes": 95319,
+            "short": 4418,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6011212,
+            "wins": 0,
+            "losses": 81,
+            "passed_with_block": 3378,
+            "rate": 0.95319,
+            "lower": 0.9506964508339621,
+            "upper": 0.9555992424846739
+          },
+          "island": {
+            "successes": 95319,
+            "short": 4418,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 6011212,
+            "wins": 0,
+            "losses": 81,
+            "passed_with_block": 3378,
+            "rate": 0.95319,
+            "lower": 0.9506964508339621,
+            "upper": 0.9555992424846739
+          }
+        },
+        "mission": {
+          "rate": 0.9531876035582784,
+          "lower": 0.9506939977370721,
+          "upper": 0.9555969031490815,
+          "status": "pass"
+        }
+      },
+      "degraded": {
+        "fleet": {
+          "binary": 98415,
+          "blocked": 3528,
+          "blocked_parents": 3859,
+          "attempts": 2962901,
+          "commissioned": 2933144,
+          "active_g6": 3133144,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95267,
+            "short": 4428,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6010283,
+            "wins": 0,
+            "losses": 81,
+            "passed_with_block": 3380,
+            "rate": 0.95267,
+            "lower": 0.9501636227288216,
+            "upper": 0.9550921685921345
+          },
+          "one": {
+            "successes": 94459,
+            "short": 5236,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6000253,
+            "wins": 0,
+            "losses": 62,
+            "passed_with_block": 3288,
+            "rate": 0.94459,
+            "lower": 0.9418940742590652,
+            "upper": 0.9472032371541952
+          },
+          "mixed": {
+            "successes": 95267,
+            "short": 4428,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6010283,
+            "wins": 0,
+            "losses": 81,
+            "passed_with_block": 3380,
+            "rate": 0.95267,
+            "lower": 0.9501636227288216,
+            "upper": 0.9550921685921345
+          },
+          "island": {
+            "successes": 95267,
+            "short": 4428,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 6010283,
+            "wins": 0,
+            "losses": 81,
+            "passed_with_block": 3380,
+            "rate": 0.95267,
+            "lower": 0.9501636227288216,
+            "upper": 0.9550921685921345
+          }
+        },
+        "mission": {
+          "rate": 0.9515216870876058,
+          "lower": 0.9490180452490828,
+          "upper": 0.9539412228411308,
+          "status": "inconclusive"
+        }
+      },
+      "severe": {
+        "fleet": {
+          "binary": 98420,
+          "blocked": 3573,
+          "blocked_parents": 3910,
+          "attempts": 2983555,
+          "commissioned": 2953582,
+          "active_g6": 3153582,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 96238,
+            "short": 3410,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6075018,
+            "wins": 0,
+            "losses": 85,
+            "passed_with_block": 3423,
+            "rate": 0.96238,
+            "lower": 0.9601282399015497,
+            "upper": 0.964545716630983
+          },
+          "one": {
+            "successes": 95406,
+            "short": 4242,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6064880,
+            "wins": 0,
+            "losses": 66,
+            "passed_with_block": 3333,
+            "rate": 0.95406,
+            "lower": 0.9515880995751143,
+            "upper": 0.9564474297229836
+          },
+          "mixed": {
+            "successes": 96238,
+            "short": 3410,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6075018,
+            "wins": 0,
+            "losses": 85,
+            "passed_with_block": 3423,
+            "rate": 0.96238,
+            "lower": 0.9601282399015497,
+            "upper": 0.964545716630983
+          },
+          "island": {
+            "successes": 96238,
+            "short": 3410,
+            "bad": 356,
+            "overlap": 4,
+            "conforming": 6075018,
+            "wins": 0,
+            "losses": 85,
+            "passed_with_block": 3423,
+            "rate": 0.96238,
+            "lower": 0.9601282399015497,
+            "upper": 0.964545716630983
+          }
+        },
+        "mission": {
+          "rate": 0.9611980879651474,
+          "lower": 0.9589481441923041,
+          "upper": 0.9633620972249786,
+          "status": "pass"
+        }
+      },
+      "common": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 3571,
+          "blocked_parents": 3907,
+          "attempts": 2983700,
+          "commissioned": 2953737,
+          "active_g6": 3153737,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 96113,
+            "short": 3404,
+            "bad": 486,
+            "overlap": 3,
+            "conforming": 6075368,
+            "wins": 1,
+            "losses": 83,
+            "passed_with_block": 3414,
+            "rate": 0.96113,
+            "lower": 0.9588435090953528,
+            "upper": 0.9633306842959686
+          },
+          "one": {
+            "successes": 95287,
+            "short": 4230,
+            "bad": 486,
+            "overlap": 3,
+            "conforming": 6065237,
+            "wins": 1,
+            "losses": 69,
+            "passed_with_block": 3322,
+            "rate": 0.95287,
+            "lower": 0.9503685468727873,
+            "upper": 0.9552872067578249
+          },
+          "mixed": {
+            "successes": 96113,
+            "short": 3404,
+            "bad": 486,
+            "overlap": 3,
+            "conforming": 6075368,
+            "wins": 1,
+            "losses": 83,
+            "passed_with_block": 3414,
+            "rate": 0.96113,
+            "lower": 0.9588435090953528,
+            "upper": 0.9633306842959686
+          },
+          "island": {
+            "successes": 96113,
+            "short": 3404,
+            "bad": 486,
+            "overlap": 3,
+            "conforming": 6075368,
+            "wins": 1,
+            "losses": 83,
+            "passed_with_block": 3414,
+            "rate": 0.96113,
+            "lower": 0.9588435090953528,
+            "upper": 0.9633306842959686
+          }
+        },
+        "mission": {
+          "rate": 0.959949817963994,
+          "lower": 0.9576652053596332,
+          "upper": 0.9621487325817359,
+          "status": "pass"
+        }
+      },
+      "expensive": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 3444,
+          "blocked_parents": 3771,
+          "attempts": 2975222,
+          "commissioned": 2945368,
+          "active_g6": 3145368,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95171,
+            "short": 4347,
+            "bad": 486,
+            "overlap": 4,
+            "conforming": 6054914,
+            "wins": 1,
+            "losses": 53,
+            "passed_with_block": 3321,
+            "rate": 0.95171,
+            "lower": 0.9491801538672116,
+            "upper": 0.9541558183189429
+          },
+          "one": {
+            "successes": 95171,
+            "short": 4347,
+            "bad": 486,
+            "overlap": 4,
+            "conforming": 6052091,
+            "wins": 1,
+            "losses": 53,
+            "passed_with_block": 3321,
+            "rate": 0.95171,
+            "lower": 0.9491801538672116,
+            "upper": 0.9541558183189429
+          },
+          "mixed": {
+            "successes": 95171,
+            "short": 4347,
+            "bad": 486,
+            "overlap": 4,
+            "conforming": 6054914,
+            "wins": 1,
+            "losses": 53,
+            "passed_with_block": 3321,
+            "rate": 0.95171,
+            "lower": 0.9491801538672116,
+            "upper": 0.9541558183189429
+          },
+          "island": {
+            "successes": 95171,
+            "short": 4347,
+            "bad": 486,
+            "overlap": 4,
+            "conforming": 6054914,
+            "wins": 1,
+            "losses": 53,
+            "passed_with_block": 3321,
+            "rate": 0.95171,
+            "lower": 0.9491801538672116,
+            "upper": 0.9541558183189429
+          }
+        },
+        "mission": {
+          "rate": 0.950573782323012,
+          "lower": 0.9480469564967207,
+          "upper": 0.9530166806537143,
+          "status": "inconclusive"
+        }
+      }
+    },
+    "batch_2": {
+      "nominal": {
+        "fleet": {
+          "binary": 98412,
+          "blocked": 3935,
+          "blocked_parents": 24948,
+          "attempts": 2942740,
+          "commissioned": 2912771,
+          "active_g6": 3112771,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 91583,
+            "short": 8168,
+            "bad": 271,
+            "overlap": 22,
+            "conforming": 5929495,
+            "wins": 0,
+            "losses": 3817,
+            "passed_with_block": 6,
+            "rate": 0.91583,
+            "lower": 0.9125709392685456,
+            "upper": 0.9190117574309128
+          },
+          "one": {
+            "successes": 90819,
+            "short": 8932,
+            "bad": 271,
+            "overlap": 22,
+            "conforming": 5919816,
+            "wins": 0,
+            "losses": 3792,
+            "passed_with_block": 0,
+            "rate": 0.90819,
+            "lower": 0.9048029431152897,
+            "upper": 0.9115011803000087
+          },
+          "mixed": {
+            "successes": 91583,
+            "short": 8168,
+            "bad": 271,
+            "overlap": 22,
+            "conforming": 5929495,
+            "wins": 0,
+            "losses": 3817,
+            "passed_with_block": 6,
+            "rate": 0.91583,
+            "lower": 0.9125709392685456,
+            "upper": 0.9190117574309128
+          },
+          "island": {
+            "successes": 91583,
+            "short": 8168,
+            "bad": 271,
+            "overlap": 22,
+            "conforming": 5929495,
+            "wins": 0,
+            "losses": 3817,
+            "passed_with_block": 6,
+            "rate": 0.91583,
+            "lower": 0.9125709392685456,
+            "upper": 0.9190117574309128
+          }
+        },
+        "mission": {
+          "rate": 0.9158276436531849,
+          "lower": 0.912568543444855,
+          "upper": 0.9190094410010041,
+          "status": "below"
+        }
+      },
+      "degraded": {
+        "fleet": {
+          "binary": 98415,
+          "blocked": 3935,
+          "blocked_parents": 24948,
+          "attempts": 2942523,
+          "commissioned": 2912554,
+          "active_g6": 3112554,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 91532,
+            "short": 8178,
+            "bad": 313,
+            "overlap": 23,
+            "conforming": 5928591,
+            "wins": 0,
+            "losses": 3816,
+            "passed_with_block": 6,
+            "rate": 0.91532,
+            "lower": 0.9120521593657,
+            "upper": 0.9185106326086457
+          },
+          "one": {
+            "successes": 90733,
+            "short": 8977,
+            "bad": 313,
+            "overlap": 23,
+            "conforming": 5918672,
+            "wins": 0,
+            "losses": 3788,
+            "passed_with_block": 0,
+            "rate": 0.90733,
+            "lower": 0.9039289899712776,
+            "upper": 0.9106552939757097
+          },
+          "mixed": {
+            "successes": 91532,
+            "short": 8178,
+            "bad": 313,
+            "overlap": 23,
+            "conforming": 5928591,
+            "wins": 0,
+            "losses": 3816,
+            "passed_with_block": 6,
+            "rate": 0.91532,
+            "lower": 0.9120521593657,
+            "upper": 0.9185106326086457
+          },
+          "island": {
+            "successes": 91532,
+            "short": 8178,
+            "bad": 313,
+            "overlap": 23,
+            "conforming": 5928591,
+            "wins": 0,
+            "losses": 3816,
+            "passed_with_block": 6,
+            "rate": 0.91532,
+            "lower": 0.9120521593657,
+            "upper": 0.9185106326086457
+          }
+        },
+        "mission": {
+          "rate": 0.9142164000767603,
+          "lower": 0.9109522803617834,
+          "upper": 0.9174034059641568,
+          "status": "below"
+        }
+      },
+      "severe": {
+        "fleet": {
+          "binary": 98420,
+          "blocked": 3960,
+          "blocked_parents": 25180,
+          "attempts": 2963045,
+          "commissioned": 2932858,
+          "active_g6": 3132858,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 92464,
+            "short": 7198,
+            "bad": 353,
+            "overlap": 15,
+            "conforming": 5992473,
+            "wins": 0,
+            "losses": 3859,
+            "passed_with_block": 6,
+            "rate": 0.92464,
+            "lower": 0.9215384261150017,
+            "upper": 0.9276626238018707
+          },
+          "one": {
+            "successes": 91641,
+            "short": 8021,
+            "bad": 353,
+            "overlap": 15,
+            "conforming": 5982436,
+            "wins": 0,
+            "losses": 3831,
+            "passed_with_block": 0,
+            "rate": 0.91641,
+            "lower": 0.9131609670231751,
+            "upper": 0.919581621317689
+          },
+          "mixed": {
+            "successes": 92464,
+            "short": 7198,
+            "bad": 353,
+            "overlap": 15,
+            "conforming": 5992473,
+            "wins": 0,
+            "losses": 3859,
+            "passed_with_block": 6,
+            "rate": 0.92464,
+            "lower": 0.9215384261150017,
+            "upper": 0.9276626238018707
+          },
+          "island": {
+            "successes": 92464,
+            "short": 7198,
+            "bad": 353,
+            "overlap": 15,
+            "conforming": 5992473,
+            "wins": 0,
+            "losses": 3859,
+            "passed_with_block": 6,
+            "rate": 0.92464,
+            "lower": 0.9215384261150017,
+            "upper": 0.9276626238018707
+          }
+        },
+        "mission": {
+          "rate": 0.9235035010981276,
+          "lower": 0.9204050459981611,
+          "upper": 0.9265231064648176,
+          "status": "below"
+        }
+      },
+      "common": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 3960,
+          "blocked_parents": 25181,
+          "attempts": 2963191,
+          "commissioned": 2933004,
+          "active_g6": 3133004,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 92344,
+            "short": 7193,
+            "bad": 480,
+            "overlap": 17,
+            "conforming": 5992815,
+            "wins": 0,
+            "losses": 3851,
+            "passed_with_block": 6,
+            "rate": 0.92344,
+            "lower": 0.9203162973538839,
+            "upper": 0.9264849769848049
+          },
+          "one": {
+            "successes": 91530,
+            "short": 8008,
+            "bad": 480,
+            "overlap": 18,
+            "conforming": 5982784,
+            "wins": 0,
+            "losses": 3825,
+            "passed_with_block": 0,
+            "rate": 0.9153,
+            "lower": 0.9120318157685767,
+            "upper": 0.9184909799419271
+          },
+          "mixed": {
+            "successes": 92344,
+            "short": 7193,
+            "bad": 480,
+            "overlap": 17,
+            "conforming": 5992815,
+            "wins": 0,
+            "losses": 3851,
+            "passed_with_block": 6,
+            "rate": 0.92344,
+            "lower": 0.9203162973538839,
+            "upper": 0.9264849769848049
+          },
+          "island": {
+            "successes": 92344,
+            "short": 7193,
+            "bad": 480,
+            "overlap": 17,
+            "conforming": 5992815,
+            "wins": 0,
+            "losses": 3851,
+            "passed_with_block": 6,
+            "rate": 0.92344,
+            "lower": 0.9203162973538839,
+            "upper": 0.9264849769848049
+          }
+        },
+        "mission": {
+          "rate": 0.9223052902343893,
+          "lower": 0.9191847445861533,
+          "upper": 0.9253472102356904,
+          "status": "below"
+        }
+      },
+      "expensive": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 3944,
+          "blocked_parents": 25051,
+          "attempts": 2954674,
+          "commissioned": 2924546,
+          "active_g6": 3124546,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 91406,
+            "short": 8133,
+            "bad": 479,
+            "overlap": 18,
+            "conforming": 5972353,
+            "wins": 0,
+            "losses": 3817,
+            "passed_with_block": 0,
+            "rate": 0.91406,
+            "lower": 0.9107706168216647,
+            "upper": 0.917272410514381
+          },
+          "one": {
+            "successes": 91406,
+            "short": 8133,
+            "bad": 479,
+            "overlap": 18,
+            "conforming": 5969602,
+            "wins": 0,
+            "losses": 3817,
+            "passed_with_block": 0,
+            "rate": 0.91406,
+            "lower": 0.9107706168216647,
+            "upper": 0.917272410514381
+          },
+          "mixed": {
+            "successes": 91406,
+            "short": 8133,
+            "bad": 479,
+            "overlap": 18,
+            "conforming": 5972353,
+            "wins": 0,
+            "losses": 3817,
+            "passed_with_block": 0,
+            "rate": 0.91406,
+            "lower": 0.9107706168216647,
+            "upper": 0.917272410514381
+          },
+          "island": {
+            "successes": 91406,
+            "short": 8133,
+            "bad": 479,
+            "overlap": 18,
+            "conforming": 5972353,
+            "wins": 0,
+            "losses": 3817,
+            "passed_with_block": 0,
+            "rate": 0.91406,
+            "lower": 0.9107706168216647,
+            "upper": 0.917272410514381
+          }
+        },
+        "mission": {
+          "rate": 0.9129687315150334,
+          "lower": 0.9096832754314157,
+          "upper": 0.9161773068300236,
+          "status": "below"
+        }
+      }
+    },
+    "retention_2": {
+      "nominal": {
+        "fleet": {
+          "binary": 98412,
+          "blocked": 12868,
+          "blocked_parents": 15570,
+          "attempts": 2956403,
+          "commissioned": 2926725,
+          "active_g6": 3092000,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 94886,
+            "short": 4852,
+            "bad": 273,
+            "overlap": 11,
+            "conforming": 5975033,
+            "wins": 0,
+            "losses": 514,
+            "passed_with_block": 12106,
+            "rate": 0.94886,
+            "lower": 0.9462620470469336,
+            "upper": 0.9513744616410662
+          },
+          "one": {
+            "successes": 94142,
+            "short": 5596,
+            "bad": 273,
+            "overlap": 11,
+            "conforming": 5965604,
+            "wins": 0,
+            "losses": 469,
+            "passed_with_block": 11923,
+            "rate": 0.94142,
+            "lower": 0.9386542212957472,
+            "upper": 0.9441036853325796
+          },
+          "mixed": {
+            "successes": 94886,
+            "short": 4852,
+            "bad": 273,
+            "overlap": 11,
+            "conforming": 5975033,
+            "wins": 0,
+            "losses": 514,
+            "passed_with_block": 12106,
+            "rate": 0.94886,
+            "lower": 0.9462620470469336,
+            "upper": 0.9513744616410662
+          },
+          "island": {
+            "successes": 94886,
+            "short": 4852,
+            "bad": 273,
+            "overlap": 11,
+            "conforming": 5975033,
+            "wins": 0,
+            "losses": 514,
+            "passed_with_block": 12106,
+            "rate": 0.94886,
+            "lower": 0.9462620470469336,
+            "upper": 0.9513744616410662
+          }
+        },
+        "mission": {
+          "rate": 0.9488577053376565,
+          "lower": 0.9462597006233762,
+          "upper": 0.9513722191710926,
+          "status": "inconclusive"
+        }
+      },
+      "degraded": {
+        "fleet": {
+          "binary": 98415,
+          "blocked": 12871,
+          "blocked_parents": 15571,
+          "attempts": 2956180,
+          "commissioned": 2926497,
+          "active_g6": 3091773,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 94837,
+            "short": 4861,
+            "bad": 315,
+            "overlap": 13,
+            "conforming": 5974109,
+            "wins": 0,
+            "losses": 511,
+            "passed_with_block": 12108,
+            "rate": 0.94837,
+            "lower": 0.9457605640204687,
+            "upper": 0.9508960368462072
+          },
+          "one": {
+            "successes": 94064,
+            "short": 5634,
+            "bad": 315,
+            "overlap": 13,
+            "conforming": 5964432,
+            "wins": 0,
+            "losses": 457,
+            "passed_with_block": 11919,
+            "rate": 0.94064,
+            "lower": 0.937857384596111,
+            "upper": 0.9433406684057594
+          },
+          "mixed": {
+            "successes": 94837,
+            "short": 4861,
+            "bad": 315,
+            "overlap": 13,
+            "conforming": 5974109,
+            "wins": 0,
+            "losses": 511,
+            "passed_with_block": 12108,
+            "rate": 0.94837,
+            "lower": 0.9457605640204687,
+            "upper": 0.9508960368462072
+          },
+          "island": {
+            "successes": 94837,
+            "short": 4861,
+            "bad": 315,
+            "overlap": 13,
+            "conforming": 5974109,
+            "wins": 0,
+            "losses": 511,
+            "passed_with_block": 12108,
+            "rate": 0.94837,
+            "lower": 0.9457605640204687,
+            "upper": 0.9508960368462072
+          }
+        },
+        "mission": {
+          "rate": 0.9472272950082783,
+          "lower": 0.944620739681582,
+          "upper": 0.9497505527371165,
+          "status": "below"
+        }
+      },
+      "severe": {
+        "fleet": {
+          "binary": 98420,
+          "blocked": 13004,
+          "blocked_parents": 15733,
+          "attempts": 2976761,
+          "commissioned": 2946862,
+          "active_g6": 3112040,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95798,
+            "short": 3855,
+            "bad": 352,
+            "overlap": 5,
+            "conforming": 6038432,
+            "wins": 4,
+            "losses": 529,
+            "passed_with_block": 12228,
+            "rate": 0.95798,
+            "lower": 0.9556087033905535,
+            "upper": 0.9602660859291273
+          },
+          "one": {
+            "successes": 94998,
+            "short": 4655,
+            "bad": 352,
+            "overlap": 5,
+            "conforming": 6028651,
+            "wins": 4,
+            "losses": 478,
+            "passed_with_block": 12033,
+            "rate": 0.94998,
+            "lower": 0.9474085395182289,
+            "upper": 0.9524677584092861
+          },
+          "mixed": {
+            "successes": 95798,
+            "short": 3855,
+            "bad": 352,
+            "overlap": 5,
+            "conforming": 6038432,
+            "wins": 4,
+            "losses": 529,
+            "passed_with_block": 12228,
+            "rate": 0.95798,
+            "lower": 0.9556087033905535,
+            "upper": 0.9602660859291273
+          },
+          "island": {
+            "successes": 95798,
+            "short": 3855,
+            "bad": 352,
+            "overlap": 5,
+            "conforming": 6038432,
+            "wins": 4,
+            "losses": 529,
+            "passed_with_block": 12228,
+            "rate": 0.95798,
+            "lower": 0.9556087033905535,
+            "upper": 0.9602660859291273
+          }
+        },
+        "mission": {
+          "rate": 0.9568046085211408,
+          "lower": 0.954435350075645,
+          "upper": 0.9590887639924027,
+          "status": "pass"
+        }
+      },
+      "common": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 13011,
+          "blocked_parents": 15739,
+          "attempts": 2976915,
+          "commissioned": 2947025,
+          "active_g6": 3112200,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 95674,
+            "short": 3849,
+            "bad": 481,
+            "overlap": 4,
+            "conforming": 6038783,
+            "wins": 6,
+            "losses": 527,
+            "passed_with_block": 12216,
+            "rate": 0.95674,
+            "lower": 0.9543363172754374,
+            "upper": 0.9590587062972007
+          },
+          "one": {
+            "successes": 94881,
+            "short": 4642,
+            "bad": 481,
+            "overlap": 4,
+            "conforming": 6028999,
+            "wins": 6,
+            "losses": 480,
+            "passed_with_block": 12020,
+            "rate": 0.94881,
+            "lower": 0.9462108723461087,
+            "upper": 0.9513256457486732
+          },
+          "mixed": {
+            "successes": 95674,
+            "short": 3849,
+            "bad": 481,
+            "overlap": 4,
+            "conforming": 6038783,
+            "wins": 6,
+            "losses": 527,
+            "passed_with_block": 12216,
+            "rate": 0.95674,
+            "lower": 0.9543363172754374,
+            "upper": 0.9590587062972007
+          },
+          "island": {
+            "successes": 95674,
+            "short": 3849,
+            "bad": 481,
+            "overlap": 4,
+            "conforming": 6038783,
+            "wins": 6,
+            "losses": 527,
+            "passed_with_block": 12216,
+            "rate": 0.95674,
+            "lower": 0.9543363172754374,
+            "upper": 0.9590587062972007
+          }
+        },
+        "mission": {
+          "rate": 0.9555663661915901,
+          "lower": 0.9531647789876522,
+          "upper": 0.95788308433879,
+          "status": "pass"
+        }
+      },
+      "expensive": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 12723,
+          "blocked_parents": 15411,
+          "attempts": 2968756,
+          "commissioned": 2938971,
+          "active_g6": 3104169,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 94781,
+            "short": 4743,
+            "bad": 481,
+            "overlap": 5,
+            "conforming": 6019185,
+            "wins": 6,
+            "losses": 448,
+            "passed_with_block": 12015,
+            "rate": 0.94781,
+            "lower": 0.9451875190439173,
+            "upper": 0.9503491871489177
+          },
+          "one": {
+            "successes": 94781,
+            "short": 4743,
+            "bad": 481,
+            "overlap": 5,
+            "conforming": 6016369,
+            "wins": 6,
+            "losses": 448,
+            "passed_with_block": 12015,
+            "rate": 0.94781,
+            "lower": 0.9451875190439173,
+            "upper": 0.9503491871489177
+          },
+          "mixed": {
+            "successes": 94781,
+            "short": 4743,
+            "bad": 481,
+            "overlap": 5,
+            "conforming": 6019185,
+            "wins": 6,
+            "losses": 448,
+            "passed_with_block": 12015,
+            "rate": 0.94781,
+            "lower": 0.9451875190439173,
+            "upper": 0.9503491871489177
+          },
+          "island": {
+            "successes": 94781,
+            "short": 4743,
+            "bad": 481,
+            "overlap": 5,
+            "conforming": 6019185,
+            "wins": 6,
+            "losses": 448,
+            "passed_with_block": 12015,
+            "rate": 0.94781,
+            "lower": 0.9451875190439173,
+            "upper": 0.9503491871489177
+          }
+        },
+        "mission": {
+          "rate": 0.9466784384146161,
+          "lower": 0.9440590883589334,
+          "upper": 0.9492145941050812,
+          "status": "below"
+        }
+      }
+    },
+    "delay_2": {
+      "nominal": {
+        "fleet": {
+          "binary": 98412,
+          "blocked": 63343,
+          "blocked_parents": 104272,
+          "attempts": 2907889,
+          "commissioned": 2733043,
+          "active_g6": 2933043,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 91395,
+            "short": 8361,
+            "bad": 268,
+            "overlap": 24,
+            "conforming": 5704815,
+            "wins": 5,
+            "losses": 4010,
+            "passed_with_block": 58043,
+            "rate": 0.91395,
+            "lower": 0.9106587460901103,
+            "upper": 0.9171643017918382
+          },
+          "one": {
+            "successes": 90750,
+            "short": 9006,
+            "bad": 268,
+            "overlap": 24,
+            "conforming": 5696670,
+            "wins": 5,
+            "losses": 3866,
+            "passed_with_block": 57555,
+            "rate": 0.9075,
+            "lower": 0.9041017411529831,
+            "upper": 0.9108225110619937
+          },
+          "mixed": {
+            "successes": 91395,
+            "short": 8361,
+            "bad": 268,
+            "overlap": 24,
+            "conforming": 5704815,
+            "wins": 5,
+            "losses": 4010,
+            "passed_with_block": 58043,
+            "rate": 0.91395,
+            "lower": 0.9106587460901103,
+            "upper": 0.9171643017918382
+          },
+          "island": {
+            "successes": 91395,
+            "short": 8361,
+            "bad": 268,
+            "overlap": 24,
+            "conforming": 5704815,
+            "wins": 5,
+            "losses": 4010,
+            "passed_with_block": 58043,
+            "rate": 0.91395,
+            "lower": 0.9106587460901103,
+            "upper": 0.9171643017918382
+          }
+        },
+        "mission": {
+          "rate": 0.9139480106757909,
+          "lower": 0.9106567237631862,
+          "upper": 0.9171623458417872,
+          "status": "below"
+        }
+      },
+      "degraded": {
+        "fleet": {
+          "binary": 98415,
+          "blocked": 63317,
+          "blocked_parents": 104234,
+          "attempts": 2907690,
+          "commissioned": 2732842,
+          "active_g6": 2932842,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 91340,
+            "short": 8376,
+            "bad": 311,
+            "overlap": 27,
+            "conforming": 5704022,
+            "wins": 5,
+            "losses": 4013,
+            "passed_with_block": 57986,
+            "rate": 0.9134,
+            "lower": 0.9100994161974885,
+            "upper": 0.9166237344103147
+          },
+          "one": {
+            "successes": 90672,
+            "short": 9044,
+            "bad": 311,
+            "overlap": 27,
+            "conforming": 5695621,
+            "wins": 5,
+            "losses": 3854,
+            "passed_with_block": 57481,
+            "rate": 0.90672,
+            "lower": 0.9033091462677558,
+            "upper": 0.9100552515371504
+          },
+          "mixed": {
+            "successes": 91340,
+            "short": 8376,
+            "bad": 311,
+            "overlap": 27,
+            "conforming": 5704022,
+            "wins": 5,
+            "losses": 4013,
+            "passed_with_block": 57986,
+            "rate": 0.9134,
+            "lower": 0.9100994161974885,
+            "upper": 0.9166237344103147
+          },
+          "island": {
+            "successes": 91340,
+            "short": 8376,
+            "bad": 311,
+            "overlap": 27,
+            "conforming": 5704022,
+            "wins": 5,
+            "losses": 4013,
+            "passed_with_block": 57986,
+            "rate": 0.9134,
+            "lower": 0.9100994161974885,
+            "upper": 0.9166237344103147
+          }
+        },
+        "mission": {
+          "rate": 0.9123004674732949,
+          "lower": 0.9090036747119976,
+          "upper": 0.9155205042806148,
+          "status": "below"
+        }
+      },
+      "severe": {
+        "fleet": {
+          "binary": 98420,
+          "blocked": 63991,
+          "blocked_parents": 105388,
+          "attempts": 2927928,
+          "commissioned": 2751494,
+          "active_g6": 2951494,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 92312,
+            "short": 7360,
+            "bad": 345,
+            "overlap": 17,
+            "conforming": 5765361,
+            "wins": 10,
+            "losses": 4021,
+            "passed_with_block": 58664,
+            "rate": 0.92312,
+            "lower": 0.9199904339969066,
+            "upper": 0.926170900180974
+          },
+          "one": {
+            "successes": 91647,
+            "short": 8026,
+            "bad": 345,
+            "overlap": 18,
+            "conforming": 5756862,
+            "wins": 10,
+            "losses": 3835,
+            "passed_with_block": 58160,
+            "rate": 0.91647,
+            "lower": 0.9132220069909769,
+            "upper": 0.9196405701399621
+          },
+          "mixed": {
+            "successes": 92312,
+            "short": 7360,
+            "bad": 345,
+            "overlap": 17,
+            "conforming": 5765361,
+            "wins": 10,
+            "losses": 4021,
+            "passed_with_block": 58664,
+            "rate": 0.92312,
+            "lower": 0.9199904339969066,
+            "upper": 0.926170900180974
+          },
+          "island": {
+            "successes": 92312,
+            "short": 7360,
+            "bad": 345,
+            "overlap": 17,
+            "conforming": 5765361,
+            "wins": 10,
+            "losses": 4021,
+            "passed_with_block": 58664,
+            "rate": 0.92312,
+            "lower": 0.9199904339969066,
+            "upper": 0.926170900180974
+          }
+        },
+        "mission": {
+          "rate": 0.9219915742072288,
+          "lower": 0.9188652754050673,
+          "upper": 0.9250393060273818,
+          "status": "below"
+        }
+      },
+      "common": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 63986,
+          "blocked_parents": 105400,
+          "attempts": 2928063,
+          "commissioned": 2751643,
+          "active_g6": 2951643,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 92204,
+            "short": 7344,
+            "bad": 469,
+            "overlap": 17,
+            "conforming": 5765663,
+            "wins": 13,
+            "losses": 4004,
+            "passed_with_block": 58589,
+            "rate": 0.92204,
+            "lower": 0.9188907603866537,
+            "upper": 0.9251107757284676
+          },
+          "one": {
+            "successes": 91542,
+            "short": 8007,
+            "bad": 469,
+            "overlap": 18,
+            "conforming": 5757169,
+            "wins": 13,
+            "losses": 3826,
+            "passed_with_block": 58092,
+            "rate": 0.91542,
+            "lower": 0.912153878156476,
+            "upper": 0.9186088951369538
+          },
+          "mixed": {
+            "successes": 92204,
+            "short": 7344,
+            "bad": 469,
+            "overlap": 17,
+            "conforming": 5765663,
+            "wins": 13,
+            "losses": 4004,
+            "passed_with_block": 58589,
+            "rate": 0.92204,
+            "lower": 0.9188907603866537,
+            "upper": 0.9251107757284676
+          },
+          "island": {
+            "successes": 92204,
+            "short": 7344,
+            "bad": 469,
+            "overlap": 17,
+            "conforming": 5765663,
+            "wins": 13,
+            "losses": 4004,
+            "passed_with_block": 58589,
+            "rate": 0.92204,
+            "lower": 0.9188907603866537,
+            "upper": 0.9251107757284676
+          }
+        },
+        "mission": {
+          "rate": 0.920912982417339,
+          "lower": 0.9177670396115537,
+          "upper": 0.923980559914396,
+          "status": "below"
+        }
+      },
+      "expensive": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 63240,
+          "blocked_parents": 104193,
+          "attempts": 2920768,
+          "commissioned": 2744896,
+          "active_g6": 2944896,
+          "fatal": 0
+        },
+        "conditional": {
+          "two": {
+            "successes": 91508,
+            "short": 8041,
+            "bad": 469,
+            "overlap": 18,
+            "conforming": 5748990,
+            "wins": 13,
+            "losses": 3728,
+            "passed_with_block": 58072,
+            "rate": 0.91508,
+            "lower": 0.9118080397364768,
+            "upper": 0.9182747970712097
+          },
+          "one": {
+            "successes": 91508,
+            "short": 8041,
+            "bad": 469,
+            "overlap": 18,
+            "conforming": 5746295,
+            "wins": 13,
+            "losses": 3728,
+            "passed_with_block": 58072,
+            "rate": 0.91508,
+            "lower": 0.9118080397364768,
+            "upper": 0.9182747970712097
+          },
+          "mixed": {
+            "successes": 91508,
+            "short": 8041,
+            "bad": 469,
+            "overlap": 18,
+            "conforming": 5748990,
+            "wins": 13,
+            "losses": 3728,
+            "passed_with_block": 58072,
+            "rate": 0.91508,
+            "lower": 0.9118080397364768,
+            "upper": 0.9182747970712097
+          },
+          "island": {
+            "successes": 91508,
+            "short": 8041,
+            "bad": 469,
+            "overlap": 18,
+            "conforming": 5748990,
+            "wins": 13,
+            "losses": 3728,
+            "passed_with_block": 58072,
+            "rate": 0.91508,
+            "lower": 0.9118080397364768,
+            "upper": 0.9182747970712097
+          }
+        },
+        "mission": {
+          "rate": 0.9139875137679986,
+          "lower": 0.9107194597985039,
+          "upper": 0.9171784966679727,
+          "status": "below"
+        }
+      }
+    },
+    "combined_2": {
+      "nominal": {
+        "fleet": {
+          "binary": 98412,
+          "blocked": 71390,
+          "blocked_parents": 135698,
+          "attempts": 2868597,
+          "commissioned": 2696581,
+          "active_g6": 2860135,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 87913,
+            "short": 11858,
+            "bad": 264,
+            "overlap": 35,
+            "conforming": 5571617,
+            "wins": 7,
+            "losses": 7494,
+            "passed_with_block": 62294,
+            "rate": 0.87913,
+            "lower": 0.8753146635417317,
+            "upper": 0.88287487876424
+          },
+          "one": {
+            "successes": 87325,
+            "short": 12446,
+            "bad": 264,
+            "overlap": 35,
+            "conforming": 5563960,
+            "wins": 7,
+            "losses": 7293,
+            "passed_with_block": 61829,
+            "rate": 0.87325,
+            "lower": 0.8693574332994345,
+            "upper": 0.8770732043822947
+          },
+          "mixed": {
+            "successes": 87913,
+            "short": 11858,
+            "bad": 264,
+            "overlap": 35,
+            "conforming": 5571617,
+            "wins": 7,
+            "losses": 7494,
+            "passed_with_block": 62294,
+            "rate": 0.87913,
+            "lower": 0.8753146635417317,
+            "upper": 0.88287487876424
+          },
+          "island": {
+            "successes": 87913,
+            "short": 11858,
+            "bad": 264,
+            "overlap": 35,
+            "conforming": 5571617,
+            "wins": 7,
+            "losses": 7494,
+            "passed_with_block": 62294,
+            "rate": 0.87913,
+            "lower": 0.8753146635417317,
+            "upper": 0.88287487876424
+          }
+        },
+        "mission": {
+          "rate": 0.8791281864765349,
+          "lower": 0.8753128261987332,
+          "upper": 0.8828730893981468,
+          "status": "below"
+        }
+      },
+      "degraded": {
+        "fleet": {
+          "binary": 98415,
+          "blocked": 71374,
+          "blocked_parents": 135661,
+          "attempts": 2868403,
+          "commissioned": 2696379,
+          "active_g6": 2859935,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 87855,
+            "short": 11878,
+            "bad": 306,
+            "overlap": 39,
+            "conforming": 5570839,
+            "wins": 7,
+            "losses": 7500,
+            "passed_with_block": 62242,
+            "rate": 0.87855,
+            "lower": 0.8747269200194133,
+            "upper": 0.8823027303467426
+          },
+          "one": {
+            "successes": 87250,
+            "short": 12483,
+            "bad": 306,
+            "overlap": 39,
+            "conforming": 5562930,
+            "wins": 7,
+            "losses": 7278,
+            "passed_with_block": 61764,
+            "rate": 0.8725,
+            "lower": 0.8685977814307986,
+            "upper": 0.8763329959471525
+          },
+          "mixed": {
+            "successes": 87855,
+            "short": 11878,
+            "bad": 306,
+            "overlap": 39,
+            "conforming": 5570839,
+            "wins": 7,
+            "losses": 7500,
+            "passed_with_block": 62242,
+            "rate": 0.87855,
+            "lower": 0.8747269200194133,
+            "upper": 0.8823027303467426
+          },
+          "island": {
+            "successes": 87855,
+            "short": 11878,
+            "bad": 306,
+            "overlap": 39,
+            "conforming": 5570839,
+            "wins": 7,
+            "losses": 7500,
+            "passed_with_block": 62242,
+            "rate": 0.87855,
+            "lower": 0.8747269200194133,
+            "upper": 0.8823027303467426
+          }
+        },
+        "mission": {
+          "rate": 0.8774929275365001,
+          "lower": 0.8736743045751961,
+          "upper": 0.8812412863794534,
+          "status": "below"
+        }
+      },
+      "severe": {
+        "fleet": {
+          "binary": 98420,
+          "blocked": 72104,
+          "blocked_parents": 137097,
+          "attempts": 2888134,
+          "commissioned": 2714590,
+          "active_g6": 2878049,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 88771,
+            "short": 10918,
+            "bad": 336,
+            "overlap": 25,
+            "conforming": 5630119,
+            "wins": 12,
+            "losses": 7564,
+            "passed_with_block": 62941,
+            "rate": 0.88771,
+            "lower": 0.8840125963276051,
+            "upper": 0.8913353470681736
+          },
+          "one": {
+            "successes": 88165,
+            "short": 11525,
+            "bad": 336,
+            "overlap": 26,
+            "conforming": 5622123,
+            "wins": 12,
+            "losses": 7319,
+            "passed_with_block": 62459,
+            "rate": 0.88165,
+            "lower": 0.8778686365246465,
+            "upper": 0.8853604362437295
+          },
+          "mixed": {
+            "successes": 88771,
+            "short": 10918,
+            "bad": 336,
+            "overlap": 25,
+            "conforming": 5630119,
+            "wins": 12,
+            "losses": 7564,
+            "passed_with_block": 62941,
+            "rate": 0.88771,
+            "lower": 0.8840125963276051,
+            "upper": 0.8913353470681736
+          },
+          "island": {
+            "successes": 88771,
+            "short": 10918,
+            "bad": 336,
+            "overlap": 25,
+            "conforming": 5630119,
+            "wins": 12,
+            "losses": 7564,
+            "passed_with_block": 62941,
+            "rate": 0.88771,
+            "lower": 0.8840125963276051,
+            "upper": 0.8913353470681736
+          }
+        },
+        "mission": {
+          "rate": 0.886626186138894,
+          "lower": 0.8829328641172077,
+          "upper": 0.89024754205603,
+          "status": "below"
+        }
+      },
+      "common": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 72103,
+          "blocked_parents": 137119,
+          "attempts": 2888263,
+          "commissioned": 2714737,
+          "active_g6": 2878194,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 88653,
+            "short": 10914,
+            "bad": 459,
+            "overlap": 26,
+            "conforming": 5630392,
+            "wins": 15,
+            "losses": 7557,
+            "passed_with_block": 62851,
+            "rate": 0.88653,
+            "lower": 0.8828159901062933,
+            "upper": 0.8901721732290644
+          },
+          "one": {
+            "successes": 88047,
+            "short": 11521,
+            "bad": 459,
+            "overlap": 27,
+            "conforming": 5622397,
+            "wins": 15,
+            "losses": 7323,
+            "passed_with_block": 62372,
+            "rate": 0.88047,
+            "lower": 0.8766726615465315,
+            "upper": 0.8841966310918086
+          },
+          "mixed": {
+            "successes": 88653,
+            "short": 10914,
+            "bad": 459,
+            "overlap": 26,
+            "conforming": 5630392,
+            "wins": 15,
+            "losses": 7557,
+            "passed_with_block": 62851,
+            "rate": 0.88653,
+            "lower": 0.8828159901062933,
+            "upper": 0.8901721732290644
+          },
+          "island": {
+            "successes": 88653,
+            "short": 10914,
+            "bad": 459,
+            "overlap": 26,
+            "conforming": 5630392,
+            "wins": 15,
+            "losses": 7557,
+            "passed_with_block": 62851,
+            "rate": 0.88653,
+            "lower": 0.8828159901062933,
+            "upper": 0.8901721732290644
+          }
+        },
+        "mission": {
+          "rate": 0.8854475949050716,
+          "lower": 0.8817376889881101,
+          "upper": 0.8890857543942068,
+          "status": "below"
+        }
+      },
+      "expensive": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 71387,
+          "blocked_parents": 135803,
+          "attempts": 2881264,
+          "commissioned": 2708248,
+          "active_g6": 2871729,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 88019,
+            "short": 11549,
+            "bad": 459,
+            "overlap": 27,
+            "conforming": 5614501,
+            "wins": 15,
+            "losses": 7219,
+            "passed_with_block": 62356,
+            "rate": 0.88019,
+            "lower": 0.8763888882605081,
+            "upper": 0.8839204565485111
+          },
+          "one": {
+            "successes": 88019,
+            "short": 11549,
+            "bad": 459,
+            "overlap": 27,
+            "conforming": 5611934,
+            "wins": 15,
+            "losses": 7219,
+            "passed_with_block": 62356,
+            "rate": 0.88019,
+            "lower": 0.8763888882605081,
+            "upper": 0.8839204565485111
+          },
+          "mixed": {
+            "successes": 88019,
+            "short": 11549,
+            "bad": 459,
+            "overlap": 27,
+            "conforming": 5614501,
+            "wins": 15,
+            "losses": 7219,
+            "passed_with_block": 62356,
+            "rate": 0.88019,
+            "lower": 0.8763888882605081,
+            "upper": 0.8839204565485111
+          },
+          "island": {
+            "successes": 88019,
+            "short": 11549,
+            "bad": 459,
+            "overlap": 27,
+            "conforming": 5614501,
+            "wins": 15,
+            "losses": 7219,
+            "passed_with_block": 62356,
+            "rate": 0.88019,
+            "lower": 0.8763888882605081,
+            "upper": 0.8839204565485111
+          }
+        },
+        "mission": {
+          "rate": 0.8791391678798081,
+          "lower": 0.8753425941722277,
+          "upper": 0.8828651707494951,
+          "status": "below"
+        }
+      }
+    },
+    "combined_4": {
+      "nominal": {
+        "fleet": {
+          "binary": 98412,
+          "blocked": 19328,
+          "blocked_parents": 34260,
+          "attempts": 2948057,
+          "commissioned": 2769252,
+          "active_g6": 3121914,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 94700,
+            "short": 5037,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 5927786,
+            "wins": 0,
+            "losses": 700,
+            "passed_with_block": 18343,
+            "rate": 0.947,
+            "lower": 0.9443587960515105,
+            "upper": 0.9495580624497915
+          },
+          "one": {
+            "successes": 93922,
+            "short": 5815,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 5918066,
+            "wins": 0,
+            "losses": 689,
+            "passed_with_block": 18171,
+            "rate": 0.93922,
+            "lower": 0.9364070741191398,
+            "upper": 0.9419512452794783
+          },
+          "mixed": {
+            "successes": 94700,
+            "short": 5037,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 5927786,
+            "wins": 0,
+            "losses": 700,
+            "passed_with_block": 18343,
+            "rate": 0.947,
+            "lower": 0.9443587960515105,
+            "upper": 0.9495580624497915
+          },
+          "island": {
+            "successes": 94700,
+            "short": 5037,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 5927786,
+            "wins": 0,
+            "losses": 700,
+            "passed_with_block": 18343,
+            "rate": 0.947,
+            "lower": 0.9443587960515105,
+            "upper": 0.9495580624497915
+          }
+        },
+        "mission": {
+          "rate": 0.9469976004740547,
+          "lower": 0.944356343562682,
+          "upper": 0.949555716337303,
+          "status": "below"
+        }
+      },
+      "degraded": {
+        "fleet": {
+          "binary": 98415,
+          "blocked": 19328,
+          "blocked_parents": 34253,
+          "attempts": 2947832,
+          "commissioned": 2769031,
+          "active_g6": 3121699,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 94645,
+            "short": 5050,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 5926877,
+            "wins": 0,
+            "losses": 703,
+            "passed_with_block": 18334,
+            "rate": 0.94645,
+            "lower": 0.9437961793966396,
+            "upper": 0.9490207824989353
+          },
+          "one": {
+            "successes": 93830,
+            "short": 5865,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 5916911,
+            "wins": 0,
+            "losses": 691,
+            "passed_with_block": 18158,
+            "rate": 0.9383,
+            "lower": 0.9354676656625219,
+            "upper": 0.9410508262795519
+          },
+          "mixed": {
+            "successes": 94645,
+            "short": 5050,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 5926877,
+            "wins": 0,
+            "losses": 703,
+            "passed_with_block": 18334,
+            "rate": 0.94645,
+            "lower": 0.9437961793966396,
+            "upper": 0.9490207824989353
+          },
+          "island": {
+            "successes": 94645,
+            "short": 5050,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 5926877,
+            "wins": 0,
+            "losses": 703,
+            "passed_with_block": 18334,
+            "rate": 0.94645,
+            "lower": 0.9437961793966396,
+            "upper": 0.9490207824989353
+          }
+        },
+        "mission": {
+          "rate": 0.9453090181005366,
+          "lower": 0.9426581239110008,
+          "upper": 0.9478769753956686,
+          "status": "below"
+        }
+      },
+      "severe": {
+        "fleet": {
+          "binary": 98420,
+          "blocked": 19550,
+          "blocked_parents": 34654,
+          "attempts": 2968242,
+          "commissioned": 2787832,
+          "active_g6": 3140390,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 95613,
+            "short": 4040,
+            "bad": 353,
+            "overlap": 6,
+            "conforming": 5990180,
+            "wins": 2,
+            "losses": 712,
+            "passed_with_block": 18544,
+            "rate": 0.95613,
+            "lower": 0.9537105807022005,
+            "upper": 0.9584645580449374
+          },
+          "one": {
+            "successes": 94780,
+            "short": 4873,
+            "bad": 353,
+            "overlap": 6,
+            "conforming": 5980106,
+            "wins": 2,
+            "losses": 694,
+            "passed_with_block": 18365,
+            "rate": 0.9478,
+            "lower": 0.9451772868513737,
+            "upper": 0.9503394212220864
+          },
+          "mixed": {
+            "successes": 95613,
+            "short": 4040,
+            "bad": 353,
+            "overlap": 6,
+            "conforming": 5990180,
+            "wins": 2,
+            "losses": 712,
+            "passed_with_block": 18544,
+            "rate": 0.95613,
+            "lower": 0.9537105807022005,
+            "upper": 0.9584645580449374
+          },
+          "island": {
+            "successes": 95613,
+            "short": 4040,
+            "bad": 353,
+            "overlap": 6,
+            "conforming": 5990180,
+            "wins": 2,
+            "losses": 712,
+            "passed_with_block": 18544,
+            "rate": 0.95613,
+            "lower": 0.9537105807022005,
+            "upper": 0.9584645580449374
+          }
+        },
+        "mission": {
+          "rate": 0.9549555100401109,
+          "lower": 0.9525381739605403,
+          "upper": 0.9572880923962414,
+          "status": "pass"
+        }
+      },
+      "common": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 19550,
+          "blocked_parents": 34651,
+          "attempts": 2968392,
+          "commissioned": 2787990,
+          "active_g6": 3140544,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 95481,
+            "short": 4040,
+            "bad": 484,
+            "overlap": 5,
+            "conforming": 5990531,
+            "wins": 3,
+            "losses": 717,
+            "passed_with_block": 18511,
+            "rate": 0.95481,
+            "lower": 0.9523569536578932,
+            "upper": 0.9571784341856672
+          },
+          "one": {
+            "successes": 94661,
+            "short": 4861,
+            "bad": 484,
+            "overlap": 6,
+            "conforming": 5980469,
+            "wins": 3,
+            "losses": 697,
+            "passed_with_block": 18332,
+            "rate": 0.94661,
+            "lower": 0.9439598417326369,
+            "upper": 0.9491770900866556
+          },
+          "mixed": {
+            "successes": 95481,
+            "short": 4040,
+            "bad": 484,
+            "overlap": 5,
+            "conforming": 5990531,
+            "wins": 3,
+            "losses": 717,
+            "passed_with_block": 18511,
+            "rate": 0.95481,
+            "lower": 0.9523569536578932,
+            "upper": 0.9571784341856672
+          },
+          "island": {
+            "successes": 95481,
+            "short": 4040,
+            "bad": 484,
+            "overlap": 5,
+            "conforming": 5990531,
+            "wins": 3,
+            "losses": 717,
+            "passed_with_block": 18511,
+            "rate": 0.95481,
+            "lower": 0.9523569536578932,
+            "upper": 0.9571784341856672
+          }
+        },
+        "mission": {
+          "rate": 0.9536376008819256,
+          "lower": 0.951186702391147,
+          "upper": 0.9560039943478834,
+          "status": "pass"
+        }
+      },
+      "expensive": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 19312,
+          "blocked_parents": 34293,
+          "attempts": 2959857,
+          "commissioned": 2780145,
+          "active_g6": 3132728,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 94543,
+            "short": 4980,
+            "bad": 483,
+            "overlap": 6,
+            "conforming": 5970279,
+            "wins": 3,
+            "losses": 683,
+            "passed_with_block": 18309,
+            "rate": 0.94543,
+            "lower": 0.9427529835071304,
+            "upper": 0.9480241700861096
+          },
+          "one": {
+            "successes": 94543,
+            "short": 4980,
+            "bad": 483,
+            "overlap": 6,
+            "conforming": 5967482,
+            "wins": 3,
+            "losses": 683,
+            "passed_with_block": 18309,
+            "rate": 0.94543,
+            "lower": 0.9427529835071304,
+            "upper": 0.9480241700861096
+          },
+          "mixed": {
+            "successes": 94543,
+            "short": 4980,
+            "bad": 483,
+            "overlap": 6,
+            "conforming": 5970279,
+            "wins": 3,
+            "losses": 683,
+            "passed_with_block": 18309,
+            "rate": 0.94543,
+            "lower": 0.9427529835071304,
+            "upper": 0.9480241700861096
+          },
+          "island": {
+            "successes": 94543,
+            "short": 4980,
+            "bad": 483,
+            "overlap": 6,
+            "conforming": 5970279,
+            "wins": 3,
+            "losses": 683,
+            "passed_with_block": 18309,
+            "rate": 0.94543,
+            "lower": 0.9427529835071304,
+            "upper": 0.9480241700861096
+          }
+        },
+        "mission": {
+          "rate": 0.9443012798243638,
+          "lower": 0.9416274593402163,
+          "upper": 0.9468923528095615,
+          "status": "below"
+        }
+      }
+    },
+    "combined_6": {
+      "nominal": {
+        "fleet": {
+          "binary": 98412,
+          "blocked": 3021,
+          "blocked_parents": 9462,
+          "attempts": 2951512,
+          "commissioned": 2772362,
+          "active_g6": 3314345,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 94887,
+            "short": 4850,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 5983489,
+            "wins": 0,
+            "losses": 513,
+            "passed_with_block": 2460,
+            "rate": 0.94887,
+            "lower": 0.9462722820682927,
+            "upper": 0.951384224738329
+          },
+          "one": {
+            "successes": 94099,
+            "short": 5638,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 5973547,
+            "wins": 0,
+            "losses": 512,
+            "passed_with_block": 2439,
+            "rate": 0.94099,
+            "lower": 0.9382149228701431,
+            "upper": 0.9436830644551496
+          },
+          "mixed": {
+            "successes": 94887,
+            "short": 4850,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 5983489,
+            "wins": 0,
+            "losses": 513,
+            "passed_with_block": 2460,
+            "rate": 0.94887,
+            "lower": 0.9462722820682927,
+            "upper": 0.951384224738329
+          },
+          "island": {
+            "successes": 94887,
+            "short": 4850,
+            "bad": 274,
+            "overlap": 11,
+            "conforming": 5983489,
+            "wins": 0,
+            "losses": 513,
+            "passed_with_block": 2460,
+            "rate": 0.94887,
+            "lower": 0.9462722820682927,
+            "upper": 0.951384224738329
+          }
+        },
+        "mission": {
+          "rate": 0.948867569631819,
+          "lower": 0.9462697969985695,
+          "upper": 0.9513818495283151,
+          "status": "inconclusive"
+        }
+      },
+      "degraded": {
+        "fleet": {
+          "binary": 98415,
+          "blocked": 3015,
+          "blocked_parents": 9453,
+          "attempts": 2951289,
+          "commissioned": 2772141,
+          "active_g6": 3314118,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 94835,
+            "short": 4860,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 5982590,
+            "wins": 0,
+            "losses": 513,
+            "passed_with_block": 2454,
+            "rate": 0.94835,
+            "lower": 0.9457400966936653,
+            "upper": 0.9508765079350399
+          },
+          "one": {
+            "successes": 94010,
+            "short": 5685,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 5972400,
+            "wins": 0,
+            "losses": 511,
+            "passed_with_block": 2434,
+            "rate": 0.9401,
+            "lower": 0.9373058067500538,
+            "upper": 0.942812347569297
+          },
+          "mixed": {
+            "successes": 94835,
+            "short": 4860,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 5982590,
+            "wins": 0,
+            "losses": 513,
+            "passed_with_block": 2454,
+            "rate": 0.94835,
+            "lower": 0.9457400966936653,
+            "upper": 0.9508765079350399
+          },
+          "island": {
+            "successes": 94835,
+            "short": 4860,
+            "bad": 317,
+            "overlap": 12,
+            "conforming": 5982590,
+            "wins": 0,
+            "losses": 513,
+            "passed_with_block": 2454,
+            "rate": 0.94835,
+            "lower": 0.9457400966936653,
+            "upper": 0.9508765079350399
+          }
+        },
+        "mission": {
+          "rate": 0.9472066142392991,
+          "lower": 0.9445995770879823,
+          "upper": 0.949730357682492,
+          "status": "below"
+        }
+      },
+      "severe": {
+        "fleet": {
+          "binary": 98420,
+          "blocked": 3045,
+          "blocked_parents": 9556,
+          "attempts": 2971725,
+          "commissioned": 2790978,
+          "active_g6": 3332851,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 95801,
+            "short": 3849,
+            "bad": 355,
+            "overlap": 5,
+            "conforming": 6046531,
+            "wins": 0,
+            "losses": 522,
+            "passed_with_block": 2474,
+            "rate": 0.95801,
+            "lower": 0.9556394936590455,
+            "upper": 0.9602952899910243
+          },
+          "one": {
+            "successes": 94956,
+            "short": 4694,
+            "bad": 355,
+            "overlap": 5,
+            "conforming": 6036234,
+            "wins": 0,
+            "losses": 516,
+            "passed_with_block": 2458,
+            "rate": 0.94956,
+            "lower": 0.9469785643603923,
+            "upper": 0.952057812613335
+          },
+          "mixed": {
+            "successes": 95801,
+            "short": 3849,
+            "bad": 355,
+            "overlap": 5,
+            "conforming": 6046531,
+            "wins": 0,
+            "losses": 522,
+            "passed_with_block": 2474,
+            "rate": 0.95801,
+            "lower": 0.9556394936590455,
+            "upper": 0.9602952899910243
+          },
+          "island": {
+            "successes": 95801,
+            "short": 3849,
+            "bad": 355,
+            "overlap": 5,
+            "conforming": 6046531,
+            "wins": 0,
+            "losses": 522,
+            "passed_with_block": 2474,
+            "rate": 0.95801,
+            "lower": 0.9556394936590455,
+            "upper": 0.9602952899910243
+          }
+        },
+        "mission": {
+          "rate": 0.9568327902415957,
+          "lower": 0.9544642784789387,
+          "upper": 0.9591161937027384,
+          "status": "pass"
+        }
+      },
+      "common": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 3052,
+          "blocked_parents": 9560,
+          "attempts": 2971870,
+          "commissioned": 2791132,
+          "active_g6": 3333009,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 95673,
+            "short": 3844,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6046862,
+            "wins": 0,
+            "losses": 522,
+            "passed_with_block": 2478,
+            "rate": 0.95673,
+            "lower": 0.9543260582747739,
+            "upper": 0.959048967186297
+          },
+          "one": {
+            "successes": 94838,
+            "short": 4680,
+            "bad": 487,
+            "overlap": 5,
+            "conforming": 6036574,
+            "wins": 0,
+            "losses": 517,
+            "passed_with_block": 2458,
+            "rate": 0.94838,
+            "lower": 0.9457707977239331,
+            "upper": 0.9509058012617174
+          },
+          "mixed": {
+            "successes": 95673,
+            "short": 3844,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6046862,
+            "wins": 0,
+            "losses": 522,
+            "passed_with_block": 2478,
+            "rate": 0.95673,
+            "lower": 0.9543260582747739,
+            "upper": 0.959048967186297
+          },
+          "island": {
+            "successes": 95673,
+            "short": 3844,
+            "bad": 487,
+            "overlap": 4,
+            "conforming": 6046862,
+            "wins": 0,
+            "losses": 522,
+            "passed_with_block": 2478,
+            "rate": 0.95673,
+            "lower": 0.9543260582747739,
+            "upper": 0.959048967186297
+          }
+        },
+        "mission": {
+          "rate": 0.9555547144977276,
+          "lower": 0.9531528297223689,
+          "upper": 0.9578717324154576,
+          "status": "pass"
+        }
+      },
+      "expensive": {
+        "fleet": {
+          "binary": 98421,
+          "blocked": 3031,
+          "blocked_parents": 9503,
+          "attempts": 2963231,
+          "commissioned": 2783190,
+          "active_g6": 3325094,
+          "fatal": 532
+        },
+        "conditional": {
+          "two": {
+            "successes": 94707,
+            "short": 4812,
+            "bad": 486,
+            "overlap": 5,
+            "conforming": 6025988,
+            "wins": 0,
+            "losses": 516,
+            "passed_with_block": 2458,
+            "rate": 0.94707,
+            "lower": 0.9444304073690163,
+            "upper": 0.9496264379715775
+          },
+          "one": {
+            "successes": 94707,
+            "short": 4812,
+            "bad": 486,
+            "overlap": 5,
+            "conforming": 6023179,
+            "wins": 0,
+            "losses": 516,
+            "passed_with_block": 2458,
+            "rate": 0.94707,
+            "lower": 0.9444304073690163,
+            "upper": 0.9496264379715775
+          },
+          "mixed": {
+            "successes": 94707,
+            "short": 4812,
+            "bad": 486,
+            "overlap": 5,
+            "conforming": 6025988,
+            "wins": 0,
+            "losses": 516,
+            "passed_with_block": 2458,
+            "rate": 0.94707,
+            "lower": 0.9444304073690163,
+            "upper": 0.9496264379715775
+          },
+          "island": {
+            "successes": 94707,
+            "short": 4812,
+            "bad": 486,
+            "overlap": 5,
+            "conforming": 6025988,
+            "wins": 0,
+            "losses": 516,
+            "passed_with_block": 2458,
+            "rate": 0.94707,
+            "lower": 0.9444304073690163,
+            "upper": 0.9496264379715775
+          }
+        },
+        "mission": {
+          "rate": 0.945939321878151,
+          "lower": 0.9433028805766768,
+          "upper": 0.9484927077960426,
+          "status": "below"
+        }
+      }
+    }
+  }
+}
