@@ -6,6 +6,7 @@ Can a fleet recover from an early failure more reliably than it can prevent that
 
 | Available now | What to use |
 |---|---|
+| V6 · Phase 22 | [One replacement at G2 or G3](v6/phase22/README.md), [protocol](v6/phase22/PROTOCOL.md) and [paired counts](v6/phase22/counts.json) |
 | V6 · Phase 21 | [Uneven early gains and G6 penalties](v6/phase21/README.md), [protocol](v6/phase21/PROTOCOL.md) and [stress grid](v6/phase21/grid.csv) |
 | V6 · Phase 20 | [Production confirmation and response sensitivity](v6/phase20/README.md), [frozen protocol](v6/phase20/PROTOCOL.md) and [restart stress](v6/phase20/recovery.csv) |
 | V6 · Phase 19 | [Early protection and local clearance](v6/phase19/README.md), [assumptions](v6/phase19/METHOD.md) and [stress comparisons](v6/phase19/grid.csv) |
