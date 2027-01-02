@@ -1,0 +1,13 @@
+{
+  "research/v6/phase21/audit.py": "5c334638dffdc2208ca24bc8e5503f5c1b0316fccc1a496307c68ceb660670f2",
+  "research/v6/phase21/counts.json": "33a77e121c1c73ad2f660f4b37d5245ea521ce2c10ded4a05568e24982d7e92a",
+  "research/v6/phase21/lock.json": "46daaf111fe7227b5ceacda30562fb0aec6a002099f274223f3c479bcf2b53ad",
+  "research/v6/phase21/plan.json": "5097fe647f8b25761d3388b51c858081491ea528ef58aceee2e1ee12b257b741",
+  "research/v6/phase21/study.py": "58f2933b47064b717f7f5a7e88cdb44401b6055d252c06183605ac0b8c7e4e5f",
+  "research/v6/phase22/PROTOCOL.md": "92e8a497fc9343c9f0be1dedaf8a3d27276af79931e01d6412a97e28813e40b7",
+  "research/v6/phase22/plan.json": "ce3d33bb295b2459d5f93b4aaf691fd8a522c6682729c880d52f6f2d164e030b",
+  "research/v6/phase22/study.py": "536866c36dda367c6bda076e8849683db6601ae0249fa6069a68b67e35e6f9ba",
+  "simulator/v6/phase22/__init__.py": "32b35d21665237d4ec9feda5d2abf95c22a57f30970027f5051c747b8c187dcc",
+  "simulator/v6/phase22/retry.py": "8f5174b42fd9c04e00e4e881510955e48c3d3d66648884535ef7cc818d1e7d55",
+  "tests/v6/test_phase22.py": "579ee0f53ee4465d72f87e14251d7f5674bc01bb0c9c250fe09449128c5e29aa"
+}

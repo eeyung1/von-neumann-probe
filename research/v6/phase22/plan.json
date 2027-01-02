@@ -1,0 +1,13 @@
+{
+  "phase": 22, "exploratory": true, "seed": 62201, "n": 1000000, "block": 2500,
+  "alpha": 0.05, "target": 0.95, "policies": ["control", "g2", "adaptive"],
+  "penalties": {"planned": 1.0, "steeper": 1.15},
+  "profiles": {
+    "full": [1, 1, 1, 1],
+    "uniform": [0.75, 0.75, 0.75, 0.75],
+    "miss_G1": [0, 1, 1, 1],
+    "miss_G2": [1, 0, 1, 1],
+    "miss_G3": [1, 1, 0, 1],
+    "miss_G4": [1, 1, 1, 0]
+  }
+}
