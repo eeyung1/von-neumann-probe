@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 [V5](research/v5/DEVELOPMENT.md) studies when to spend scarce resources on prevention or repair. [V6](research/v6/phase17/README.md) adds shared faults, production capacity and recovery timing. All reliability figures are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 Phase 18 · Wider stress and physical review
+## V6 Phase 19 · Early production protection and local clearance
+
+[Study and replay](research/v6/phase19/README.md) · [Budget and assumptions](research/v6/phase19/METHOD.md) · [Full grid](research/v6/phase19/grid.csv) · [PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
+
+Redistributing prevention effort toward G1–G4 cleared all 210 wider stress cases in simulation. The smallest simultaneous lower bound was 95.2370% with production changes alone and 95.3680% when local starts bypassed half of shared command failures. The earlier gains cost terminal yield. The production response, fallback coverage and site infrastructure still need physical verification.
+
+### Phase 18 · Wider stress and physical review
 
 [Stress study](research/v6/phase18/README.md) · [Physical review brief](research/v6/phase18/PHYSICAL-REVIEW.md) · [Full results](research/v6/phase18/results.json)
 

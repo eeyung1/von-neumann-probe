@@ -1,0 +1,6 @@
+{
+  "phase": 19, "exploratory": true, "seed": 61902, "n": 2000000, "block": 2500,
+  "alpha": 0.05, "rules": {"control": [0, false], "production": [4, false], "local": [4, true]},
+  "coverage": [0.0, 0.5, 1.0],
+  "primary_coverage": 0.5
+}
