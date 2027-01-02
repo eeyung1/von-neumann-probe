@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 [V5](research/v5/DEVELOPMENT.md) studies when to spend scarce resources on prevention or repair. [V6](research/v6/phase17/README.md) adds shared faults, production capacity and recovery timing. All reliability figures are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 Phase 17 · Confirmation and independent review
+## V6 Phase 18 · Wider stress and physical review
+
+[Stress study](research/v6/phase18/README.md) · [Physical review brief](research/v6/phase18/PHYSICAL-REVIEW.md) · [Full results](research/v6/phase18/results.json)
+
+The reference model again passed in all five scenarios. Under the earlier clearance stress with clustered workshop shocks, degraded conditions had an upper bound of **94.9863%**. Even perfect rescue of every shocked mission cannot restore 95% under the wider combined clearance stress with unchanged no-shock performance. External physical review remains open.
+
+### Phase 17 · Confirmation and independent review
 
 [Review and replay guide](research/v6/phase17/README.md) · [Frozen protocol](research/v6/phase17/PROTOCOL.md) · [Results](research/v6/phase17/results.json) · [PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
 

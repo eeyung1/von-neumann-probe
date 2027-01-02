@@ -1,0 +1,21 @@
+{
+  "phase": 18, "exploratory": true, "seed": 61801, "n": 2000000, "block": 2500,
+  "alpha": 0.05,
+  "clearance": {
+    "primary": [0.01, 0.01, 0.003],
+    "stress": [0.03, 0.05, 0.01],
+    "higher_loss": [0.05, 0.05, 0.01],
+    "higher_overlap": [0.03, 0.10, 0.01],
+    "higher_start_loss": [0.03, 0.05, 0.02],
+    "combined": [0.05, 0.10, 0.02]
+  },
+  "workshop": {
+    "reference": [0.001, 0, 0.99, 0],
+    "persistent": [0.001, 0.5, 0.99, 0],
+    "paired": [0.001, "paired", 0.99, 0],
+    "double_rate": [0.002, 0, 0.99, 0],
+    "slow": [0.001, 0, 0.99, 1],
+    "lower_recovery": [0.001, 0, 0.90, 0],
+    "combined": [0.002, 0.5, 0.90, 0.25]
+  }
+}

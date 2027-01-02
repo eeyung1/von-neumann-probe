@@ -6,6 +6,7 @@ Can a fleet recover from an early failure more reliably than it can prevent that
 
 | Available now | What to use |
 |---|---|
+| V6 · Phase 18 | [Wider stress results](v6/phase18/README.md) and [external physical review questions](v6/phase18/PHYSICAL-REVIEW.md) |
 | V6 · Phase 17 | [Review and replay](v6/phase17/README.md), [protocol](v6/phase17/PROTOCOL.md), [confirmation counts](v6/phase17/results.json) and [early restoration comparison](v6/phase16/README.md) |
 | V4 executable baseline, `961d159` | [Blueprint](../BLUEPRINT_V4.md), [tests](../tests/) and [reference benchmarks](../benchmarks/README.md) |
 | V5.0 design freeze, `9ee832f` | [Mathematics](../BLUEPRINT_V5.md), [experiment protocol](v5/PROTOCOL.md) and [numerical anchors](v5/study.json) |
