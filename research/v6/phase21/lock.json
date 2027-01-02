@@ -1,0 +1,14 @@
+{
+  "research/v6/phase20/audit.py": "bb885f04d5d3582a622c13cc8fbde2fd599cbc0d44f1af097bb5b99da58a348f",
+  "research/v6/phase20/counts.json": "7831331b813eb42fd7fbc02a4d12a9c8395355d891eeaa81bab45ce6cf1fe1e7",
+  "research/v6/phase20/lock.json": "f1d2277979c586c256e2ce66fe24e0ad52f2d8a617c0396c9a0febc1af1a64f4",
+  "research/v6/phase20/plan.json": "1cd06e7cb9cc56159e884ca65127d3c4cd479d333dee7d64fe3455c0d90a2b7a",
+  "research/v6/phase20/recovery.py": "b4d7cc06328881f1c6e04a5a253bb96e2a0b6c3b738ef646aae9545429c919f7",
+  "research/v6/phase20/study.py": "68e38d71942d22d4aded7b26ac6e1c4fecc6856c9836694acc4f7c3eb2602c79",
+  "research/v6/phase21/PROTOCOL.md": "3c17c17420503e5f5ffdfd15a8478cfa30989beee84405068f2c47e3b4ff7fa9",
+  "research/v6/phase21/plan.json": "5097fe647f8b25761d3388b51c858081491ea528ef58aceee2e1ee12b257b741",
+  "research/v6/phase21/study.py": "58f2933b47064b717f7f5a7e88cdb44401b6055d252c06183605ac0b8c7e4e5f",
+  "simulator/v6/phase21/__init__.py": "19ffdcd90e1480d144b0ddfa6f0e1b59f69322a6f6ded0034ea56e6e06a1a316",
+  "simulator/v6/phase21/response.py": "eee92d878331590720d618b27de729afacc9826a5453decb2f9bc84bc5204c78",
+  "tests/v6/test_phase21.py": "03cbf23c4b97068f1c29978ff1129625f4d0c8020da4f3812f4524dfbeb60310"
+}
