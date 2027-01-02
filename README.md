@@ -4,7 +4,13 @@ Can a self-replicating fleet deliver **50 conforming probes in six generations**
 
 [V5](research/v5/DEVELOPMENT.md) studies when to spend scarce resources on prevention or repair. [V6](research/v6/phase17/README.md) adds shared faults, production capacity and recovery timing. All reliability figures are simulations under assumed failure rates. Physical validation remains open.
 
-## V6 Phase 19 · Early production protection and local clearance
+## V6 Phase 20 · Production confirmation
+
+[Results and replay](research/v6/phase20/README.md) · [Frozen protocol](research/v6/phase20/PROTOCOL.md) · [All 1,470 comparisons](research/v6/phase20/grid.csv) · [Draft PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
+
+Early production protection alone passed all 210 stress cases on fresh draws. The lowest simultaneous lower bound was **95.2296%**. When reset outcomes could concentrate on otherwise successful missions, the lower bound was **95.2115%**. Halving the assumed early improvement left one case unresolved under that additional check. Independent measurements of production yield, recovery and site resources remain open.
+
+### Phase 19 · Early production protection and local clearance
 
 [Study and replay](research/v6/phase19/README.md) · [Budget and assumptions](research/v6/phase19/METHOD.md) · [Full grid](research/v6/phase19/grid.csv) · [PR #2](https://github.com/eeyung1/von-neumann-probe/pull/2)
 

@@ -6,6 +6,7 @@ Can a fleet recover from an early failure more reliably than it can prevent that
 
 | Available now | What to use |
 |---|---|
+| V6 · Phase 20 | [Production confirmation and response sensitivity](v6/phase20/README.md), [frozen protocol](v6/phase20/PROTOCOL.md) and [restart stress](v6/phase20/recovery.csv) |
 | V6 · Phase 19 | [Early protection and local clearance](v6/phase19/README.md), [assumptions](v6/phase19/METHOD.md) and [stress comparisons](v6/phase19/grid.csv) |
 | V6 · Phase 18 | [Wider stress results](v6/phase18/README.md) and [external physical review questions](v6/phase18/PHYSICAL-REVIEW.md) |
 | V6 · Phase 17 | [Review and replay](v6/phase17/README.md), [protocol](v6/phase17/PROTOCOL.md), [confirmation counts](v6/phase17/results.json) and [early restoration comparison](v6/phase16/README.md) |
